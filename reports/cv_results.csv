@@ -1,0 +1,10 @@
+feature_set,model,accuracy,precision,recall,f1,roc_auc,recall_std
+enrollment,Logistic Regression,0.743,0.586,0.689,0.633,0.808,0.027
+enrollment,Random Forest,0.758,0.631,0.591,0.61,0.805,0.028
+enrollment,Gradient Boosting,0.736,0.581,0.638,0.608,0.787,0.028
+sem1,Logistic Regression,0.84,0.736,0.788,0.761,0.896,0.019
+sem1,Random Forest,0.847,0.788,0.717,0.75,0.893,0.02
+sem1,Gradient Boosting,0.832,0.739,0.737,0.738,0.885,0.031
+full,Logistic Regression,0.861,0.768,0.814,0.79,0.914,0.023
+full,Random Forest,0.869,0.828,0.747,0.785,0.914,0.018
+full,Gradient Boosting,0.858,0.785,0.77,0.777,0.906,0.015
