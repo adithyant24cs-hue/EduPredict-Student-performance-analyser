@@ -1,42 +1,33 @@
-venv/
+# ---- Python ----
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- Virtual environments (never commit these) ----
+venv/
+.venv/
+env/
+
+# ---- Secrets and local settings ----
 .env
-.vscode/
+*.env
+.streamlit/secrets.toml
 
-# Student data must never be uploaded
-data/raw/*
-data/processed/*
-reports/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!reports/.gitkeep
- 
+# ---- Student data safety: PDFs are ignored everywhere ----
 *.pdf
-!tests/sample_pdfs/*.pdf
-uploads/
+# ...except documentation PDFs you deliberately put in docs/ (e.g. the final project report)
+!docs/*.pdf
+# (fake test PDFs can be regenerated with: python tests/pdf_samples.py)
 
-venv/
-__pycache__/
-*.pyc
-reports/*.pdf
-sample_marksheet.pdf
-.envvenv/
-__pycache__/
-*.pyc
-reports/*.pdf
+# ---- Generated and temporary files ----
 tests/sample_pdfs/
-sample_marksheet.pdf
-venv/
-__pycache__/
-*.pyc
-reports/*.pdf
-tests/sample_pdfs/
-sample_marksheet.pdf
-venv/
-__pycache__/
-*.pyc
-reports/*.pdf
-tests/sample_pdfs/
-sample_marksheet.pdf
+.ipynb_checkpoints/
+*.log
+
+# ---- Editors and operating system ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
