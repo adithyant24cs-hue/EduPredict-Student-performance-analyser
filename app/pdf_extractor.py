@@ -464,9 +464,14 @@ def _rows_from_text(text: str, default_semester: Optional[int], source_note: str
     return rows_out
 
 
+_SGPA_SUMMARY_LINE = re.compile(
+    r"\bsem(?:ester)?\s*[-:]?\s*(?:\d{1,2}|[IVX]{1,4})\s*(?:SGPA|GPA)\b[^\n]*", re.IGNORECASE)
+
+
 def _page_semester(page_text: str) -> Optional[int]:
-    """The semester of a page, but only if the page mentions exactly one semester."""
-    sems = _find_semesters(page_text)
+    """The semester of a page, but only if the page mentions exactly one semester.
+    Summary lines such as 'Semester 1 SGPA: 7.2' describe OTHER semesters, so they are ignored here."""
+    sems = _find_semesters(_SGPA_SUMMARY_LINE.sub("", page_text))
     return sems[0] if len(sems) == 1 else None
 
 

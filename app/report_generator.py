@@ -517,4 +517,3 @@ if __name__ == "__main__":
     out_file = out_dir / "sample_report.pdf"
     out_file.write_bytes(pdf)
     print(f"Report written: {out_file}  ({len(pdf) / 1024:.0f} KB)")
-    
