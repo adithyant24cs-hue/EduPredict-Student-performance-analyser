@@ -40,7 +40,7 @@ def check(name, condition, detail=""):
 
 
 APP_FILES = ["app.py", "utils.py", "pdf_extractor.py", "performance_analyzer.py",
-             "predictor.py", "recommendations.py", "report_generator.py"]
+             "predictor.py", "recommendations.py", "report_generator.py", "theme.py"]
 LOCAL_MODULES = {f[:-3] for f in APP_FILES}
 IMPORTABLE = sorted(LOCAL_MODULES - {"app"})          # app.py starts Streamlit, so it is not imported
 
