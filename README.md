@@ -9,7 +9,7 @@ EduPredict is a Streamlit web application for teachers and counsellors. It does 
 
 Everything can be downloaded as a PDF report.
 
-> > **Live demo:** https://your-real-app-name.streamlit.app
+> > **Live demo:** https://edupredict-student-performance-analyser-raqhgxmdubszrgzuf7omjk.streamlit.app/
 
 ## Screenshots
 
