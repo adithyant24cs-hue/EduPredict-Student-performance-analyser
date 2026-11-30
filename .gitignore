@@ -6,6 +6,7 @@ __pycache__/
 
 # ---- Virtual environments (never commit these) ----
 venv/
+venv_old/
 .venv/
 env/
 
@@ -24,6 +25,10 @@ env/
 tests/sample_pdfs/
 .ipynb_checkpoints/
 *.log
+build_pyinstaller/
+dist_app/
+dist_installer/
+desktop/node_modules/
 
 # ---- Editors and operating system ----
 .vscode/

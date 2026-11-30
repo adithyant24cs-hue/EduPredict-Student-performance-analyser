@@ -1,28 +1,40 @@
-﻿import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { ButtonHTMLAttributes, ReactNode } from "react";
 
 type Props = ButtonHTMLAttributes<HTMLButtonElement> & {
   children: ReactNode;
-  variant?: "primary" | "secondary" | "danger";
+  variant?: "primary" | "secondary" | "ghost" | "danger";
+  size?: "sm" | "md";
 };
 
 export default function Button({
   children,
   variant = "primary",
+  size = "md",
   className = "",
+  type = "button",
   ...props
 }: Props) {
   const base =
-    "rounded-lg px-4 py-2 text-sm font-medium transition-colors disabled:opacity-50";
+    "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50";
+
+  const sizes = {
+    sm: "px-3 py-1.5 text-xs",
+    md: "px-4 py-2 text-sm",
+  };
 
   const styles = {
-    primary: "bg-blue-600 text-white hover:bg-blue-700",
-    secondary: "border border-slate-600 text-slate-200 hover:bg-slate-700",
-    danger: "bg-red-600 text-white hover:bg-red-700"
+    primary: "bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)]",
+    secondary:
+      "border border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--text-primary)] hover:opacity-90",
+    ghost:
+      "text-[var(--text-secondary)] hover:bg-[var(--surface-elevated)] hover:text-[var(--text-primary)]",
+    danger: "bg-[var(--danger)] text-white hover:opacity-90",
   };
 
   return (
     <button
-      className={`${base} ${styles[variant]} ${className}`}
+      type={type}
+      className={`${base} ${sizes[size]} ${styles[variant]} ${className}`}
       {...props}
     >
       {children}

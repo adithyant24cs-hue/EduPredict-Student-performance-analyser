@@ -1,4 +1,4 @@
-﻿@import "./tokens.css";
+@import "./tokens.css";
 
 @tailwind base;
 @tailwind components;
@@ -7,7 +7,10 @@
 * {
   box-sizing: border-box;
 }
-html, body, #root {
+
+html,
+body,
+#root {
   min-height: 100%;
   margin: 0;
 }
@@ -15,12 +18,16 @@ html, body, #root {
 body {
   background: var(--background);
   color: var(--text-primary);
-  font-family: Inter, "Segoe UI", sans-serif;
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
   font-size: 14px;
   line-height: 1.5;
+  transition: background-color 180ms ease, color 180ms ease;
 }
 
-button, input, textarea, select {
+button,
+input,
+textarea,
+select {
   font: inherit;
 }
 
@@ -28,12 +35,16 @@ button {
   cursor: pointer;
 }
 
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
 :focus-visible {
   outline: 2px solid var(--primary);
-  outline-offset: 3px;
+  outline-offset: 2px;
 }
 
 ::selection {
   background: var(--primary);
-  color: white;
+  color: #ffffff;
 }

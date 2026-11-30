@@ -1,0 +1,11 @@
+# Known Limitations & Ethical Use
+
+1. **Decision-Support Only:** EduPredict provides statistical screening estimates and rule-based suggestions. It must never independently determine a student's academic standing, progression, or disciplinary outcomes; qualified educators and counsellors must make final decisions.
+2. **Dataset Scope & Transferability:**
+   - The primary dropout model (`sem1-logistic-regression`) was trained on 3,539 students from one Portuguese higher-education institution (UCI Dataset 697). Course codes, admission grades (95–190), and curricular unit grades (0–20) reflect that context and may not calibrate identically to other countries or grading systems.
+   - The academic performance (`G3`) models were trained on Portuguese secondary-school Math (395 rows) and Portuguese (649 rows) datasets.
+3. **Uncalibrated Probabilities:** Because the dropout Logistic Regression model uses `class_weight="balanced"` to maximize recall on the minority dropout class (~32%), predicted probabilities are screening scores rather than calibrated real-world probabilities.
+4. **PDF Extraction & OCR:** Rule-based extraction (`PyMuPDF` + `pdfplumber`) handles standard ruled tables, plain text lines, internal+external totals, and multi-semester marksheets, but unusual institutional templates require manual review in the editable table before importing. Scanned image-only PDFs require Tesseract OCR installed on Windows; without it, OCR is clearly reported as unavailable.
+5. **Report Font Coverage:** The ReportLab PDF generator uses DejaVu Sans / Helvetica, which supports Latin, accented, Greek, and Cyrillic characters, but does not render Indic scripts.
+6. **Optional LLM Insights:** External LLM summarization is disabled by default so student data never leaves the local machine unless explicitly configured by the administrator.
+7. **Unsigned Windows Binaries & Smart App Control:** `dist_app/EduPredict/EduPredict.exe` and `dist_installer/EduPredict-Setup-1.0.0.exe` are built cleanly, but are unsigned. On Windows 11 systems with **Smart App Control** enabled (`On`), Windows can block unsigned executables and installers until signed with an Authenticode certificate; launching `python packaging/desktop_launcher.py` runs the identical Edge WebView2 desktop shell cleanly via the signed Python runtime.

@@ -127,4 +127,4 @@ Write: the test ID, what you did, what you expected, what happened, and the exac
 ## 5. Results log
 | Date | Who ran it | Automated tests | Manual tests | Notes |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-01 | EduPredict Implementation Agent | `pytest` (25 passed, 1 skipped OCR), `vitest` (4 passed), `test_phase9_10` (19 passed), `test_phase11` (17 passed), `test_phase12` (11 passed), `test_phase13_utils` (16 passed), `test_phase14_integration` (46 passed), `test_phase15_pdf` (28 passed, 1 skipped OCR), `npm run build` passed | Live copy of `~/.edupredict/edupredict.db` verified; `python packaging/desktop_launcher.py` verified on `127.0.0.1`; headless Edge UI screenshot verified | Unsigned `.exe` / installer blocked by Windows 11 Smart App Control (`On`) until signed |

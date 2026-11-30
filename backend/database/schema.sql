@@ -1,4 +1,4 @@
-﻿PRAGMA foreign_keys = ON;
+PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS students (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -16,6 +16,7 @@ CREATE TABLE IF NOT EXISTS academic_records (
     semester INTEGER NOT NULL,
     subject TEXT NOT NULL,
     marks REAL,
+    max_marks REAL,
     attendance REAL,
     created_at TEXT DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY(student_id) REFERENCES students(id)
@@ -28,6 +29,8 @@ CREATE TABLE IF NOT EXISTS predictions (
     risk_score REAL,
     risk_level TEXT,
     model_version TEXT,
+    prediction_type TEXT DEFAULT 'dropout',
+    details_json TEXT,
     created_at TEXT DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY(student_id) REFERENCES students(id)
         ON DELETE CASCADE
@@ -38,6 +41,8 @@ CREATE TABLE IF NOT EXISTS recommendations (
     student_id INTEGER NOT NULL,
     recommendation TEXT NOT NULL,
     category TEXT,
+    priority TEXT,
+    reason TEXT,
     created_at TEXT DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY(student_id) REFERENCES students(id)
         ON DELETE CASCADE
@@ -47,12 +52,36 @@ CREATE TABLE IF NOT EXISTS uploaded_documents (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     filename TEXT NOT NULL,
     processing_status TEXT,
+    file_size INTEGER,
+    mime_type TEXT,
+    extraction_method TEXT,
+    records_extracted INTEGER DEFAULT 0,
+    summary_json TEXT,
+    created_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS datasets (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    source TEXT,
+    description TEXT,
+    target_column TEXT,
+    feature_columns_json TEXT,
+    dataset_version TEXT DEFAULT '1.0',
+    file_path TEXT,
+    row_count INTEGER DEFAULT 0,
+    column_count INTEGER DEFAULT 0,
+    schema_json TEXT,
+    associated_model TEXT,
     created_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
 
 CREATE TABLE IF NOT EXISTS reports (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     student_id INTEGER,
+    report_type TEXT DEFAULT 'student',
+    title TEXT,
+    format TEXT DEFAULT 'pdf',
     report_path TEXT,
     created_at TEXT DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY(student_id) REFERENCES students(id)
@@ -71,6 +100,9 @@ CREATE TABLE IF NOT EXISTS notifications (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     title TEXT NOT NULL,
     message TEXT,
+    category TEXT DEFAULT 'system',
+    severity TEXT DEFAULT 'info',
+    source_key TEXT,
     is_read INTEGER DEFAULT 0,
     created_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
@@ -85,3 +117,6 @@ ON academic_records(student_id);
 
 CREATE INDEX IF NOT EXISTS idx_prediction_student
 ON predictions(student_id);
+
+CREATE INDEX IF NOT EXISTS idx_notifications_read
+ON notifications(is_read, created_at);

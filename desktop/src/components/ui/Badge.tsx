@@ -1,17 +1,21 @@
-﻿type Props = {
+type Props = {
   label: string;
-  level: "low" | "medium" | "high";
+  level: "low" | "medium" | "high" | "info" | "neutral";
 };
 
-const styles = {
-  low: "bg-green-500/10 text-green-400",
-  medium: "bg-amber-500/10 text-amber-400",
-  high: "bg-red-500/10 text-red-400"
+const styles: Record<Props["level"], string> = {
+  low: "bg-[var(--success-soft)] text-[var(--success)]",
+  medium: "bg-[var(--warning-soft)] text-[var(--warning)]",
+  high: "bg-[var(--danger-soft)] text-[var(--danger)]",
+  info: "bg-[var(--primary-soft)] text-[var(--primary)]",
+  neutral: "bg-[var(--surface-elevated)] text-[var(--text-secondary)]",
 };
 
 export default function Badge({ label, level }: Props) {
   return (
-    <span className={`rounded-full px-3 py-1 text-xs font-semibold ${styles[level]}`}>
+    <span
+      className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${styles[level]}`}
+    >
       {label}
     </span>
   );

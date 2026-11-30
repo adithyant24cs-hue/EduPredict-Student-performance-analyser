@@ -1,0 +1,1748 @@
+{
+  "model_family": "UCI Student Performance (G3 Grade & Pass/At-Risk)",
+  "trained_at": "2026-11-30T17:57:45.587569+00:00",
+  "versions": {
+    "python": "3.14.6",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "feature_descriptions": {
+    "school": "Student's school (GP = Gabriel Pereira, MS = Mousinho da Silveira)",
+    "sex": "Student's sex (F = Female, M = Male)",
+    "age": "Student's age (15 to 22)",
+    "address": "Home address type (U = Urban, R = Rural)",
+    "famsize": "Family size (LE3 = <=3, GT3 = >3)",
+    "Pstatus": "Parent cohabitation status (T = Together, A = Apart)",
+    "Medu": "Mother's education (0=none, 1=4th, 2=5th-9th, 3=secondary, 4=higher)",
+    "Fedu": "Father's education (0=none, 1=4th, 2=5th-9th, 3=secondary, 4=higher)",
+    "Mjob": "Mother's job",
+    "Fjob": "Father's job",
+    "reason": "Reason to choose school",
+    "guardian": "Student's guardian",
+    "traveltime": "Home to school travel time (1=<15m .. 4=>1h)",
+    "studytime": "Weekly study time (1=<2h, 2=2-5h, 3=5-10h, 4=>10h)",
+    "failures": "Number of past class failures (0-4)",
+    "schoolsup": "Extra educational school support (yes/no)",
+    "famsup": "Family educational support (yes/no)",
+    "paid": "Extra paid classes within course subject (yes/no)",
+    "activities": "Extra-curricular activities (yes/no)",
+    "nursery": "Attended nursery school (yes/no)",
+    "higher": "Wants to take higher education (yes/no)",
+    "internet": "Internet access at home (yes/no)",
+    "romantic": "With a romantic relationship (yes/no)",
+    "famrel": "Family relationship quality (1=very bad .. 5=excellent)",
+    "freetime": "Free time after school (1=very low .. 5=very high)",
+    "goout": "Going out with friends (1=very low .. 5=very high)",
+    "Dalc": "Workday alcohol consumption (1=very low .. 5=very high)",
+    "Walc": "Weekend alcohol consumption (1=very low .. 5=very high)",
+    "health": "Current health status (1=very bad .. 5=very good)",
+    "absences": "Number of school absences (0 to 93)",
+    "G1": "First period grade (0 to 20)",
+    "G2": "Second period grade (0 to 20)"
+  },
+  "tracks": {
+    "math": {
+      "subject": "math",
+      "dataset_file": "student_math_clean.csv",
+      "total_rows": 395,
+      "n_train": 316,
+      "n_test": 79,
+      "pass_threshold_g3": 10,
+      "at_risk_rate_train": 0.3291,
+      "g3_mean_train": 10.427,
+      "feature_sets": {
+        "early": {
+          "features": [
+            "school",
+            "sex",
+            "age",
+            "address",
+            "famsize",
+            "Pstatus",
+            "Medu",
+            "Fedu",
+            "Mjob",
+            "Fjob",
+            "reason",
+            "guardian",
+            "traveltime",
+            "studytime",
+            "failures",
+            "schoolsup",
+            "famsup",
+            "paid",
+            "activities",
+            "nursery",
+            "higher",
+            "internet",
+            "romantic",
+            "famrel",
+            "freetime",
+            "goout",
+            "Dalc",
+            "Walc",
+            "health",
+            "absences"
+          ],
+          "reg_model_file": "academic_perf_math_early_reg.joblib",
+          "cls_model_file": "academic_perf_math_early_cls.joblib",
+          "selected_regressor": "Gradient Boosting Regressor",
+          "selected_classifier": "Logistic Regression",
+          "uncertainty_rmse": 3.861,
+          "regression_comparison": [
+            {
+              "model": "Ridge Regression",
+              "cv_rmse": 4.331,
+              "test_mae": 3.396,
+              "test_rmse": 4.342,
+              "test_r2": 0.109
+            },
+            {
+              "model": "Random Forest Regressor",
+              "cv_rmse": 3.858,
+              "test_mae": 2.87,
+              "test_rmse": 3.907,
+              "test_r2": 0.279
+            },
+            {
+              "model": "Gradient Boosting Regressor",
+              "cv_rmse": 4.114,
+              "test_mae": 2.888,
+              "test_rmse": 3.861,
+              "test_r2": 0.296
+            }
+          ],
+          "classification_comparison": [
+            {
+              "model": "Logistic Regression",
+              "cv_roc_auc": 0.631,
+              "accuracy": 0.696,
+              "precision": 0.529,
+              "recall": 0.692,
+              "f1": 0.6,
+              "roc_auc": 0.727
+            },
+            {
+              "model": "Random Forest Classifier",
+              "cv_roc_auc": 0.656,
+              "accuracy": 0.709,
+              "precision": 0.6,
+              "recall": 0.346,
+              "f1": 0.439,
+              "roc_auc": 0.72
+            },
+            {
+              "model": "Gradient Boosting Classifier",
+              "cv_roc_auc": 0.653,
+              "accuracy": 0.671,
+              "precision": 0.5,
+              "recall": 0.308,
+              "f1": 0.381,
+              "roc_auc": 0.676
+            }
+          ],
+          "confusion_matrix": [
+            [
+              37,
+              16
+            ],
+            [
+              8,
+              18
+            ]
+          ],
+          "roc_curve": {
+            "fpr": [
+              0.0,
+              0.0,
+              0.0,
+              0.0377,
+              0.0377,
+              0.0566,
+              0.0566,
+              0.1132,
+              0.1132,
+              0.1321,
+              0.1321,
+              0.1509,
+              0.1509,
+              0.1887,
+              0.1887,
+              0.3019,
+              0.3019,
+              0.4151,
+              0.4151,
+              0.5094,
+              0.5094,
+              0.6038,
+              0.6038,
+              0.6604,
+              0.6604,
+              0.6792,
+              0.6792,
+              0.717,
+              0.717,
+              0.7358,
+              0.7358,
+              1.0
+            ],
+            "tpr": [
+              0.0,
+              0.0385,
+              0.1154,
+              0.1154,
+              0.1538,
+              0.1538,
+              0.2692,
+              0.2692,
+              0.3077,
+              0.3077,
+              0.3462,
+              0.3462,
+              0.5,
+              0.5,
+              0.6538,
+              0.6538,
+              0.6923,
+              0.6923,
+              0.7308,
+              0.7308,
+              0.7692,
+              0.7692,
+              0.8077,
+              0.8077,
+              0.8846,
+              0.8846,
+              0.9231,
+              0.9231,
+              0.9615,
+              0.9615,
+              1.0,
+              1.0
+            ]
+          },
+          "pr_curve": {
+            "precision": [
+              0.3291,
+              0.3377,
+              0.3467,
+              0.3562,
+              0.3662,
+              0.3768,
+              0.3881,
+              0.4,
+              0.3968,
+              0.3934,
+              0.3898,
+              0.386,
+              0.3818,
+              0.3962,
+              0.3922,
+              0.4082,
+              0.4255,
+              0.4222,
+              0.4419,
+              0.4634,
+              0.4615,
+              0.4865,
+              0.5143,
+              0.5152,
+              0.5484,
+              0.5862,
+              0.6296,
+              0.6,
+              0.5652,
+              0.619,
+              0.5789,
+              0.5294,
+              0.5333,
+              0.5385,
+              0.6364,
+              0.6667,
+              0.5714,
+              0.6,
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9615,
+              0.9231,
+              0.8846,
+              0.8462,
+              0.8077,
+              0.8077,
+              0.7692,
+              0.7692,
+              0.7692,
+              0.7308,
+              0.7308,
+              0.7308,
+              0.6923,
+              0.6923,
+              0.6923,
+              0.6538,
+              0.6538,
+              0.6538,
+              0.6538,
+              0.5769,
+              0.5,
+              0.5,
+              0.4231,
+              0.3462,
+              0.3077,
+              0.2692,
+              0.2692,
+              0.2308,
+              0.1538,
+              0.1154,
+              0.1154,
+              0.0385
+            ]
+          },
+          "top_features": {
+            "absences": 0.2051,
+            "failures": 0.1434,
+            "Medu": 0.0496,
+            "Mjob": 0.0494,
+            "goout": 0.0416,
+            "traveltime": 0.0398,
+            "freetime": 0.0375,
+            "studytime": 0.0371,
+            "guardian": 0.0368,
+            "schoolsup": 0.0367,
+            "Fjob": 0.0275,
+            "age": 0.0274
+          },
+          "allowed_values": {
+            "school": [
+              "gp",
+              "ms"
+            ],
+            "sex": [
+              "f",
+              "m"
+            ],
+            "address": [
+              "r",
+              "u"
+            ],
+            "famsize": [
+              "gt3",
+              "le3"
+            ],
+            "Pstatus": [
+              "a",
+              "t"
+            ],
+            "Mjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "Fjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "reason": [
+              "course",
+              "home",
+              "other",
+              "reputation"
+            ],
+            "guardian": [
+              "father",
+              "mother",
+              "other"
+            ],
+            "schoolsup": [
+              "no",
+              "yes"
+            ],
+            "famsup": [
+              "no",
+              "yes"
+            ],
+            "paid": [
+              "no",
+              "yes"
+            ],
+            "activities": [
+              "no",
+              "yes"
+            ],
+            "nursery": [
+              "no",
+              "yes"
+            ],
+            "higher": [
+              "no",
+              "yes"
+            ],
+            "internet": [
+              "no",
+              "yes"
+            ],
+            "romantic": [
+              "no",
+              "yes"
+            ]
+          },
+          "numeric_ranges": {
+            "age": [
+              15.0,
+              22.0
+            ],
+            "Medu": [
+              0.0,
+              4.0
+            ],
+            "Fedu": [
+              0.0,
+              4.0
+            ],
+            "traveltime": [
+              1.0,
+              4.0
+            ],
+            "studytime": [
+              1.0,
+              4.0
+            ],
+            "failures": [
+              0.0,
+              3.0
+            ],
+            "famrel": [
+              1.0,
+              5.0
+            ],
+            "freetime": [
+              1.0,
+              5.0
+            ],
+            "goout": [
+              1.0,
+              5.0
+            ],
+            "Dalc": [
+              1.0,
+              5.0
+            ],
+            "Walc": [
+              1.0,
+              5.0
+            ],
+            "health": [
+              1.0,
+              5.0
+            ],
+            "absences": [
+              0.0,
+              75.0
+            ]
+          },
+          "sample_test_row": {
+            "school": "ms",
+            "sex": "m",
+            "age": 19,
+            "address": "r",
+            "famsize": "gt3",
+            "Pstatus": "t",
+            "Medu": 1,
+            "Fedu": 1,
+            "Mjob": "other",
+            "Fjob": "services",
+            "reason": "other",
+            "guardian": "mother",
+            "traveltime": 2,
+            "studytime": 1,
+            "failures": 1,
+            "schoolsup": "no",
+            "famsup": "no",
+            "paid": "no",
+            "activities": "no",
+            "nursery": "yes",
+            "higher": "yes",
+            "internet": "no",
+            "romantic": "no",
+            "famrel": 4,
+            "freetime": 3,
+            "goout": 2,
+            "Dalc": 1,
+            "Walc": 3,
+            "health": 5,
+            "absences": 0
+          },
+          "sample_actual_g3": 0.0
+        },
+        "midterm": {
+          "features": [
+            "school",
+            "sex",
+            "age",
+            "address",
+            "famsize",
+            "Pstatus",
+            "Medu",
+            "Fedu",
+            "Mjob",
+            "Fjob",
+            "reason",
+            "guardian",
+            "traveltime",
+            "studytime",
+            "failures",
+            "schoolsup",
+            "famsup",
+            "paid",
+            "activities",
+            "nursery",
+            "higher",
+            "internet",
+            "romantic",
+            "famrel",
+            "freetime",
+            "goout",
+            "Dalc",
+            "Walc",
+            "health",
+            "absences",
+            "G1",
+            "G2"
+          ],
+          "reg_model_file": "academic_perf_math_midterm_reg.joblib",
+          "cls_model_file": "academic_perf_math_midterm_cls.joblib",
+          "selected_regressor": "Random Forest Regressor",
+          "selected_classifier": "Gradient Boosting Classifier",
+          "uncertainty_rmse": 1.245,
+          "regression_comparison": [
+            {
+              "model": "Ridge Regression",
+              "cv_rmse": 1.972,
+              "test_mae": 1.448,
+              "test_rmse": 2.027,
+              "test_r2": 0.806
+            },
+            {
+              "model": "Random Forest Regressor",
+              "cv_rmse": 1.607,
+              "test_mae": 0.807,
+              "test_rmse": 1.245,
+              "test_r2": 0.927
+            },
+            {
+              "model": "Gradient Boosting Regressor",
+              "cv_rmse": 1.696,
+              "test_mae": 0.912,
+              "test_rmse": 1.283,
+              "test_r2": 0.922
+            }
+          ],
+          "classification_comparison": [
+            {
+              "model": "Logistic Regression",
+              "cv_roc_auc": 0.971,
+              "accuracy": 0.886,
+              "precision": 0.815,
+              "recall": 0.846,
+              "f1": 0.83,
+              "roc_auc": 0.975
+            },
+            {
+              "model": "Random Forest Classifier",
+              "cv_roc_auc": 0.962,
+              "accuracy": 0.911,
+              "precision": 0.852,
+              "recall": 0.885,
+              "f1": 0.868,
+              "roc_auc": 0.967
+            },
+            {
+              "model": "Gradient Boosting Classifier",
+              "cv_roc_auc": 0.961,
+              "accuracy": 0.937,
+              "precision": 0.889,
+              "recall": 0.923,
+              "f1": 0.906,
+              "roc_auc": 0.976
+            }
+          ],
+          "confusion_matrix": [
+            [
+              50,
+              3
+            ],
+            [
+              2,
+              24
+            ]
+          ],
+          "roc_curve": {
+            "fpr": [
+              0.0,
+              0.0,
+              0.0,
+              0.0189,
+              0.0189,
+              0.0566,
+              0.0566,
+              0.1132,
+              0.1132,
+              0.1698,
+              0.1698,
+              1.0
+            ],
+            "tpr": [
+              0.0,
+              0.0385,
+              0.5385,
+              0.5385,
+              0.7692,
+              0.7692,
+              0.9231,
+              0.9231,
+              0.9615,
+              0.9615,
+              1.0,
+              1.0
+            ]
+          },
+          "pr_curve": {
+            "precision": [
+              0.3291,
+              0.3377,
+              0.3467,
+              0.3562,
+              0.3662,
+              0.3768,
+              0.3881,
+              0.4,
+              0.4127,
+              0.4262,
+              0.4407,
+              0.4561,
+              0.4727,
+              0.4906,
+              0.5098,
+              0.5306,
+              0.5532,
+              0.5778,
+              0.6047,
+              0.6341,
+              0.6667,
+              0.7027,
+              0.7429,
+              0.7576,
+              0.8065,
+              0.8276,
+              0.8889,
+              0.88,
+              0.8696,
+              0.9524,
+              0.9474,
+              0.9412,
+              0.9333,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9615,
+              0.9615,
+              0.9231,
+              0.9231,
+              0.8462,
+              0.7692,
+              0.7692,
+              0.6923,
+              0.6154,
+              0.5385,
+              0.5,
+              0.4231,
+              0.3462,
+              0.2692,
+              0.1923,
+              0.1154,
+              0.0385
+            ]
+          },
+          "top_features": {
+            "G2": 0.814,
+            "absences": 0.0971,
+            "age": 0.0168,
+            "reason": 0.0093,
+            "guardian": 0.0082,
+            "G1": 0.0065,
+            "famrel": 0.0064,
+            "health": 0.0061,
+            "studytime": 0.0033,
+            "goout": 0.0029,
+            "activities": 0.0028,
+            "freetime": 0.0026
+          },
+          "allowed_values": {
+            "school": [
+              "gp",
+              "ms"
+            ],
+            "sex": [
+              "f",
+              "m"
+            ],
+            "address": [
+              "r",
+              "u"
+            ],
+            "famsize": [
+              "gt3",
+              "le3"
+            ],
+            "Pstatus": [
+              "a",
+              "t"
+            ],
+            "Mjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "Fjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "reason": [
+              "course",
+              "home",
+              "other",
+              "reputation"
+            ],
+            "guardian": [
+              "father",
+              "mother",
+              "other"
+            ],
+            "schoolsup": [
+              "no",
+              "yes"
+            ],
+            "famsup": [
+              "no",
+              "yes"
+            ],
+            "paid": [
+              "no",
+              "yes"
+            ],
+            "activities": [
+              "no",
+              "yes"
+            ],
+            "nursery": [
+              "no",
+              "yes"
+            ],
+            "higher": [
+              "no",
+              "yes"
+            ],
+            "internet": [
+              "no",
+              "yes"
+            ],
+            "romantic": [
+              "no",
+              "yes"
+            ]
+          },
+          "numeric_ranges": {
+            "age": [
+              15.0,
+              22.0
+            ],
+            "Medu": [
+              0.0,
+              4.0
+            ],
+            "Fedu": [
+              0.0,
+              4.0
+            ],
+            "traveltime": [
+              1.0,
+              4.0
+            ],
+            "studytime": [
+              1.0,
+              4.0
+            ],
+            "failures": [
+              0.0,
+              3.0
+            ],
+            "famrel": [
+              1.0,
+              5.0
+            ],
+            "freetime": [
+              1.0,
+              5.0
+            ],
+            "goout": [
+              1.0,
+              5.0
+            ],
+            "Dalc": [
+              1.0,
+              5.0
+            ],
+            "Walc": [
+              1.0,
+              5.0
+            ],
+            "health": [
+              1.0,
+              5.0
+            ],
+            "absences": [
+              0.0,
+              75.0
+            ],
+            "G1": [
+              3.0,
+              19.0
+            ],
+            "G2": [
+              0.0,
+              19.0
+            ]
+          },
+          "sample_test_row": {
+            "school": "ms",
+            "sex": "m",
+            "age": 19,
+            "address": "r",
+            "famsize": "gt3",
+            "Pstatus": "t",
+            "Medu": 1,
+            "Fedu": 1,
+            "Mjob": "other",
+            "Fjob": "services",
+            "reason": "other",
+            "guardian": "mother",
+            "traveltime": 2,
+            "studytime": 1,
+            "failures": 1,
+            "schoolsup": "no",
+            "famsup": "no",
+            "paid": "no",
+            "activities": "no",
+            "nursery": "yes",
+            "higher": "yes",
+            "internet": "no",
+            "romantic": "no",
+            "famrel": 4,
+            "freetime": 3,
+            "goout": 2,
+            "Dalc": 1,
+            "Walc": 3,
+            "health": 5,
+            "absences": 0,
+            "G1": 6,
+            "G2": 5
+          },
+          "sample_actual_g3": 0.0
+        }
+      }
+    },
+    "portuguese": {
+      "subject": "por",
+      "dataset_file": "student_por_clean.csv",
+      "total_rows": 649,
+      "n_train": 519,
+      "n_test": 130,
+      "pass_threshold_g3": 10,
+      "at_risk_rate_train": 0.1541,
+      "g3_mean_train": 11.911,
+      "feature_sets": {
+        "early": {
+          "features": [
+            "school",
+            "sex",
+            "age",
+            "address",
+            "famsize",
+            "Pstatus",
+            "Medu",
+            "Fedu",
+            "Mjob",
+            "Fjob",
+            "reason",
+            "guardian",
+            "traveltime",
+            "studytime",
+            "failures",
+            "schoolsup",
+            "famsup",
+            "paid",
+            "activities",
+            "nursery",
+            "higher",
+            "internet",
+            "romantic",
+            "famrel",
+            "freetime",
+            "goout",
+            "Dalc",
+            "Walc",
+            "health",
+            "absences"
+          ],
+          "reg_model_file": "academic_perf_por_early_reg.joblib",
+          "cls_model_file": "academic_perf_por_early_cls.joblib",
+          "selected_regressor": "Gradient Boosting Regressor",
+          "selected_classifier": "Random Forest Classifier",
+          "uncertainty_rmse": 2.917,
+          "regression_comparison": [
+            {
+              "model": "Ridge Regression",
+              "cv_rmse": 2.66,
+              "test_mae": 2.206,
+              "test_rmse": 3.102,
+              "test_r2": 0.242
+            },
+            {
+              "model": "Random Forest Regressor",
+              "cv_rmse": 2.617,
+              "test_mae": 2.203,
+              "test_rmse": 3.134,
+              "test_r2": 0.226
+            },
+            {
+              "model": "Gradient Boosting Regressor",
+              "cv_rmse": 2.813,
+              "test_mae": 2.08,
+              "test_rmse": 2.917,
+              "test_r2": 0.329
+            }
+          ],
+          "classification_comparison": [
+            {
+              "model": "Logistic Regression",
+              "cv_roc_auc": 0.759,
+              "accuracy": 0.769,
+              "precision": 0.353,
+              "recall": 0.6,
+              "f1": 0.444,
+              "roc_auc": 0.776
+            },
+            {
+              "model": "Random Forest Classifier",
+              "cv_roc_auc": 0.836,
+              "accuracy": 0.838,
+              "precision": 0.462,
+              "recall": 0.3,
+              "f1": 0.364,
+              "roc_auc": 0.834
+            },
+            {
+              "model": "Gradient Boosting Classifier",
+              "cv_roc_auc": 0.776,
+              "accuracy": 0.846,
+              "precision": 0.5,
+              "recall": 0.25,
+              "f1": 0.333,
+              "roc_auc": 0.796
+            }
+          ],
+          "confusion_matrix": [
+            [
+              103,
+              7
+            ],
+            [
+              14,
+              6
+            ]
+          ],
+          "roc_curve": {
+            "fpr": [
+              0.0,
+              0.0091,
+              0.0273,
+              0.0273,
+              0.0364,
+              0.0364,
+              0.0636,
+              0.0636,
+              0.0909,
+              0.0909,
+              0.1,
+              0.1,
+              0.1091,
+              0.1091,
+              0.1364,
+              0.1364,
+              0.1545,
+              0.1545,
+              0.2091,
+              0.2091,
+              0.2273,
+              0.2273,
+              0.3818,
+              0.3818,
+              0.4636,
+              0.4636,
+              0.8091,
+              0.8091,
+              1.0
+            ],
+            "tpr": [
+              0.0,
+              0.0,
+              0.0,
+              0.15,
+              0.15,
+              0.25,
+              0.25,
+              0.35,
+              0.35,
+              0.45,
+              0.45,
+              0.5,
+              0.5,
+              0.55,
+              0.55,
+              0.7,
+              0.7,
+              0.75,
+              0.75,
+              0.8,
+              0.8,
+              0.85,
+              0.85,
+              0.9,
+              0.9,
+              0.95,
+              0.95,
+              1.0,
+              1.0
+            ]
+          },
+          "pr_curve": {
+            "precision": [
+              0.1538,
+              0.1587,
+              0.1639,
+              0.1695,
+              0.1754,
+              0.1818,
+              0.1792,
+              0.1863,
+              0.1939,
+              0.2021,
+              0.2111,
+              0.2209,
+              0.2317,
+              0.2436,
+              0.2568,
+              0.2714,
+              0.2727,
+              0.2903,
+              0.2931,
+              0.3148,
+              0.34,
+              0.3696,
+              0.4048,
+              0.3947,
+              0.4412,
+              0.4667,
+              0.4231,
+              0.4545,
+              0.4444,
+              0.5,
+              0.5,
+              0.5,
+              0.0
+            ],
+            "recall": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.95,
+              0.9,
+              0.9,
+              0.85,
+              0.85,
+              0.85,
+              0.85,
+              0.85,
+              0.75,
+              0.75,
+              0.7,
+              0.55,
+              0.5,
+              0.4,
+              0.35,
+              0.25,
+              0.15,
+              0.0
+            ]
+          },
+          "top_features": {
+            "failures": 0.2694,
+            "absences": 0.0778,
+            "school": 0.0756,
+            "higher": 0.0557,
+            "Fedu": 0.0379,
+            "Walc": 0.0374,
+            "age": 0.0352,
+            "studytime": 0.0332,
+            "reason": 0.0329,
+            "Mjob": 0.0296,
+            "schoolsup": 0.0286,
+            "Fjob": 0.0272
+          },
+          "allowed_values": {
+            "school": [
+              "gp",
+              "ms"
+            ],
+            "sex": [
+              "f",
+              "m"
+            ],
+            "address": [
+              "r",
+              "u"
+            ],
+            "famsize": [
+              "gt3",
+              "le3"
+            ],
+            "Pstatus": [
+              "a",
+              "t"
+            ],
+            "Mjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "Fjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "reason": [
+              "course",
+              "home",
+              "other",
+              "reputation"
+            ],
+            "guardian": [
+              "father",
+              "mother",
+              "other"
+            ],
+            "schoolsup": [
+              "no",
+              "yes"
+            ],
+            "famsup": [
+              "no",
+              "yes"
+            ],
+            "paid": [
+              "no",
+              "yes"
+            ],
+            "activities": [
+              "no",
+              "yes"
+            ],
+            "nursery": [
+              "no",
+              "yes"
+            ],
+            "higher": [
+              "no",
+              "yes"
+            ],
+            "internet": [
+              "no",
+              "yes"
+            ],
+            "romantic": [
+              "no",
+              "yes"
+            ]
+          },
+          "numeric_ranges": {
+            "age": [
+              15.0,
+              22.0
+            ],
+            "Medu": [
+              0.0,
+              4.0
+            ],
+            "Fedu": [
+              0.0,
+              4.0
+            ],
+            "traveltime": [
+              1.0,
+              4.0
+            ],
+            "studytime": [
+              1.0,
+              4.0
+            ],
+            "failures": [
+              0.0,
+              3.0
+            ],
+            "famrel": [
+              1.0,
+              5.0
+            ],
+            "freetime": [
+              1.0,
+              5.0
+            ],
+            "goout": [
+              1.0,
+              5.0
+            ],
+            "Dalc": [
+              1.0,
+              5.0
+            ],
+            "Walc": [
+              1.0,
+              5.0
+            ],
+            "health": [
+              1.0,
+              5.0
+            ],
+            "absences": [
+              0.0,
+              32.0
+            ]
+          },
+          "sample_test_row": {
+            "school": "gp",
+            "sex": "m",
+            "age": 15,
+            "address": "u",
+            "famsize": "gt3",
+            "Pstatus": "t",
+            "Medu": 4,
+            "Fedu": 4,
+            "Mjob": "health",
+            "Fjob": "health",
+            "reason": "other",
+            "guardian": "father",
+            "traveltime": 1,
+            "studytime": 1,
+            "failures": 0,
+            "schoolsup": "no",
+            "famsup": "yes",
+            "paid": "yes",
+            "activities": "no",
+            "nursery": "yes",
+            "higher": "yes",
+            "internet": "yes",
+            "romantic": "no",
+            "famrel": 5,
+            "freetime": 4,
+            "goout": 2,
+            "Dalc": 1,
+            "Walc": 1,
+            "health": 5,
+            "absences": 0
+          },
+          "sample_actual_g3": 12.0
+        },
+        "midterm": {
+          "features": [
+            "school",
+            "sex",
+            "age",
+            "address",
+            "famsize",
+            "Pstatus",
+            "Medu",
+            "Fedu",
+            "Mjob",
+            "Fjob",
+            "reason",
+            "guardian",
+            "traveltime",
+            "studytime",
+            "failures",
+            "schoolsup",
+            "famsup",
+            "paid",
+            "activities",
+            "nursery",
+            "higher",
+            "internet",
+            "romantic",
+            "famrel",
+            "freetime",
+            "goout",
+            "Dalc",
+            "Walc",
+            "health",
+            "absences",
+            "G1",
+            "G2"
+          ],
+          "reg_model_file": "academic_perf_por_midterm_reg.joblib",
+          "cls_model_file": "academic_perf_por_midterm_cls.joblib",
+          "selected_regressor": "Ridge Regression",
+          "selected_classifier": "Random Forest Classifier",
+          "uncertainty_rmse": 1.474,
+          "regression_comparison": [
+            {
+              "model": "Ridge Regression",
+              "cv_rmse": 1.255,
+              "test_mae": 0.847,
+              "test_rmse": 1.474,
+              "test_r2": 0.829
+            },
+            {
+              "model": "Random Forest Regressor",
+              "cv_rmse": 1.256,
+              "test_mae": 0.914,
+              "test_rmse": 1.515,
+              "test_r2": 0.819
+            },
+            {
+              "model": "Gradient Boosting Regressor",
+              "cv_rmse": 1.378,
+              "test_mae": 0.918,
+              "test_rmse": 1.544,
+              "test_r2": 0.812
+            }
+          ],
+          "classification_comparison": [
+            {
+              "model": "Logistic Regression",
+              "cv_roc_auc": 0.954,
+              "accuracy": 0.908,
+              "precision": 0.654,
+              "recall": 0.85,
+              "f1": 0.739,
+              "roc_auc": 0.937
+            },
+            {
+              "model": "Random Forest Classifier",
+              "cv_roc_auc": 0.969,
+              "accuracy": 0.877,
+              "precision": 0.567,
+              "recall": 0.85,
+              "f1": 0.68,
+              "roc_auc": 0.951
+            },
+            {
+              "model": "Gradient Boosting Classifier",
+              "cv_roc_auc": 0.963,
+              "accuracy": 0.9,
+              "precision": 0.667,
+              "recall": 0.7,
+              "f1": 0.683,
+              "roc_auc": 0.921
+            }
+          ],
+          "confusion_matrix": [
+            [
+              97,
+              13
+            ],
+            [
+              3,
+              17
+            ]
+          ],
+          "roc_curve": {
+            "fpr": [
+              0.0,
+              0.0,
+              0.0,
+              0.0091,
+              0.0091,
+              0.0273,
+              0.0273,
+              0.0455,
+              0.0455,
+              0.0545,
+              0.0545,
+              0.1091,
+              0.1091,
+              0.1727,
+              0.1727,
+              0.1909,
+              0.1909,
+              0.2636,
+              0.2636,
+              0.9727,
+              1.0
+            ],
+            "tpr": [
+              0.0,
+              0.05,
+              0.25,
+              0.25,
+              0.55,
+              0.55,
+              0.7,
+              0.7,
+              0.75,
+              0.75,
+              0.8,
+              0.8,
+              0.85,
+              0.85,
+              0.9,
+              0.9,
+              0.95,
+              0.95,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "pr_curve": {
+            "precision": [
+              0.1538,
+              0.1613,
+              0.1667,
+              0.1724,
+              0.1786,
+              0.1852,
+              0.1923,
+              0.2,
+              0.2083,
+              0.2174,
+              0.2273,
+              0.2381,
+              0.25,
+              0.2632,
+              0.2778,
+              0.2941,
+              0.3125,
+              0.3333,
+              0.3571,
+              0.3846,
+              0.3958,
+              0.4318,
+              0.475,
+              0.4722,
+              0.5312,
+              0.5714,
+              0.6667,
+              0.75,
+              0.8125,
+              0.9167,
+              0.875,
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.95,
+              0.95,
+              0.95,
+              0.85,
+              0.85,
+              0.8,
+              0.8,
+              0.75,
+              0.65,
+              0.55,
+              0.35,
+              0.2,
+              0.0
+            ]
+          },
+          "top_features": {
+            "G2": 2.259,
+            "G1": 0.5116,
+            "reason": 0.4978,
+            "Fjob": 0.4237,
+            "schoolsup": 0.2799,
+            "Mjob": 0.2707,
+            "higher": 0.2686,
+            "guardian": 0.2464,
+            "paid": 0.2171,
+            "school": 0.1966,
+            "internet": 0.178,
+            "failures": 0.1697
+          },
+          "allowed_values": {
+            "school": [
+              "gp",
+              "ms"
+            ],
+            "sex": [
+              "f",
+              "m"
+            ],
+            "address": [
+              "r",
+              "u"
+            ],
+            "famsize": [
+              "gt3",
+              "le3"
+            ],
+            "Pstatus": [
+              "a",
+              "t"
+            ],
+            "Mjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "Fjob": [
+              "at_home",
+              "health",
+              "other",
+              "services",
+              "teacher"
+            ],
+            "reason": [
+              "course",
+              "home",
+              "other",
+              "reputation"
+            ],
+            "guardian": [
+              "father",
+              "mother",
+              "other"
+            ],
+            "schoolsup": [
+              "no",
+              "yes"
+            ],
+            "famsup": [
+              "no",
+              "yes"
+            ],
+            "paid": [
+              "no",
+              "yes"
+            ],
+            "activities": [
+              "no",
+              "yes"
+            ],
+            "nursery": [
+              "no",
+              "yes"
+            ],
+            "higher": [
+              "no",
+              "yes"
+            ],
+            "internet": [
+              "no",
+              "yes"
+            ],
+            "romantic": [
+              "no",
+              "yes"
+            ]
+          },
+          "numeric_ranges": {
+            "age": [
+              15.0,
+              22.0
+            ],
+            "Medu": [
+              0.0,
+              4.0
+            ],
+            "Fedu": [
+              0.0,
+              4.0
+            ],
+            "traveltime": [
+              1.0,
+              4.0
+            ],
+            "studytime": [
+              1.0,
+              4.0
+            ],
+            "failures": [
+              0.0,
+              3.0
+            ],
+            "famrel": [
+              1.0,
+              5.0
+            ],
+            "freetime": [
+              1.0,
+              5.0
+            ],
+            "goout": [
+              1.0,
+              5.0
+            ],
+            "Dalc": [
+              1.0,
+              5.0
+            ],
+            "Walc": [
+              1.0,
+              5.0
+            ],
+            "health": [
+              1.0,
+              5.0
+            ],
+            "absences": [
+              0.0,
+              32.0
+            ],
+            "G1": [
+              0.0,
+              19.0
+            ],
+            "G2": [
+              0.0,
+              18.0
+            ]
+          },
+          "sample_test_row": {
+            "school": "gp",
+            "sex": "m",
+            "age": 15,
+            "address": "u",
+            "famsize": "gt3",
+            "Pstatus": "t",
+            "Medu": 4,
+            "Fedu": 4,
+            "Mjob": "health",
+            "Fjob": "health",
+            "reason": "other",
+            "guardian": "father",
+            "traveltime": 1,
+            "studytime": 1,
+            "failures": 0,
+            "schoolsup": "no",
+            "famsup": "yes",
+            "paid": "yes",
+            "activities": "no",
+            "nursery": "yes",
+            "higher": "yes",
+            "internet": "yes",
+            "romantic": "no",
+            "famrel": 5,
+            "freetime": 4,
+            "goout": 2,
+            "Dalc": 1,
+            "Walc": 1,
+            "health": 5,
+            "absences": 0,
+            "G1": 11,
+            "G2": 12
+          },
+          "sample_actual_g3": 12.0
+        }
+      }
+    }
+  },
+  "leakage_note": "Math and Portuguese datasets share 382 overlapping students and are trained separately. The 'early' feature set excludes G1 and G2 to avoid mid-term grade leakage."
+}

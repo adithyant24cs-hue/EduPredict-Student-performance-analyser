@@ -1,17 +1,35 @@
 # EduPredict
 
-**Student dropout prediction and academic performance analysis using machine learning, with automatic reading of PDF student reports.**
+**Student Performance Analysis and Dropout Prediction System — Windows Desktop Application, FastAPI Backend, React Dashboard, and Machine Learning Pipeline.**
 
-EduPredict is a Streamlit web application for teachers and counsellors. It does two separate jobs:
+EduPredict helps educators and counsellors identify students at risk of dropping out or underperforming, analyze academic marksheets (including automated PDF extraction), and generate explainable recommendations and reports—all stored **100% locally** on Windows.
 
-1. **Academic performance analysis.** Upload a student's PDF marksheet (or type the marks in), review and correct the extracted data, and get averages, weak and failed subjects, semester trends, charts and personalised recommendations.
-2. **Dropout risk estimate.** A machine-learning model estimates dropout risk from the student's admission details, finances and first-semester record. It runs **only when every required detail is provided** and never fills in missing values.
+> **Disclaimer:** EduPredict is a statistical decision-support tool. Predicted probabilities and recommendations support educator judgment and must never independently determine a student's academic future.
 
-Everything can be downloaded as a PDF report.
+---
 
-> > **Live demo:** https://edupredict-student-performance-analyser-raqhgxmdubszrgzuf7omjk.streamlit.app/
+## Core Modules
+
+1. **Dashboard:** Live institutional KPIs, latest-per-student risk distribution (`Low`, `Medium`, `High`), daily prediction activity chart, date-range filters, active model overview, and quick actions.
+2. **Student Management:** Full CRUD, search, department & semester filtering, sortable/paginated table, student profile drawer, duplicate ID protection, and CSV export.
+3. **PDF Intelligence:** Drag-and-drop marksheet upload (`.pdf`, max 10 MB / 40 pages), magic-byte validation, PNG page preview, table & metadata extraction (`PyMuPDF`, `pdfplumber`, optional Tesseract OCR), data quality report, editable subject mapping, confirm-before-import into SQLite, and downloadable PDF quality report.
+4. **Dataset Management:** Registry of built-in UCI datasets and user-uploaded `.csv`/`.xlsx`/`.xls` files, schema profiling, missing-value & duplicate diagnostics, cleaning previews, stratified train/test split simulation, and CSV export.
+5. **Dropout Prediction & History:** Strict 20-feature validation against the trained `sem1` Logistic Regression pipeline, per-student numeric drivers, plain-language explanation, historical persistence, and CSV export.
+6. **Academic Performance Prediction:** Dedicated, schema-isolated models trained on UCI Student Performance (`student-mat` & `student-por`) for `G3` final grade forecasting (`0–20` with RMSE uncertainty interval) and Pass/At-Risk classification across **Early Warning** (no `G1`/`G2`) and **Mid-Term** (`G1`/`G2` included) tracks.
+7. **Student Analytics:** Subject performance bands, semester progression trends, attendance threshold checks, database cohort comparison, and risk score history.
+8. **AI Insights & Recommendations:** Deterministic, explainable institutional & individual recommendations quoting exact triggering values, plus an interactive weekly study planner.
+9. **Reports & Exports:** Branded A4 PDF and CSV reports (individual student, institutional summary, dropout risk, model evaluation, dataset registry) built with ReportLab & Matplotlib.
+10. **Model Performance:** Held-out test evaluation center with SVG ROC and Precision-Recall curves, interactive threshold confusion matrices, 9-model benchmark comparison, and feature importance.
+11. **Notifications, Settings & About:** Deduplicated SQLite notifications, Dark/Light theme switching, persisted academic thresholds, local storage diagnostics, and verified academic references.
+
+---
 
 ## Screenshots
+
+### Desktop Application (React + FastAPI)
+![EduPredict Desktop Dashboard](screenshots/desktop/01_dashboard.png)
+
+### Original Core Modules (Streamlit)
 
 | Home dashboard | Dropout prediction |
 |---|---|
@@ -25,116 +43,90 @@ Everything can be downloaded as a PDF report.
 |---|---|
 | ![Recommendations](screenshots/06_recommendations.png) | ![PDF report](screenshots/07_pdf_report.png) |
 
-All screenshots use invented data.
+All screenshots use invented sample data.
 
-## Features
+---
 
-- **PDF report reader** (PyMuPDF, pdfplumber, optional Tesseract OCR): finds the student's name, ID, course, semester, subject marks, SGPA/CGPA, attendance and backlogs. Handles ruled tables, plain text lines, internal + external marks, multi-semester files and scanned PDFs.
-- **Review before use:** every extracted value goes into an editable table with warnings. Missing values stay empty. Nothing is silently assumed.
-- **Performance analysis:** average, highest and lowest marks, failed and weak subjects, strongest and weakest subject, semester trend, GPA and attendance checks. The pass mark and thresholds are set by the user, because institutions differ.
-- **Dropout prediction:** Logistic Regression pipeline (preprocessing and model saved together), with a risk level, the model's alert threshold and a plain-language explanation.
-- **Rule-based recommendations:** each one states the exact value that triggered it, so it can be explained and checked.
-- **Weekly study plan** that gives more hours to weaker subjects.
-- **Downloadable PDF report** built in memory (nothing is written to disk).
-- **Model Performance page:** every figure comes from the saved evaluation results, not typed in by hand.
+## Architecture & Technology Stack
 
-## How the model was built
+- **Desktop Shell:** `pywebview` (native Microsoft Edge WebView2) + PyInstaller (`EduPredict.exe`) + Inno Setup 6 (`EduPredict-Setup-1.0.0.exe`).
+- **Frontend (`desktop/`):** React 19, TypeScript, Vite 8, Tailwind CSS 3, Lucide Icons, CSS design tokens (Dark & Light themes).
+- **Backend (`backend/`):** FastAPI, Uvicorn, Pydantic, SQLite3 (`%USERPROFILE%\.edupredict\edupredict.db`), idempotent startup migrations.
+- **ML & PDF (`app/`, `ml/`, `models/`):** Scikit-learn `1.9.1`, Pandas, NumPy, Joblib, PyMuPDF, pdfplumber, ReportLab, Matplotlib, OpenPyXL.
+- **Legacy Streamlit App (`app/app.py`):** Preserved intact (`streamlit run app/app.py`).
 
-- **Data:** [Predict Students' Dropout and Academic Success](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success) (UCI Machine Learning Repository), students of one Portuguese higher-education institution.
-- **Target:** dropout (1) versus graduate or still enrolled (0). About 32% of training students dropped out.
-- **Features used:** 20 details: admission information, financial status, and first-semester curricular units. Columns that would not be known at the time of prediction, or that describe the national economy, were left out.
-- **Split:** 3,539 training and 885 test students (stratified, random seed 42). Preprocessing is part of the saved scikit-learn pipeline, so training and prediction use identical steps.
-- **Chosen model:** Logistic Regression on the enrollment + first-semester features. Among the three models tried on that feature set it had the highest recall, and it is the easiest to explain.
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md), and [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md).
 
-Results on the held-out test students:
+---
 
-| Data used | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
-|---|---|---|---|---|---|---|
-| Enrollment only | Logistic Regression | 0.754 | 0.594 | 0.736 | 0.657 | 0.836 |
-| **Enrollment + 1st semester** | **Logistic Regression** | **0.858** | **0.762** | **0.810** | **0.785** | **0.912** |
-| Enrollment + 1st semester | Random Forest | 0.852 | 0.793 | 0.729 | 0.760 | 0.909 |
-| Enrollment + 1st semester | Gradient Boosting | 0.860 | 0.768 | 0.806 | 0.787 | 0.909 |
-| Enrollment + 1st and 2nd semester | Logistic Regression | 0.881 | 0.805 | 0.831 | 0.818 | 0.933 |
+## Model & Dataset Summary
 
-Accuracy alone is not enough for dropout prediction, because most students do not drop out. What matters is **recall** (the share of real dropouts the model catches) balanced against **precision** (the share of flagged students who really drop out). The app flags a student at an alert threshold of **40%**: at that threshold the model found **85.2%** of the students who dropped out, and **68.0%** of the students it flagged did drop out.
+### Dropout Prediction Model (`models/dropout_pipeline_sem1.joblib`)
+- **Dataset:** [UCI Predict Students' Dropout and Academic Success](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success) (4,424 rows; stratified 80/20 split: 3,539 train / 885 test).
+- **Selected Model:** Logistic Regression (`class_weight="balanced"`) on 20 enrollment + 1st-semester features.
+- **Held-Out Test Metrics (`n = 885`):** `ROC-AUC = 0.912`; at alert threshold `0.40`: `Recall = 0.852`, `Precision = 0.680`; at `0.50`: `Accuracy = 0.858`, `Recall = 0.810`, `Precision = 0.762`, `F1 = 0.785`.
 
-## Run it on your computer
+### Academic Performance Models (`models/academic_performance_metadata.json`)
+Trained separately on `data/processed/student_math_clean.csv` (395 rows) and `data/processed/student_por_clean.csv` (649 rows) via `ml/training/train_academic_model.py` (never merging datasets due to 382 shared students):
+- **Math Early (no G1/G2, `n_test = 79`):** Gradient Boosting Regressor (`RMSE = 3.861`), Logistic Regression Classifier (`ROC-AUC = 0.727`).
+- **Math Mid-Term (with G1/G2, `n_test = 79`):** Random Forest Regressor (`RMSE = 1.245`), Gradient Boosting Classifier (`ROC-AUC = 0.976`).
+- **Portuguese Early (no G1/G2, `n_test = 130`):** Gradient Boosting Regressor (`RMSE = 2.917`), Random Forest Classifier (`ROC-AUC = 0.834`).
+- **Portuguese Mid-Term (with G1/G2, `n_test = 130`):** Ridge Regression (`RMSE = 1.474`), Random Forest Classifier (`ROC-AUC = 0.951`).
 
-Requirements: Python (developed and tested on 3.14) and Git. Commands are for Windows PowerShell.
+See [docs/ML_METHODOLOGY.md](docs/ML_METHODOLOGY.md) and [docs/DATASET_DOCUMENTATION.md](docs/DATASET_DOCUMENTATION.md).
 
+---
+
+## Development Setup & Windows Packaging
+
+### Run Backend & Frontend in Development
 ```powershell
-git clone https://github.com/adithyant24cs-hue/EduPredict-Student-performance-analyser.git
-cd EduPredict-Student-performance-analyser
-python -m venv venv
-venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-streamlit run app/app.py
+cd C:\Users\adith\EduPredict
+python -m uvicorn backend.main:app --reload
 ```
-
-The app opens at `http://localhost:8501`.
-
-The saved model needs **scikit-learn 1.9.1** (pinned in `requirements.txt`). A different version may fail to load it or give different results.
-
-**Scanned PDFs** need the free [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki) program installed on the computer. Without it, text-based PDFs still work and the app says clearly that OCR is unavailable.
-
-## Project structure
-
-```
-EduPredict/
-├── app/
-│   ├── app.py                   Streamlit web app (6 pages)
-│   ├── pdf_extractor.py         PDF -> student details + marks table
-│   ├── performance_analyzer.py  marks -> statistics and charts
-│   ├── predictor.py             20 details -> dropout risk, using the saved model
-│   ├── recommendations.py       rule-based advice and study plan
-│   ├── report_generator.py      downloadable PDF report
-│   └── utils.py                 form layout, labels, parsing, model-page data
-├── models/
-│   ├── dropout_pipeline_sem1.joblib   saved preprocessing + model
-│   ├── model_metadata.json            evaluation results, allowed values, versions
-│   └── feature_config.json            feature sets used in training
-├── notebooks/                   data understanding to model training (Google Colab)
-├── data/                        raw and cleaned datasets
-├── tests/                       automated tests and a fake-PDF generator
-├── docs/TEST_PLAN.md            manual and automated test plan
-├── screenshots/                 images used in this README
-├── .streamlit/config.toml       theme and upload limit
-└── requirements.txt
-```
-
-## Tests
-
+In a second terminal:
 ```powershell
+cd C:\Users\adith\EduPredict\desktop
+npm install
+npm run dev
+```
+- Frontend: `http://127.0.0.1:5173`
+- Backend Swagger UI: `http://127.0.0.1:8000/docs`
+
+### Build Windows Desktop App & Installer
+```powershell
+cd C:\Users\adith\EduPredict
+powershell -ExecutionPolicy Bypass -File .\packaging\build_windows.ps1
+```
+Outputs `dist_app/EduPredict/EduPredict.exe` and `dist_installer/EduPredict-Setup-1.0.0.exe`. See [docs/INSTALLATION_GUIDE.md](docs/INSTALLATION_GUIDE.md).
+
+---
+
+## Testing
+```powershell
+# Backend, ML, PDF, and End-to-End Integration tests
+python -m pytest tests/test_model_loading.py tests/test_pdf_extractor.py tests/backend/test_api.py tests/integration/test_end_to_end.py -v
+
+# Standalone phase tests
 python tests/test_phase9_10.py
 python tests/test_phase11.py
 python tests/test_phase12.py
 python tests/test_phase13_utils.py
 python tests/test_phase14_integration.py
-python tests/pdf_samples.py            # writes fake test PDFs to tests/sample_pdfs/
 python tests/test_phase15_pdf.py
+
+# Frontend tests & production build
+cd desktop
+npm test
+npm run build
 ```
 
-See [docs/TEST_PLAN.md](docs/TEST_PLAN.md) for the full list of manual test cases.
+---
 
-## Privacy
+## Research References & License
+- Temilade, O. A., et al. (2026). *Edupredict: A Comparative Data Analytics Framework for Student Academic Performance Prediction Using Machine Learning Algorithms.* DOI: `10.5281/zenodo.22981408`.
+- Kumar, M., Singh, A. J., & Handa, D. (2017). *Literature Survey on Educational Dropout Prediction.* IJEME, 7(2), 8–19. DOI: `10.5815/ijeme.2017.02.02`.
+- Realinho, V., et al. (2021). *Predict Students' Dropout and Academic Success.* UCI ML Repository. DOI: `10.24432/C5MC89`.
+- Cortez, P., & Silva, A. (2008). *Using Data Mining to Predict Secondary School Student Performance.* FUBUTEC 2008.
 
-- The app keeps data only in the browser session. Nothing is saved on the server, and "Clear all my data" empties the session.
-- The test PDFs are fake. **Never commit real student documents, screenshots of real students, or generated reports.** `.gitignore` excludes every PDF except those in `docs/`.
-
-## Limitations
-
-- PDF layouts differ between institutions, so extraction is rule-based and can misread unusual formats. That is why every value is shown for review. OCR can misread digits.
-- The model was trained on students of one Portuguese institution. Its course codes and grade scales come from that dataset, so results may not carry over to other colleges or countries.
-- The model's scores are not calibrated probabilities. Use the risk level as a screening signal that helps a person decide whom to talk to, never as a verdict.
-- The model finds patterns associated with dropout. It does not explain why a student leaves.
-- The report font does not cover Indian-language scripts.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License and credits
-
-Released under the [MIT License](LICENSE).
-
-Dataset: Realinho, V., Machado, J., Baptista, L., Martins, M.V. (2021). *Predict Students' Dropout and Academic Success.* UCI Machine Learning Repository. https://doi.org/10.24432/C5MC89 (CC BY 4.0).
+See [docs/research/REFERENCES.md](docs/research/REFERENCES.md) and [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md). Released under the [MIT License](LICENSE).

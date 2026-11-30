@@ -1,4 +1,3 @@
-﻿
 """
 Prediction service integration.
 
@@ -7,11 +6,15 @@ Does not retrain or replace the model.
 """
 
 from app.predictor import (
-    load_model,
-    load_metadata,
-    predict_student as run_prediction,
+    get_alert_threshold,
     get_required_features,
+    load_metadata,
+    load_model,
+    predict_student as run_prediction,
 )
+from app.utils import CODE_LABELS, YES_NO_FEATURES, build_form_spec
+
+MODEL_VERSION = "sem1-logistic-regression"
 
 # Load the existing trained pipeline and metadata once.
 try:
@@ -32,10 +35,19 @@ def get_prediction_features():
             "error": f"Model unavailable: {MODEL_ERROR}",
         }
 
+    required = get_required_features(MODEL)
     return {
         "ok": True,
-        "required_features": get_required_features(MODEL),
-        "total_features": len(get_required_features(MODEL)),
+        "model_version": MODEL_VERSION,
+        "model_name": METADATA.get("model_name", "Logistic Regression"),
+        "feature_set": METADATA.get("feature_set", "sem1"),
+        "alert_threshold": get_alert_threshold(METADATA),
+        "required_features": required,
+        "total_features": len(required),
+        "form_groups": build_form_spec(required, METADATA),
+        "code_labels": CODE_LABELS,
+        "yes_no_features": sorted(YES_NO_FEATURES),
+        "smoke_test_sample": METADATA.get("smoke_test", {}).get("row"),
     }
 
 
@@ -44,15 +56,16 @@ def predict_student(features: dict):
     Generate a dropout prediction using the existing model.
     All original validation and safeguards are preserved.
     """
-
     if MODEL is None:
         return {
             "ok": False,
             "error": f"Model unavailable: {MODEL_ERROR}",
         }
 
-    return run_prediction(
+    result = run_prediction(
         MODEL,
         features,
-        METADATA
+        METADATA,
     )
+    result["model_version"] = MODEL_VERSION
+    return result

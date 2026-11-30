@@ -3,10 +3,11 @@ from pathlib import Path
 
 import pandas as pd
 import pytest
+import sklearn
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from app.utils import load_metadata, load_model, environment_warnings  # noqa: E402
+from app.predictor import load_metadata, load_model  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -48,5 +49,6 @@ def test_unknown_category_does_not_crash(meta, model):
     assert 0.0 <= prob <= 1.0
 
 
-def test_environment_versions_match():
-    assert environment_warnings() == [], environment_warnings()
+def test_environment_versions_match(meta):
+    expected = meta["versions"]["scikit_learn"]
+    assert sklearn.__version__ == expected
