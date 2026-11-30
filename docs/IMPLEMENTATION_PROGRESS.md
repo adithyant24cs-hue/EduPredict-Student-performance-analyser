@@ -1,7 +1,7 @@
 # EduPredict — Implementation Progress
 
-**Last Updated:** 2026-11-30  
-**Current Status:** All 16 Phases Complete
+**Last Updated:** 2026-12-01  
+**Current Status:** All 16 Phases Complete (Including Windows Installer & Dashboard Install Experience)
 
 ## Phase Tracker
 - [x] **Phase 1:** Repository Audit & Research Verification
@@ -27,6 +27,6 @@
 3. **Windows Desktop Packaging:** Packaged with `pywebview` (native Edge WebView2) + FastAPI static/API serving (`backend/main.py`) + PyInstaller (`dist_app/EduPredict/EduPredict.exe`) + Inno Setup 6 (`dist_installer/EduPredict-Setup-1.0.0.exe`), binding dynamically to `127.0.0.1:<free_port>` with clean shutdown and zero manual terminals.
 
 ## Verified Test & Build Results
-- **Frontend (`desktop/`):** `npm test` (Vitest: 4 passed, 0 failed), `npm run build` (`tsc -b && vite build` succeeded in 688 ms).
-- **Backend, ML, PDF & Integration (`pytest`):** `tests/test_model_loading.py`, `tests/test_pdf_extractor.py`, `tests/backend/test_api.py`, `tests/integration/test_end_to_end.py` — 25 passed, 1 skipped (OCR requires Tesseract).
-- **Packaged Executable (`dist_app/EduPredict/EduPredict.exe`):** Verified live startup on `127.0.0.1`, HTTP 200 on `/`, `/api/health`, `/api/dashboard/summary`, and `/api/predictions/schema`.
+- **Frontend (`desktop/`):** `npm test` (Vitest: 6 passed, 0 failed), `npm run build` (`tsc -b && vite build` succeeded in 665 ms).
+- **Backend, ML, PDF & Integration (`pytest`):** `tests/test_model_loading.py`, `tests/test_pdf_extractor.py`, `tests/backend/test_api.py`, `tests/integration/test_end_to_end.py` — 26 passed, 1 skipped (OCR requires Tesseract).
+- **Windows Packaging (`EduPredict.exe` & `EduPredict-Setup-1.0.0.exe`):** Rebuilt cleanly via `packaging/build_windows.ps1` (`EduPredict.exe`: 45,960,651 bytes; `EduPredict-Setup-1.0.0.exe`: 174,548,509 bytes; 0 excluded dev/venv/test directories inside bundle). Verified `desktop_launcher.py` single-instance mutex, `127.0.0.1` backend lifecycle, `/api/system/install-status`, `HEAD /api/system/installer/download` (HTTP 200), pre-migration `edupredict.backup.db` creation, and the Dashboard **Install EduPredict** card (`screenshots/desktop/02_dashboard_install.png`). Note: Direct execution of unsigned local `.exe` binaries on this host is blocked by Windows 11 Smart App Control (`On`) until code-signed.

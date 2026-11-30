@@ -16,6 +16,7 @@ hidden_imports = (
         "app.report_generator",
         "app.utils",
         "backend.main",
+        "backend.api.routes.system",
         "ml.evaluation.evaluate_models",
         "ml.explainability.explain",
         "ml.models.registry",

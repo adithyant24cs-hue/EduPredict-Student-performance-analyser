@@ -1073,4 +1073,37 @@ export function getAbout(): Promise<AboutResponse> {
   return apiRequest("/about");
 }
 
+// ---------- Windows Desktop Install Status ----------
+export interface InstallStatusResponse {
+  application: string;
+  publisher: string;
+  version: string;
+  platform: string;
+  running_in_desktop: boolean;
+  is_installed: boolean;
+  installed_version: string | null;
+  can_launch_installed: boolean;
+  installer_available: boolean;
+  installer_filename: string | null;
+  installer_size_mb: number | null;
+  data_persistence: string;
+  system_requirements: string[];
+}
+
+export function getInstallStatus(): Promise<InstallStatusResponse> {
+  return apiRequest("/system/install-status");
+}
+
+export function getInstallerDownloadUrl(): string {
+  return `${API_BASE_URL}/system/installer/download`;
+}
+
+export function launchInstalledDesktop(): Promise<{
+  ok: boolean;
+  already_running?: boolean;
+  message: string;
+}> {
+  return apiRequest("/system/launch-desktop", { method: "POST" });
+}
+
 export { API_BASE_URL };

@@ -203,6 +203,23 @@ beforeEach(() => {
         application: { name: "EduPredict", version: "1.0.0", primary_model: "Logistic Regression", feature_set: "sem1" },
       });
     }
+    if (url.includes("/system/install-status")) {
+      return okJson({
+        application: "EduPredict",
+        publisher: "EduPredict",
+        version: "1.0.0",
+        platform: "Windows 10 / 11 (64-bit)",
+        running_in_desktop: false,
+        is_installed: false,
+        installed_version: null,
+        can_launch_installed: false,
+        installer_available: true,
+        installer_filename: "EduPredict-Setup-1.0.0.exe",
+        installer_size_mb: 166.4,
+        data_persistence: "Local SQLite",
+        system_requirements: ["Windows 10 or Windows 11 (64-bit)"],
+      });
+    }
     if (url.includes("/about")) {
       return okJson({
         name: "EduPredict",
@@ -273,5 +290,48 @@ describe("EduPredict Desktop App", () => {
 
     fireEvent.click(screen.getByRole("button", { name: /Add Student/i }));
     expect(screen.getByRole("dialog", { name: "Register New Student" })).toBeInTheDocument();
+  });
+
+  it("renders Install EduPredict card with real installer download and opens installation modal", async () => {
+    render(<App />);
+    await waitFor(() => {
+      expect(screen.getByRole("heading", { name: "Install EduPredict" })).toBeInTheDocument();
+    });
+
+    const dlLink = screen.getByRole("link", { name: /Install EduPredict/i });
+    expect(dlLink).toHaveAttribute("href", expect.stringContaining("/system/installer/download"));
+
+    fireEvent.click(screen.getByRole("button", { name: "Installation Guide" }));
+    expect(screen.getByRole("dialog", { name: "Install EduPredict for Windows" })).toBeInTheDocument();
+  });
+
+  it("shows EduPredict is installed when running inside the installed desktop app", async () => {
+    const prev = mockFetch.getMockImplementation();
+    mockFetch.mockImplementation((input: RequestInfo | URL) => {
+      if (String(input).includes("/system/install-status")) {
+        return okJson({
+          application: "EduPredict",
+          publisher: "EduPredict",
+          version: "1.0.0",
+          platform: "Windows 10 / 11 (64-bit)",
+          running_in_desktop: true,
+          is_installed: true,
+          installed_version: "1.0.0",
+          can_launch_installed: false,
+          installer_available: true,
+          installer_filename: "EduPredict-Setup-1.0.0.exe",
+          installer_size_mb: 166.4,
+          data_persistence: "Local SQLite",
+          system_requirements: ["Windows 10 or Windows 11 (64-bit)"],
+        });
+      }
+      return prev ? prev(input) : okJson({});
+    });
+
+    render(<App />);
+    await waitFor(() => {
+      expect(screen.getAllByText(/EduPredict is installed/i).length).toBeGreaterThan(0);
+    });
+    expect(screen.queryByRole("link", { name: /Install EduPredict/i })).not.toBeInTheDocument();
   });
 });

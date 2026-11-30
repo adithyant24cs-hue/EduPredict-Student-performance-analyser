@@ -1,51 +1,54 @@
-# EduPredict Installation Guide
+# EduPredict Windows Installation & Troubleshooting Guide
 
-## Option 1 — Windows Desktop App & Installer
+## 1. Windows Desktop Installer (`dist_installer\EduPredict-Setup-1.0.0.exe`)
+EduPredict is packaged with **PyInstaller** + **pywebview (Edge WebView2)** + **Inno Setup 6** (`packaging/windows/EduPredict.iss`):
+- **Application Name / Publisher:** `EduPredict` (`v1.0.0`)
+- **Platform:** Windows 10 / Windows 11 (64-bit)
+- **Installer Features:** Installation directory selection (`%LOCALAPPDATA%\Programs\EduPredict` by default, no admin rights needed), Start Menu shortcut, optional Desktop shortcut, installation progress & completion screen, and clean uninstallation via Windows Settings or Start Menu.
+- **Data Persistence & Upgrades:** Student records, academic marks, and prediction history are stored in `%USERPROFILE%\.edupredict\edupredict.db`. On startup, `backend/database/migrations.py` automatically creates `edupredict.backup.db` before applying schema updates, so data survives restarts, upgrades, and reinstallation.
 
-### Direct Desktop Launch (Recommended on Smart App Control PCs)
-Because Windows 11 **Smart App Control** (`SmartAppControlState = On`) blocks unsigned locally built `.exe` binaries until code-signed, you can launch the exact same native Edge WebView2 desktop window + local FastAPI server directly via your signed `python.exe`:
-```powershell
-cd C:\Users\adith\EduPredict
-python packaging\desktop_launcher.py
-```
-No manual multi-terminal setup is needed: `desktop_launcher.py` starts FastAPI (serving `desktop/dist/` and `/api/*`) on an available `127.0.0.1` port, checks `/api/health`, opens the WebView2 desktop window, persists data in `%USERPROFILE%\.edupredict\edupredict.db`, and shuts down cleanly on close.
+### Installing via Setup Executable
+1. Download `EduPredict-Setup-1.0.0.exe` from the **Install EduPredict** card on the EduPredict Dashboard (or locate it in `dist_installer\`).
+2. Run `EduPredict-Setup-1.0.0.exe`.
+3. Choose the installation directory and enable **Create a desktop icon** if desired.
+4. Click **Install** and then **Finish** to launch EduPredict.
 
-### Standalone Executable & Windows Installer (`dist_app/` & `dist_installer/`)
-- Standalone executable: `dist_app\EduPredict\EduPredict.exe`
-- Windows installer: `dist_installer\EduPredict-Setup-1.0.0.exe` (compiled with Inno Setup 6.7.3)
-- **Code-Signing Note for Windows 11 Smart App Control:** Both `EduPredict.exe` and `EduPredict-Setup-1.0.0.exe` are built **unsigned**. On machines where **Smart App Control** is `On`, Windows blocks unsigned executables/installers until signed with a trusted Authenticode certificate (configure `SignTool=` in `packaging/windows/EduPredict.iss` for public distribution). On systems without Smart App Control blocking unsigned apps, double-clicking `EduPredict-Setup-1.0.0.exe` installs Start Menu / Desktop shortcuts and clean uninstallation.
+> **Windows 11 Smart App Control Note:** Unsigned locally generated `.exe` binaries (`dist_app\EduPredict\EduPredict.exe` and `dist_installer\EduPredict-Setup-1.0.0.exe`) are blocked on Windows 11 systems where **Smart App Control** is `On` (`SmartAppControlState = On`) until signed with a trusted Authenticode certificate (configure `SignTool=` in `packaging/windows/EduPredict.iss` for public distribution). On this host, launch the identical desktop window directly via the signed Python runtime:
+> ```powershell
+> cd C:\Users\adith\EduPredict
+> python packaging\desktop_launcher.py
+> ```
 
 ---
 
-## Option 2 — Developer Setup (Source Mode)
+## 2. Dashboard "Install EduPredict" Experience
+- **Inside Browser Dev Mode:** Displays Windows 10/11 compatibility, version (`v1.0.0`), an **Install EduPredict** download button (served from `/api/system/installer/download` when `dist_installer\EduPredict-Setup-1.0.0.exe` exists), and an **Installation Guide** modal with requirements and troubleshooting.
+- **When Already Installed / Running as Desktop App:** Displays **EduPredict is installed** with the active version number and offers **Open EduPredict** (when opened in a browser) instead of prompting a duplicate installation.
 
-### Prerequisites
-- Python 3.14+ (matching `scikit-learn==1.9.1`)
-- Node.js 20+ & npm
-- Optional: [Tesseract OCR for Windows](https://github.com/UB-Mannheim/tesseract/wiki) for scanned image-only PDFs
+---
 
-### Backend
+## 3. Developer Setup & Rebuilding the Installer
+### Development Mode
 ```powershell
 cd C:\Users\adith\EduPredict
-pip install -r requirements-desktop.txt
 python -m uvicorn backend.main:app --reload
-```
-API docs: `http://127.0.0.1:8000/docs`
-
-### Frontend
-```powershell
+# In a second terminal:
 cd C:\Users\adith\EduPredict\desktop
 npm install
 npm run dev
 ```
-Frontend URL: `http://127.0.0.1:5173`
-
----
-
-## Option 3 — Rebuilding the Windows Installer
-Ensure Inno Setup 6 (`ISCC.exe`) and PyInstaller are installed, then run:
+### Rebuilding the Windows Installer
 ```powershell
 cd C:\Users\adith\EduPredict
 powershell -ExecutionPolicy Bypass -File .\packaging\build_windows.ps1
 ```
-This builds `desktop/dist/`, generates `packaging/windows/edupredict.ico`, bundles `dist_app/EduPredict/EduPredict.exe`, and compiles `dist_installer/EduPredict-Setup-1.0.0.exe` without including `venv/`, `node_modules/`, or test artifacts.
+
+---
+
+## 4. Troubleshooting
+| Issue | Cause | Solution |
+|---|---|---|
+| **Windows Smart App Control blocks `.exe`** | Unsigned development build on a Smart App Control (`On`) PC | Sign `EduPredict.exe` and `EduPredict-Setup-1.0.0.exe` with an Authenticode certificate, or launch via `python packaging\desktop_launcher.py`. |
+| **"EduPredict is already running"** | Single-instance lock (`Local\EduPredictDesktopSingleInstance`) | Close the existing EduPredict window before launching a new one. |
+| **Backend service error dialog on launch** | Startup timeout or port/DB error | Inspect logs in `%USERPROFILE%\.edupredict\logs\edupredict.log`. |
+| **Scanned PDFs report OCR unavailable** | Tesseract OCR not installed | Install [Tesseract OCR for Windows](https://github.com/UB-Mannheim/tesseract/wiki); text-based PDFs work without it. |

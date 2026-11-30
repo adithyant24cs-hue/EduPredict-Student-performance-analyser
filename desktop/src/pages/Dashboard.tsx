@@ -4,9 +4,13 @@ import {
   AlertTriangle,
   ArrowRight,
   Award,
+  CheckCircle2,
+  Download,
+  ExternalLink,
   FileText,
   History,
   Info,
+  Laptop,
   RefreshCw,
   ShieldCheck,
   UserPlus,
@@ -14,6 +18,7 @@ import {
 } from "lucide-react";
 import ActivityBarChart from "../components/charts/ActivityBarChart";
 import RiskDonutChart from "../components/charts/RiskDonutChart";
+import InstallAppModal, { EduPredictAppIcon } from "../components/InstallAppModal";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
@@ -21,7 +26,15 @@ import ChartCard from "../components/ui/ChartCard";
 import Select from "../components/ui/Select";
 import { Skeleton } from "../components/ui/Skeleton";
 import StatCard from "../components/ui/StatCard";
-import { getDashboardSummary, type DashboardSummary } from "../services/api";
+import { useToast } from "../context/ToastContext";
+import {
+  getDashboardSummary,
+  getInstallStatus,
+  getInstallerDownloadUrl,
+  launchInstalledDesktop,
+  type DashboardSummary,
+  type InstallStatusResponse,
+} from "../services/api";
 import type { PageId } from "../types/navigation";
 
 function riskBadgeLevel(level: string): "low" | "medium" | "high" | "neutral" {
@@ -36,7 +49,11 @@ export default function Dashboard({
 }: {
   onNavigate?: (page: PageId) => void;
 }) {
+  const { notify } = useToast();
   const [summary, setSummary] = useState<DashboardSummary | null>(null);
+  const [installStatus, setInstallStatus] = useState<InstallStatusResponse | null>(null);
+  const [installModalOpen, setInstallModalOpen] = useState(false);
+  const [launchingDesktop, setLaunchingDesktop] = useState(false);
   const [daysFilter, setDaysFilter] = useState<string>("all");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -50,8 +67,12 @@ export default function Dashboard({
 
       const days = windowVal === "all" ? null : Number(windowVal);
       try {
-        const data = await getDashboardSummary(days);
+        const [data, inst] = await Promise.all([
+          getDashboardSummary(days),
+          getInstallStatus().catch(() => null),
+        ]);
         setSummary(data);
+        if (inst) setInstallStatus(inst);
       } catch (err) {
         setError(
           err instanceof Error
@@ -65,6 +86,21 @@ export default function Dashboard({
     },
     [daysFilter]
   );
+
+  const handleLaunchInstalled = async () => {
+    setLaunchingDesktop(true);
+    try {
+      const res = await launchInstalledDesktop();
+      notify(res.message, "success");
+    } catch (err) {
+      notify(
+        err instanceof Error ? err.message : "Could not launch installed EduPredict app.",
+        "error"
+      );
+    } finally {
+      setLaunchingDesktop(false);
+    }
+  };
 
   useEffect(() => {
     void loadDashboard(false, daysFilter);
@@ -504,6 +540,107 @@ export default function Dashboard({
           and must not independently determine a student&apos;s academic future.
         </span>
       </div>
+
+      {/* Install EduPredict Section */}
+      <Card className="border-[var(--primary)]/30">
+        <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
+          <div className="flex items-start gap-4">
+            <EduPredictAppIcon className="h-14 w-14 shrink-0" />
+            <div className="space-y-1.5">
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="text-lg font-bold text-[var(--text-primary)]">
+                  Install EduPredict
+                </h2>
+                <Badge
+                  label={`v${installStatus?.installed_version || installStatus?.version || "1.0.0"}`}
+                  level="info"
+                />
+                <Badge
+                  label={installStatus?.platform || "Windows 10 / 11 (64-bit)"}
+                  level="neutral"
+                />
+                {installStatus?.is_installed ? (
+                  <Badge label="EduPredict is installed" level="low" />
+                ) : installStatus?.installer_available ? (
+                  <Badge label="Installer Available" level="info" />
+                ) : (
+                  <Badge label="Build Installer Required" level="medium" />
+                )}
+              </div>
+
+              <p className="max-w-2xl text-sm text-[var(--text-secondary)]">
+                Experience EduPredict as a dedicated Windows desktop application. Install it
+                on your computer for convenient access to student analytics, dropout
+                prediction and academic insights.
+              </p>
+
+              <p className="text-xs text-[var(--text-muted)]">
+                {installStatus?.running_in_desktop
+                  ? "Running inside the dedicated Windows desktop application with automatic local backend & persistent SQLite storage."
+                  : installStatus?.is_installed
+                  ? "EduPredict is already installed on this Windows PC. Launch the desktop app directly or review setup details."
+                  : installStatus?.installer_available
+                  ? `Verified Windows installer (${installStatus.installer_filename}, ${installStatus.installer_size_mb} MB) ready to download.`
+                  : "Windows installer has not been generated yet. Run packaging/build_windows.ps1 to build EduPredict-Setup-1.0.0.exe."}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            {installStatus?.running_in_desktop ? (
+              <div className="inline-flex items-center gap-2 rounded-lg border border-[var(--success)]/40 bg-[var(--success-soft)] px-3.5 py-2 text-xs font-semibold text-[var(--success)]">
+                <CheckCircle2 className="h-4 w-4" />
+                EduPredict is installed (v{installStatus.installed_version || installStatus.version})
+              </div>
+            ) : installStatus?.is_installed ? (
+              <>
+                {installStatus.can_launch_installed && (
+                  <Button
+                    onClick={() => void handleLaunchInstalled()}
+                    disabled={launchingDesktop}
+                  >
+                    <ExternalLink className="h-4 w-4" />
+                    {launchingDesktop ? "Opening..." : "Open EduPredict"}
+                  </Button>
+                )}
+                <div className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--success)]/40 bg-[var(--success-soft)] px-3 py-2 text-xs font-semibold text-[var(--success)]">
+                  <CheckCircle2 className="h-4 w-4" />
+                  Installed (v{installStatus.installed_version || installStatus.version})
+                </div>
+              </>
+            ) : installStatus?.installer_available ? (
+              <a
+                href={getInstallerDownloadUrl()}
+                download={installStatus.installer_filename || "EduPredict-Setup-1.0.0.exe"}
+                className="inline-flex items-center gap-2 rounded-lg bg-[var(--primary)] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[var(--primary-hover)]"
+              >
+                <Download className="h-4 w-4" />
+                Install EduPredict
+              </a>
+            ) : (
+              <Button onClick={() => setInstallModalOpen(true)}>
+                <Laptop className="h-4 w-4" />
+                Setup Instructions
+              </Button>
+            )}
+
+            <Button
+              variant="secondary"
+              onClick={() => setInstallModalOpen(true)}
+            >
+              Installation Guide
+            </Button>
+          </div>
+        </div>
+      </Card>
+
+      <InstallAppModal
+        open={installModalOpen}
+        onClose={() => setInstallModalOpen(false)}
+        status={installStatus}
+        onLaunchDesktop={() => void handleLaunchInstalled()}
+        launching={launchingDesktop}
+      />
     </div>
   );
 }

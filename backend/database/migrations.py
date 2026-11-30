@@ -1,8 +1,9 @@
 import json
+import shutil
 import sqlite3
 from pathlib import Path
 
-from backend.core.config import MODELS_DIR
+from backend.core.config import MODELS_DIR, get_database_path
 from backend.database.connection import get_connection
 
 COLUMN_MIGRATIONS: dict[str, list[tuple[str, str]]] = {
@@ -92,8 +93,20 @@ def _seed_defaults(connection: sqlite3.Connection) -> None:
         )
 
 
+def _backup_existing_database() -> None:
+    """Create a safe backup before applying schema migrations to an existing DB."""
+    db_path = get_database_path()
+    if db_path.exists() and db_path.stat().st_size > 0:
+        backup_path = db_path.with_name("edupredict.backup.db")
+        try:
+            shutil.copy2(db_path, backup_path)
+        except OSError:
+            pass
+
+
 def run_migrations() -> None:
     """Apply idempotent schema creation, column additions, and default seeds."""
+    _backup_existing_database()
     schema_path = Path(__file__).with_name("schema.sql")
     schema = schema_path.read_text(encoding="utf-8")
 

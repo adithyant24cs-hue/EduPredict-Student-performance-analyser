@@ -19,6 +19,7 @@ from backend.api.routes.predictions import router as predictions_router
 from backend.api.routes.reports import router as reports_router
 from backend.api.routes.settings import router as settings_router
 from backend.api.routes.students import router as students_router
+from backend.api.routes.system import router as system_router
 from backend.core.config import APP_NAME, APP_VERSION, RESOURCE_ROOT, get_cors_origins
 from backend.core.logging_config import configure_logging, shutdown_logging
 from backend.database.migrations import run_migrations
@@ -107,6 +108,7 @@ app.include_router(reports_router, prefix="/api")
 app.include_router(models_router, prefix="/api")
 app.include_router(notifications_router, prefix="/api")
 app.include_router(settings_router, prefix="/api")
+app.include_router(system_router, prefix="/api")
 
 FRONTEND_DIST = RESOURCE_ROOT / "desktop" / "dist"
 if (FRONTEND_DIST / "assets").exists():

@@ -29,6 +29,8 @@ EduPredict helps educators and counsellors identify students at risk of dropping
 ### Desktop Application (React + FastAPI)
 ![EduPredict Desktop Dashboard](screenshots/desktop/01_dashboard.png)
 
+![Install EduPredict Card on Dashboard](screenshots/desktop/02_dashboard_install.png)
+
 ### Original Core Modules (Streamlit)
 
 | Home dashboard | Dropout prediction |
@@ -98,7 +100,8 @@ npm run dev
 cd C:\Users\adith\EduPredict
 powershell -ExecutionPolicy Bypass -File .\packaging\build_windows.ps1
 ```
-Outputs `dist_app/EduPredict/EduPredict.exe` and `dist_installer/EduPredict-Setup-1.0.0.exe`. See [docs/INSTALLATION_GUIDE.md](docs/INSTALLATION_GUIDE.md).
+Outputs `dist_app/EduPredict/EduPredict.exe` and `dist_installer/EduPredict-Setup-1.0.0.exe`.
+The Dashboard also includes a live **Install EduPredict** card (serving `/api/system/installer/download` in browser mode, or showing **EduPredict is installed** in desktop mode) plus an **Installation Guide** modal. See [docs/INSTALLATION_GUIDE.md](docs/INSTALLATION_GUIDE.md) for Windows Smart App Control and troubleshooting details.
 
 ---
 

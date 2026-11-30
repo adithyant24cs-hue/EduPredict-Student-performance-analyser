@@ -12,8 +12,23 @@ else:
     RESOURCE_ROOT = Path(__file__).resolve().parent.parent.parent
 
 MODELS_DIR = RESOURCE_ROOT / "models"
+INSTALLER_DIR = RESOURCE_ROOT / "dist_installer"
 MAX_UPLOAD_MB = int(os.getenv("EDUPREDICT_MAX_UPLOAD_MB", "10"))
 LOG_LEVEL = os.getenv("EDUPREDICT_LOG_LEVEL", "INFO").upper()
+
+
+def is_packaged_desktop() -> bool:
+    return bool(
+        getattr(sys, "frozen", False)
+        or os.getenv("EDUPREDICT_DESKTOP_MODE", "").strip() == "1"
+    )
+
+
+def get_installer_path() -> Path:
+    override = os.getenv("EDUPREDICT_INSTALLER_PATH", "").strip()
+    if override:
+        return Path(override)
+    return INSTALLER_DIR / f"EduPredict-Setup-{APP_VERSION}.exe"
 
 DEFAULT_CORS_ORIGINS = [
     "http://127.0.0.1:5173",

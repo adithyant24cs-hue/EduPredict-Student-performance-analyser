@@ -172,3 +172,33 @@ def test_academic_performance_prediction_and_settings(client):
     assert upd.status_code == 200 and upd.json()["settings"]["theme"] == "light"
     bad = client.put("/api/settings", json={"settings": {"theme": "neon"}})
     assert bad.status_code == 422
+
+
+def test_install_status_and_installer_download(client, tmp_path, monkeypatch):
+    missing_path = tmp_path / "nonexistent.exe"
+    monkeypatch.setenv("EDUPREDICT_INSTALLER_PATH", str(missing_path))
+    st = client.get("/api/system/install-status")
+    assert st.status_code == 200
+    assert st.json()["installer_available"] is False
+    assert client.get("/api/system/installer/download").status_code == 404
+
+    fake_setup = tmp_path / "EduPredict-Setup-1.0.0.exe"
+    fake_setup.write_bytes(b"MZ-test-installer")
+    monkeypatch.setenv("EDUPREDICT_INSTALLER_PATH", str(fake_setup))
+    st2 = client.get("/api/system/install-status")
+    assert st2.status_code == 200 and st2.json()["installer_available"] is True
+    dl = client.get("/api/system/installer/download")
+    assert dl.status_code == 200 and dl.content == b"MZ-test-installer"
+
+    monkeypatch.setenv("EDUPREDICT_DESKTOP_MODE", "1")
+    st3 = client.get("/api/system/install-status")
+    assert st3.json()["running_in_desktop"] is True
+
+    monkeypatch.setattr(sys, "frozen", True, raising=False)
+    st4 = client.get("/api/system/install-status")
+    assert st4.json()["is_installed"] is True
+
+    # Verify pre-migration backup exists after app startup on an existing DB
+    from backend.database.migrations import run_migrations
+    run_migrations()
+    assert (tmp_path / "edupredict.backup.db").exists()
