@@ -1,0 +1,11 @@
+﻿"""
+Academic analytics integration point.
+
+Reuse existing performance_analyzer.py calculations.
+Connect the service to persistent academic records.
+"""
+
+def get_academic_summary(student_id: int):
+    raise NotImplementedError(
+        "Connect the existing academic analysis module."
+    )

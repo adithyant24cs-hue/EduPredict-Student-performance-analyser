@@ -1,0 +1,27 @@
+﻿
+from fastapi import APIRouter, Body
+
+from backend.services.prediction_service import predict_student
+
+router = APIRouter(tags=["Predictions"])
+
+
+@router.post("/predictions/dropout")
+def predict_dropout(features: dict = Body(...)):
+    """
+    Predict student dropout risk using the existing trained model.
+
+    Requires all 20 features used by the trained pipeline.
+    """
+
+    result = predict_student(features)
+    return result
+
+
+@router.get("/predictions/history")
+def prediction_history():
+    """
+    Prediction history will be connected to SQLite later.
+    """
+
+    return {"items": [], "total": 0}

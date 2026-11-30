@@ -1,0 +1,15 @@
+﻿from fastapi import APIRouter
+
+router = APIRouter(tags=["Students"])
+
+
+@router.get("/students")
+def get_students():
+    # TODO: Connect to SQLite student repository.
+    return {"items": [], "total": 0}
+
+
+@router.post("/students")
+def create_student():
+    # TODO: Implement validated student creation.
+    return {"message": "Student creation endpoint scaffolded"}

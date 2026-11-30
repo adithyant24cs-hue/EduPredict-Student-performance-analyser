@@ -1,0 +1,10 @@
+﻿"""
+Recommendation service integration point.
+
+Reuse the existing transparent rule-based recommendation engine.
+"""
+
+def get_recommendations(student_id: int):
+    raise NotImplementedError(
+        "Connect existing recommendations.py."
+    )

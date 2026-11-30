@@ -1,0 +1,11 @@
+﻿"""
+Prediction service integration point.
+
+Reuse the existing predictor.py and its trained model.
+Do not replace the existing preprocessing pipeline.
+"""
+
+def predict_student(features: dict):
+    raise NotImplementedError(
+        "Connect the existing ML predictor after repository audit."
+    )

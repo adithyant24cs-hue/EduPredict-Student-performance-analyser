@@ -1,0 +1,16 @@
+﻿fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-multipart
+scikit-learn==1.9.1
+joblib
+pandas
+numpy
+PyMuPDF
+pdfplumber
+reportlab
+matplotlib
+pyinstaller
+pytest
+httpx

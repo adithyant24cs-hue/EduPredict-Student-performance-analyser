@@ -1,0 +1,15 @@
+﻿from fastapi import APIRouter
+
+router = APIRouter(tags=["Predictions"])
+
+
+@router.post("/predictions/dropout")
+def predict_dropout():
+    # TODO: Connect existing predictor.py and validate 20 features.
+    return {"message": "Prediction endpoint scaffolded"}
+
+
+@router.get("/predictions/history")
+def prediction_history():
+    # TODO: Retrieve actual prediction history from SQLite.
+    return {"items": [], "total": 0}

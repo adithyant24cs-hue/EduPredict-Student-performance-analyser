@@ -1,0 +1,14 @@
+﻿from fastapi import APIRouter
+
+router = APIRouter(tags=["Dashboard"])
+
+
+@router.get("/dashboard/summary")
+def dashboard_summary():
+    # TODO: Calculate statistics from real database records.
+    return {
+        "total_students": 0,
+        "high_risk_students": 0,
+        "medium_risk_students": 0,
+        "low_risk_students": 0
+    }
