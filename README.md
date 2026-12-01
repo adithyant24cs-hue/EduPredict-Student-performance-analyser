@@ -12,10 +12,10 @@ EduPredict helps educators and counsellors identify students at risk of dropping
 
 1. **Dashboard:** Live institutional KPIs, latest-per-student risk distribution (`Low`, `Medium`, `High`), daily prediction activity chart, date-range filters, active model overview, and quick actions.
 2. **Student Management:** Full CRUD, search, department & semester filtering, sortable/paginated table, student profile drawer, duplicate ID protection, and CSV export.
-3. **PDF Intelligence:** Drag-and-drop marksheet upload (`.pdf`, max 10 MB / 40 pages), magic-byte validation, PNG page preview, table & metadata extraction (`PyMuPDF`, `pdfplumber`, optional Tesseract OCR), data quality report, editable subject mapping, confirm-before-import into SQLite, and downloadable PDF quality report.
+3. **PDF Intelligence (Individual + Bulk):** Single-PDF analyzer plus multi-student PDF & multi-file PDF/Excel/CSV batch ingestion, magic-byte validation, OCR fallback (if Tesseract installed), duplicate detection, inline record correction, transactional bulk import, and CSV/Excel/PDF quality & failed-record exports.
 4. **Dataset Management:** Registry of built-in UCI datasets and user-uploaded `.csv`/`.xlsx`/`.xls` files, schema profiling, missing-value & duplicate diagnostics, cleaning previews, stratified train/test split simulation, and CSV export.
-5. **Dropout Prediction & History:** Strict 20-feature validation against the trained `sem1` Logistic Regression pipeline, per-student numeric drivers, plain-language explanation, historical persistence, and CSV export.
-6. **Academic Performance Prediction:** Dedicated, schema-isolated models trained on UCI Student Performance (`student-mat` & `student-por`) for `G3` final grade forecasting (`0–20` with RMSE uncertainty interval) and Pass/At-Risk classification across **Early Warning** (no `G1`/`G2`) and **Mid-Term** (`G1`/`G2` included) tracks.
+5. **Dropout Prediction & History (Individual + Bulk):** Strict 20-feature validation against the trained `sem1` Logistic Regression pipeline across both manual entry and chunked bulk uploads (`.csv`/`.xlsx`/`.xls`/compatible `.pdf`) with column mapping, live progress tracking, idempotent retry, historical persistence, and CSV/Excel/PDF exports.
+6. **Academic Performance Prediction (Individual + Bulk):** Dedicated, schema-isolated models trained on UCI Student Performance (`student-mat` & `student-por`) for `G3` final grade forecasting (`0–20` with RMSE uncertainty interval) and Pass/At-Risk classification, plus bulk UCI forecasting and bulk marksheet cohort evaluation without fabricating missing grades.
 7. **Student Analytics:** Subject performance bands, semester progression trends, attendance threshold checks, database cohort comparison, and risk score history.
 8. **AI Insights & Recommendations:** Deterministic, explainable institutional & individual recommendations quoting exact triggering values, plus an interactive weekly study planner.
 9. **Reports & Exports:** Branded A4 PDF and CSV reports (individual student, institutional summary, dropout risk, model evaluation, dataset registry) built with ReportLab & Matplotlib.
@@ -107,8 +107,8 @@ The Dashboard also includes a live **Install EduPredict** card (serving `/api/sy
 
 ## Testing
 ```powershell
-# Backend, ML, PDF, and End-to-End Integration tests
-python -m pytest tests/test_model_loading.py tests/test_pdf_extractor.py tests/backend/test_api.py tests/integration/test_end_to_end.py -v
+# Backend, ML, PDF, and Bulk + End-to-End Integration tests
+python -m pytest tests/test_model_loading.py tests/test_pdf_extractor.py tests/backend/test_api.py tests/integration/test_end_to_end.py tests/integration/test_bulk_workflows.py -v
 
 # Standalone phase tests
 python tests/test_phase9_10.py

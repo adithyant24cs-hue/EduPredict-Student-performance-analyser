@@ -10,6 +10,9 @@ import {
   Upload,
 } from "lucide-react";
 import Badge from "../components/ui/Badge";
+import BatchHistoryPanel from "../components/bulk/BatchHistoryPanel";
+import BulkUploadWorkflow from "../components/bulk/BulkUploadWorkflow";
+import ModuleModeTabs, { type ModuleTab } from "../components/bulk/ModuleModeTabs";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 import ConfirmDialog from "../components/ui/ConfirmDialog";
@@ -71,6 +74,9 @@ export default function PdfIntelligence({
   const [deleteTarget, setDeleteTarget] = useState<UploadedDocumentItem | null>(null);
   const [deleting, setDeleting] = useState(false);
   const [batchCheckMsg, setBatchCheckMsg] = useState<string | null>(null);
+  const [activeTab, setActiveTab] = useState<ModuleTab>("individual");
+  const [inspectBatchId, setInspectBatchId] = useState<number | null>(null);
+  const [historyRefresh, setHistoryRefresh] = useState(0);
 
   const loadHistory = useCallback(async () => {
     try {
@@ -223,13 +229,43 @@ export default function PdfIntelligence({
             PDF Intelligence
           </h1>
           <p className="mt-1 text-sm text-[var(--text-secondary)]">
-            Upload student marksheet PDFs, review extracted tables, verify quality checks,
-            and confirm before importing into SQLite.
+            Upload single marksheets or multi-student PDF, Excel, and CSV batches, review extracted
+            records, and import validated data into SQLite.
           </p>
         </div>
+        <ModuleModeTabs
+          activeTab={activeTab}
+          onChange={setActiveTab}
+          individualLabel="Individual PDF"
+          bulkLabel="Bulk PDF / Excel / CSV"
+        />
       </header>
 
-      {/* Upload Dropzone */}
+      {activeTab === "bulk" && (
+        <BulkUploadWorkflow
+          module="pdf_intelligence"
+          inspectBatchId={inspectBatchId}
+          onBatchCompleted={() => {
+            setHistoryRefresh((n) => n + 1);
+            void loadHistory();
+          }}
+        />
+      )}
+
+      {activeTab === "history" && (
+        <BatchHistoryPanel
+          module="pdf_intelligence"
+          refreshTrigger={historyRefresh}
+          onInspectBatch={(id) => {
+            setInspectBatchId(id);
+            setActiveTab("bulk");
+          }}
+        />
+      )}
+
+      {activeTab === "individual" && (
+        <>
+          {/* Upload Dropzone */}
       <Card>
         <div
           onDragOver={(e) => {
@@ -699,6 +735,8 @@ export default function PdfIntelligence({
         onConfirm={() => void handleDeleteDoc()}
         onCancel={() => setDeleteTarget(null)}
       />
+        </>
+      )}
     </div>
   );
 }

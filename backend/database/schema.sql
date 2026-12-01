@@ -112,6 +112,48 @@ CREATE TABLE IF NOT EXISTS app_settings (
     setting_value TEXT
 );
 
+CREATE TABLE IF NOT EXISTS batch_jobs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    batch_uid TEXT UNIQUE NOT NULL,
+    module TEXT NOT NULL,
+    original_filename TEXT NOT NULL,
+    file_format TEXT NOT NULL,
+    model_version TEXT,
+    file_hash TEXT,
+    total_records INTEGER DEFAULT 0,
+    valid_records INTEGER DEFAULT 0,
+    processed_records INTEGER DEFAULT 0,
+    succeeded_records INTEGER DEFAULT 0,
+    failed_records INTEGER DEFAULT 0,
+    skipped_records INTEGER DEFAULT 0,
+    progress_pct REAL DEFAULT 0.0,
+    status TEXT DEFAULT 'staged',
+    cancel_requested INTEGER DEFAULT 0,
+    config_json TEXT,
+    summary_json TEXT,
+    error_summary TEXT,
+    created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+    completed_at TEXT
+);
+
+CREATE TABLE IF NOT EXISTS batch_items (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    batch_id INTEGER NOT NULL,
+    row_index INTEGER NOT NULL,
+    record_key TEXT,
+    student_code TEXT,
+    student_name TEXT,
+    raw_data_json TEXT NOT NULL,
+    normalized_data_json TEXT,
+    result_json TEXT,
+    status TEXT DEFAULT 'valid',
+    error_message TEXT,
+    prediction_id INTEGER,
+    created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY(batch_id) REFERENCES batch_jobs(id)
+        ON DELETE CASCADE
+);
+
 CREATE INDEX IF NOT EXISTS idx_student_records
 ON academic_records(student_id);
 
@@ -120,3 +162,9 @@ ON predictions(student_id);
 
 CREATE INDEX IF NOT EXISTS idx_notifications_read
 ON notifications(is_read, created_at);
+
+CREATE INDEX IF NOT EXISTS idx_batch_jobs_module
+ON batch_jobs(module, created_at DESC);
+
+CREATE INDEX IF NOT EXISTS idx_batch_items_batch_status
+ON batch_items(batch_id, status, row_index);

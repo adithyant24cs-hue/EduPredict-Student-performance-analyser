@@ -37,6 +37,7 @@ EduPredict stores all application data locally in SQLite at `%EDUPREDICT_DATA_DI
 | `model_version` | TEXT | Nullable | e.g., `sem1-logistic-regression` |
 | `prediction_type` | TEXT | `DEFAULT 'dropout'` | Model family tag |
 | `details_json` | TEXT | Nullable | Drivers, threshold, warnings, explanation |
+| `batch_item_id` | INTEGER | Nullable | Links prediction to bulk batch item to prevent duplicates on retry |
 | `created_at` | TEXT | `DEFAULT CURRENT_TIMESTAMP` | Historical runs never overwritten |
 
 ### 4. `datasets`
@@ -73,3 +74,10 @@ Key-value persistent application configuration (`setting_key PRIMARY KEY`, `sett
 
 ### 10. `recommendations`
 Stored recommendation entries (`student_id`, `recommendation`, `category`, `priority`, `reason`, `created_at`).
+
+### 11. `batch_jobs`
+Tracks bulk upload and batch execution runs across `pdf_intelligence`, `dropout_prediction`, and `academic_prediction`:
+- `id`, `batch_uid` (`UNIQUE NOT NULL`), `module`, `original_filename`, `file_format`, `model_version`, `file_hash`, `total_records`, `valid_records`, `processed_records`, `succeeded_records`, `failed_records`, `skipped_records`, `progress_pct`, `status`, `cancel_requested`, `config_json`, `summary_json`, `error_summary`, `created_at`, `completed_at` (indexed via `idx_batch_jobs_module`).
+
+### 12. `batch_items`
+Tracks individual student/marksheet records inside a batch (`batch_id` FK -> `batch_jobs(id) ON DELETE CASCADE`, `row_index`, `record_key`, `student_code`, `student_name`, `raw_data_json`, `normalized_data_json`, `result_json`, `status`, `error_message`, `prediction_id`, `created_at`; indexed via `idx_batch_items_batch_status`).

@@ -13,6 +13,7 @@ COLUMN_MIGRATIONS: dict[str, list[tuple[str, str]]] = {
     "predictions": [
         ("prediction_type", "TEXT DEFAULT 'dropout'"),
         ("details_json", "TEXT"),
+        ("batch_item_id", "INTEGER"),
     ],
     "recommendations": [
         ("priority", "TEXT"),

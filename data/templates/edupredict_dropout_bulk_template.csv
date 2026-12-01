@@ -1,0 +1,3 @@
+student_id,student_name,department,semester,Marital status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Admission grade,Displaced,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations)
+1SI23CS045,Asha Rao,Computer Science,1,1,1,2,9670,1,1,131.0,135.9,1,0,1,0,1,18,0,6,6,6,13.166666666666666,0
+1SI23CS046,Karthik S,Computer Science,1,1,1,2,9670,1,1,131.0,135.9,1,1,0,0,0,27,0,6,6,0,0.0,0

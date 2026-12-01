@@ -1106,4 +1106,266 @@ export function launchInstalledDesktop(): Promise<{
   return apiRequest("/system/launch-desktop", { method: "POST" });
 }
 
+// ---------- Unified Bulk Upload & Batch Processing ----------
+export type BulkModuleId =
+  | "pdf_intelligence"
+  | "dropout_prediction"
+  | "academic_prediction";
+
+export interface BulkLimitsResponse {
+  max_file_mb: number;
+  max_files_per_upload: number;
+  max_rows: number;
+  max_pdf_pages: number;
+  chunk_size: number;
+  supported_extensions: string[];
+}
+
+export interface BatchCompatibility {
+  compatible: boolean;
+  mode?: string;
+  model_version?: string;
+  required_features?: string[];
+  present_features?: string[];
+  missing_features?: string[];
+  message?: string;
+}
+
+export interface BatchItem {
+  id: number;
+  batch_id: number;
+  row_index: number;
+  record_key: string | null;
+  student_code: string | null;
+  student_name: string | null;
+  raw_data: Record<string, unknown>;
+  normalized_data: Record<string, unknown>;
+  result: Record<string, unknown> | null;
+  status: string;
+  error_message: string | null;
+  prediction_id: number | null;
+  created_at: string;
+}
+
+export interface BatchJob {
+  id: number;
+  batch_uid: string;
+  module: BulkModuleId;
+  original_filename: string;
+  file_format: string;
+  model_version: string | null;
+  total_records: number;
+  valid_records: number;
+  processed_records: number;
+  succeeded_records: number;
+  failed_records: number;
+  skipped_records: number;
+  progress_pct: number;
+  progress_message: string;
+  status: string;
+  error_summary: string | null;
+  created_at: string;
+  completed_at: string | null;
+  config: {
+    source_columns?: string[];
+    column_mapping?: Record<string, string>;
+    target_fields?: {
+      identifier_fields?: string[];
+      required_model_fields?: string[];
+      all_target_fields?: string[];
+    };
+    academic_subject?: string;
+    academic_feature_set?: string;
+    academic_mode?: string;
+    compatibility?: BatchCompatibility;
+    total_files?: number;
+    total_pages?: number;
+    failed_files?: Array<{ filename: string; error: string }>;
+    warnings?: string[];
+  };
+  summary: {
+    total_files?: number;
+    total_pages?: number;
+    total_records?: number;
+    valid_records?: number;
+    needs_review_records?: number;
+    duplicate_records?: number;
+    failed_records?: number;
+    succeeded_records?: number;
+    skipped_records?: number;
+    missing_fields_count?: number;
+    high_risk_students?: number;
+    medium_risk_students?: number;
+    low_risk_students?: number;
+    average_dropout_probability?: number | null;
+    performance_categories?: Record<string, number>;
+    failed_files?: Array<{ filename: string; error: string }>;
+  };
+  preview_items?: BatchItem[];
+}
+
+export interface BatchItemsPageResponse {
+  total: number;
+  limit: number;
+  offset: number;
+  items: BatchItem[];
+}
+
+export function getBulkLimits(): Promise<BulkLimitsResponse> {
+  return apiRequest("/batches/limits");
+}
+
+export function getBulkTemplateUrl(
+  templateKey: string,
+  format: "csv" | "xlsx" = "csv"
+): string {
+  return `${API_BASE_URL}/batches/templates/${encodeURIComponent(templateKey)}?format=${format}`;
+}
+
+export function stageBulkFiles(
+  module: BulkModuleId,
+  files: File[],
+  options?: {
+    useOcr?: boolean;
+    academicSubject?: string;
+    academicFeatureSet?: string;
+  }
+): Promise<BatchJob> {
+  const form = new FormData();
+  for (const file of files) {
+    form.append("files", file);
+  }
+  form.append("use_ocr", String(Boolean(options?.useOcr)));
+  form.append("academic_subject", options?.academicSubject ?? "math");
+  form.append("academic_feature_set", options?.academicFeatureSet ?? "early");
+  return apiRequest(`/batches/${module}/stage`, {
+    method: "POST",
+    body: form,
+  });
+}
+
+export function updateBatchMapping(
+  batchId: number,
+  columnMapping: Record<string, string>,
+  academicSubject?: string,
+  academicFeatureSet?: string
+): Promise<BatchJob> {
+  return apiRequest(`/batches/${batchId}/mapping`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      column_mapping: columnMapping,
+      academic_subject: academicSubject,
+      academic_feature_set: academicFeatureSet,
+    }),
+  });
+}
+
+export function updateBatchItem(
+  batchId: number,
+  itemId: number,
+  updates: Record<string, unknown>
+): Promise<BatchItem> {
+  return apiRequest(`/batches/${batchId}/items/${itemId}`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(updates),
+  });
+}
+
+export function deleteBatchItem(
+  batchId: number,
+  itemId: number
+): Promise<{ deleted: boolean; item_id: number }> {
+  return apiRequest(`/batches/${batchId}/items/${itemId}`, {
+    method: "DELETE",
+  });
+}
+
+export function startBatchJob(
+  batchId: number,
+  options?: {
+    selected_item_ids?: number[] | null;
+    save_predictions?: boolean;
+    create_missing_students?: boolean;
+    skip_duplicates?: boolean;
+  }
+): Promise<BatchJob> {
+  return apiRequest(`/batches/${batchId}/start`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(options ?? {}),
+  });
+}
+
+export function cancelBatchJob(batchId: number): Promise<BatchJob> {
+  return apiRequest(`/batches/${batchId}/cancel`, { method: "POST" });
+}
+
+export function retryBatchJob(
+  batchId: number,
+  options?: {
+    save_predictions?: boolean;
+    create_missing_students?: boolean;
+  }
+): Promise<BatchJob> {
+  return apiRequest(`/batches/${batchId}/retry`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(options ?? {}),
+  });
+}
+
+export function getBatchStatus(batchId: number): Promise<BatchJob> {
+  return apiRequest(`/batches/${batchId}/status`);
+}
+
+export function getBatchDetails(batchId: number): Promise<BatchJob> {
+  return apiRequest(`/batches/${batchId}`);
+}
+
+export function listBatchItems(
+  batchId: number,
+  params?: {
+    status?: string;
+    risk_level?: string;
+    search?: string;
+    sort_by?: string;
+    sort_dir?: string;
+    limit?: number;
+    offset?: number;
+  }
+): Promise<BatchItemsPageResponse> {
+  const sp = new URLSearchParams();
+  if (params?.status && params.status !== "all") sp.set("status", params.status);
+  if (params?.risk_level && params.risk_level !== "all") sp.set("risk_level", params.risk_level);
+  if (params?.search) sp.set("search", params.search);
+  if (params?.sort_by) sp.set("sort_by", params.sort_by);
+  if (params?.sort_dir) sp.set("sort_dir", params.sort_dir);
+  if (params?.limit) sp.set("limit", String(params.limit));
+  if (params?.offset !== undefined) sp.set("offset", String(params.offset));
+  const q = sp.toString();
+  return apiRequest(`/batches/${batchId}/items${q ? `?${q}` : ""}`);
+}
+
+export function listBatchHistory(module?: BulkModuleId): Promise<{
+  items: BatchJob[];
+  total: number;
+}> {
+  const q = module ? `?module=${encodeURIComponent(module)}` : "";
+  return apiRequest(`/batches${q}`);
+}
+
+export function getBatchExportUrl(
+  batchId: number,
+  format: "csv" | "xlsx" | "pdf",
+  scope: "all" | "succeeded" | "failed" = "all"
+): string {
+  return `${API_BASE_URL}/batches/${batchId}/export?format=${format}&scope=${scope}`;
+}
+
+export function deleteBatchJob(batchId: number): Promise<{ deleted_id: number; message: string }> {
+  return apiRequest(`/batches/${batchId}`, { method: "DELETE" });
+}
+
 export { API_BASE_URL };

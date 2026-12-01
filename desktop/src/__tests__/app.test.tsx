@@ -220,6 +220,19 @@ beforeEach(() => {
         system_requirements: ["Windows 10 or Windows 11 (64-bit)"],
       });
     }
+    if (url.includes("/batches/limits")) {
+      return okJson({
+        max_file_mb: 50,
+        max_files_per_upload: 50,
+        max_rows: 50000,
+        max_pdf_pages: 500,
+        chunk_size: 250,
+        supported_extensions: [".pdf", ".xlsx", ".xls", ".csv"],
+      });
+    }
+    if (url.includes("/batches")) {
+      return okJson({ items: [], total: 0 });
+    }
     if (url.includes("/about")) {
       return okJson({
         name: "EduPredict",
@@ -333,5 +346,42 @@ describe("EduPredict Desktop App", () => {
       expect(screen.getAllByText(/EduPredict is installed/i).length).toBeGreaterThan(0);
     });
     expect(screen.queryByRole("link", { name: /Install EduPredict/i })).not.toBeInTheDocument();
+  });
+
+  it("switches smoothly between Individual, Bulk Upload, and Batch History tabs across enhanced modules", async () => {
+    render(<App />);
+    await waitFor(() => expect(screen.getByText("Student Risk Distribution")).toBeInTheDocument());
+
+    // 1. Dropout Prediction module tabs
+    fireEvent.click(screen.getByRole("button", { name: "Dropout Prediction" }));
+    await waitFor(() => expect(screen.getByRole("tab", { name: "Bulk Prediction" })).toBeInTheDocument());
+    expect(screen.getByRole("tab", { name: "Individual Prediction" })).toHaveAttribute("aria-selected", "true");
+
+    fireEvent.click(screen.getByRole("tab", { name: "Bulk Prediction" }));
+    await waitFor(() => {
+      expect(screen.getByText(/Bulk Upload \(PDF, Excel & CSV\)/i)).toBeInTheDocument();
+    });
+    expect(screen.getByRole("link", { name: /CSV Template/i })).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("tab", { name: "Batch History" }));
+    await waitFor(() => {
+      expect(screen.getByText("Batch Processing History")).toBeInTheDocument();
+    });
+
+    // 2. Academic Prediction module tabs
+    fireEvent.click(screen.getByRole("button", { name: "Academic Prediction" }));
+    await waitFor(() => expect(screen.getByRole("tab", { name: "Bulk Academic Analysis" })).toBeInTheDocument());
+    fireEvent.click(screen.getByRole("tab", { name: "Bulk Academic Analysis" }));
+    await waitFor(() => {
+      expect(screen.getByText(/Academic Track \(if UCI CSV\/Excel\)/i)).toBeInTheDocument();
+    });
+
+    // 3. PDF Intelligence module tabs
+    fireEvent.click(screen.getByRole("button", { name: "PDF Intelligence" }));
+    await waitFor(() => expect(screen.getByRole("tab", { name: /Bulk PDF \/ Excel \/ CSV/i })).toBeInTheDocument());
+    fireEvent.click(screen.getByRole("tab", { name: /Bulk PDF \/ Excel \/ CSV/i }));
+    await waitFor(() => {
+      expect(screen.getByText(/Drag & drop PDF, Excel/i)).toBeInTheDocument();
+    });
   });
 });

@@ -1,6 +1,9 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { GraduationCap, Info, RotateCcw } from "lucide-react";
 import Badge from "../components/ui/Badge";
+import BatchHistoryPanel from "../components/bulk/BatchHistoryPanel";
+import BulkUploadWorkflow from "../components/bulk/BulkUploadWorkflow";
+import ModuleModeTabs, { type ModuleTab } from "../components/bulk/ModuleModeTabs";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 import Input from "../components/ui/Input";
@@ -24,6 +27,9 @@ export default function AcademicPrediction() {
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<AcademicPredictionResponse | null>(null);
+  const [activeTab, setActiveTab] = useState<ModuleTab>("individual");
+  const [inspectBatchId, setInspectBatchId] = useState<number | null>(null);
+  const [historyRefresh, setHistoryRefresh] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -109,23 +115,55 @@ export default function AcademicPrediction() {
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          <Button size="sm" variant="secondary" onClick={handleLoadSample}>
-            Load Held-Out Sample Row
-          </Button>
-          <Button
-            size="sm"
-            variant="ghost"
-            onClick={() => {
-              setValues({});
-              setResult(null);
-            }}
-          >
-            <RotateCcw className="h-3.5 w-3.5" />
-            Clear
-          </Button>
+        <div className="flex flex-wrap items-center gap-3">
+          <ModuleModeTabs
+            activeTab={activeTab}
+            onChange={setActiveTab}
+            individualLabel="Individual Forecast"
+            bulkLabel="Bulk Academic Analysis"
+          />
+          {activeTab === "individual" && (
+            <div className="flex flex-wrap gap-2">
+              <Button size="sm" variant="secondary" onClick={handleLoadSample}>
+                Load Held-Out Sample Row
+              </Button>
+              <Button
+                size="sm"
+                variant="ghost"
+                onClick={() => {
+                  setValues({});
+                  setResult(null);
+                }}
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Clear
+              </Button>
+            </div>
+          )}
         </div>
       </header>
+
+      {activeTab === "bulk" && (
+        <BulkUploadWorkflow
+          module="academic_prediction"
+          inspectBatchId={inspectBatchId}
+          onBatchCompleted={() => setHistoryRefresh((n) => n + 1)}
+        />
+      )}
+
+      {activeTab === "history" && (
+        <BatchHistoryPanel
+          module="academic_prediction"
+          refreshTrigger={historyRefresh}
+          onInspectBatch={(id) => {
+            setInspectBatchId(id);
+            setActiveTab("bulk");
+          }}
+        />
+      )}
+
+      {activeTab === "individual" && (
+        <>
 
       {schema?.leakage_note && (
         <div className="flex items-start gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-xs text-[var(--text-secondary)]">
@@ -331,6 +369,8 @@ export default function AcademicPrediction() {
           )}
         </div>
       </div>
+        </>
+      )}
     </div>
   );
 }

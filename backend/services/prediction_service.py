@@ -69,3 +69,36 @@ def predict_student(features: dict):
     )
     result["model_version"] = MODEL_VERSION
     return result
+
+
+def validate_dropout_schema_compatibility(columns: set[str]) -> dict:
+    """Verify whether mapped columns cover the exact 20 features required by the dropout model."""
+    if MODEL is None:
+        return {
+            "compatible": False,
+            "required_features": [],
+            "present_features": [],
+            "missing_features": [],
+            "message": f"Model unavailable: {MODEL_ERROR}",
+        }
+    required = get_required_features(MODEL)
+    present = [col for col in required if col in columns]
+    missing = [col for col in required if col not in columns]
+    compatible = len(missing) == 0
+    if compatible:
+        message = "All 20 required dropout model features are mapped and ready."
+    else:
+        preview = ", ".join(missing[:6]) + ("..." if len(missing) > 6 else "")
+        message = (
+            f"Incompatible with {MODEL_VERSION}: missing {len(missing)} of {len(required)} "
+            f"required enrollment/sem1 features ({preview}). Semester marksheets alone cannot "
+            f"substitute missing model features."
+        )
+    return {
+        "compatible": compatible,
+        "model_version": MODEL_VERSION,
+        "required_features": required,
+        "present_features": present,
+        "missing_features": missing,
+        "message": message,
+    }

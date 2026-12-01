@@ -8,6 +8,7 @@ from fastapi.staticfiles import StaticFiles
 
 from backend.api.routes.academic_prediction import router as academic_prediction_router
 from backend.api.routes.analytics import router as analytics_router
+from backend.api.routes.batches import router as batches_router
 from backend.api.routes.dashboard import router as dashboard_router
 from backend.api.routes.datasets import router as datasets_router
 from backend.api.routes.health import router as health_router
@@ -109,6 +110,7 @@ app.include_router(models_router, prefix="/api")
 app.include_router(notifications_router, prefix="/api")
 app.include_router(settings_router, prefix="/api")
 app.include_router(system_router, prefix="/api")
+app.include_router(batches_router, prefix="/api")
 
 FRONTEND_DIST = RESOURCE_ROOT / "desktop" / "dist"
 if (FRONTEND_DIST / "assets").exists():

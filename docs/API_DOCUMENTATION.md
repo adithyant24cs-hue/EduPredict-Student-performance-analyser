@@ -55,3 +55,15 @@ All endpoints are served under `/api` by FastAPI (`backend/main.py`). Interactiv
 - `GET /api/models/evaluation` — Held-out test metrics, ROC/PR curves, confusion matrices, threshold analysis, and academic model comparison.
 - `GET /api/notifications`, `POST /api/notifications/{id}/read`, `POST /api/notifications/read-all`, `DELETE /api/notifications/{id}`, `DELETE /api/notifications`.
 - `GET /api/settings`, `PUT /api/settings`.
+
+## Unified Bulk Upload & Batch Processing (`/api/batches`)
+Shared across `pdf_intelligence`, `dropout_prediction`, and `academic_prediction`:
+- `GET /api/batches/limits` — Returns configurable limits (`max_file_mb=50`, `max_files_per_upload=50`, `max_rows=50000`, `max_pdf_pages=500`, `chunk_size=250`, supported extensions `.pdf`, `.xlsx`, `.xls`, `.csv`).
+- `GET /api/batches/templates/{template_key}?format=csv|xlsx` — Downloads ready-to-use templates (`pdf_intelligence`, `dropout_prediction`, `academic_prediction_early`, `academic_prediction_midterm`).
+- `POST /api/batches/{module}/stage` — Accepts multipart `files` (`.pdf`, `.xlsx`, `.xls`, `.csv`), validates file signatures/sizes, splits multi-student PDFs, auto-maps columns, checks schema compatibility, flags duplicates & missing fields, and stores staged items in SQLite.
+- `PUT /api/batches/{batch_id}/mapping` — Applies custom column mappings and re-validates all staged records.
+- `PATCH /api/batches/{batch_id}/items/{item_id}` / `DELETE /api/batches/{batch_id}/items/{item_id}` — Edits/corrects a staged record or removes it from the batch.
+- `POST /api/batches/{batch_id}/start` / `POST /api/batches/{batch_id}/cancel` / `POST /api/batches/{batch_id}/retry` — Runs background chunked execution with per-student error isolation, cooperative cancellation, and idempotent retry (never creating duplicate predictions).
+- `GET /api/batches/{batch_id}/status` & `GET /api/batches/{batch_id}/items` — Live progress (`processed_records`, `progress_pct`, status, risk/category breakdowns) and paginated/searchable/filterable rows.
+- `GET /api/batches/{batch_id}/export?format=csv|xlsx|pdf&scope=all|succeeded|failed` — Formula-safe CSV, Excel workbook, and ReportLab A4 PDF summary/failed-record downloads.
+- `GET /api/batches?module=<module>` / `DELETE /api/batches/{batch_id}` — Lists Batch History and deletes batch records + temporary files.

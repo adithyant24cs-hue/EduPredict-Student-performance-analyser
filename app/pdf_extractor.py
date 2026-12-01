@@ -161,14 +161,19 @@ def ocr_available() -> bool:
 # ----------------------------------------------------------------------------
 # 1. File validation
 # ----------------------------------------------------------------------------
-def validate_pdf_file(file_bytes: bytes, filename: str = "upload.pdf") -> list:
+def validate_pdf_file(
+    file_bytes: bytes,
+    filename: str = "upload.pdf",
+    max_file_mb: int = MAX_FILE_MB,
+    max_pages: int = MAX_PAGES,
+) -> list:
     """Return a list of error messages. An empty list means the file can be processed."""
     errors = []
     if not file_bytes:
         return ["The file is empty."]
     size_mb = len(file_bytes) / (1024 * 1024)
-    if size_mb > MAX_FILE_MB:
-        errors.append(f"The file is {size_mb:.1f} MB. The limit is {MAX_FILE_MB} MB.")
+    if size_mb > max_file_mb:
+        errors.append(f"The file is {size_mb:.1f} MB. The limit is {max_file_mb} MB.")
     if b"%PDF" not in file_bytes[:1024]:
         errors.append("This does not look like a real PDF file (wrong file header). "
                       "Make sure you uploaded a PDF, not a renamed image or document.")
@@ -183,8 +188,8 @@ def validate_pdf_file(file_bytes: bytes, filename: str = "upload.pdf") -> list:
             errors.append("The PDF is password protected. Remove the password and upload it again.")
         elif doc.page_count == 0:
             errors.append("The PDF has no pages.")
-        elif doc.page_count > MAX_PAGES:
-            errors.append(f"The PDF has {doc.page_count} pages. The limit is {MAX_PAGES} pages.")
+        elif doc.page_count > max_pages:
+            errors.append(f"The PDF has {doc.page_count} pages. The limit is {max_pages} pages.")
     finally:
         doc.close()
     return errors
@@ -641,3 +646,242 @@ def validate_extraction(info: dict, subjects: pd.DataFrame) -> list:
     if df["Max Marks"].isna().any():
         add("warning", "Maximum marks are missing for some subjects, so percentages cannot be calculated for them.")
     return issues
+
+
+# ----------------------------------------------------------------------------
+# 6. Multi-student / bulk PDF extraction (page & header boundary aware)
+# ----------------------------------------------------------------------------
+_STUDENT_BLOCK_ANCHOR = re.compile(
+    r"(?=^\s*(?:student\s+name|name\s+of\s+the\s+student)\s*[:\-])",
+    re.IGNORECASE | re.MULTILINE,
+)
+
+
+def _split_page_student_blocks(page_text: str) -> list[str]:
+    """Split a page into multiple text blocks only if multiple student headers appear."""
+    matches = list(_STUDENT_BLOCK_ANCHOR.finditer(page_text or ""))
+    if len(matches) <= 1:
+        return [page_text]
+    blocks = []
+    for idx, m in enumerate(matches):
+        start = 0 if idx == 0 else m.start()
+        end = matches[idx + 1].start() if idx + 1 < len(matches) else len(page_text)
+        chunk = page_text[start:end].strip()
+        if chunk:
+            blocks.append(chunk)
+    return blocks or [page_text]
+
+
+def _extract_key_values_from_text(text: str) -> dict[str, str]:
+    """Extract generic 'Key: Value' pairs from PDF text for feature-table inspection."""
+    kv: dict[str, str] = {}
+    for raw_line in (text or "").splitlines():
+        line = raw_line.strip()
+        if ":" in line:
+            left, right = line.split(":", 1)
+            k = left.strip()
+            v = right.strip()
+            if 1 <= len(k) <= 60 and v:
+                kv[k] = v
+    return kv
+
+
+def extract_multi_student_pdf(
+    file_bytes: bytes,
+    filename: str = "upload.pdf",
+    use_ocr: bool = False,
+    max_file_mb: int = MAX_FILE_MB,
+    max_pages: int = MAX_PAGES,
+) -> dict:
+    """
+    Extract one or many student records from a PDF without collapsing different students together.
+    Returns {ok, filename, method, pages, warnings, errors, students: [...]}.
+    """
+    errors = validate_pdf_file(file_bytes, filename, max_file_mb=max_file_mb, max_pages=max_pages)
+    if errors:
+        return {
+            "ok": False,
+            "filename": filename,
+            "method": "none",
+            "pages": 0,
+            "warnings": [],
+            "errors": errors,
+            "students": [],
+        }
+
+    warnings: list[str] = []
+    try:
+        page_texts = _read_text_pages(file_bytes)
+        pages = len(page_texts)
+        total_chars = sum(len(t.strip()) for t in page_texts)
+        scanned = total_chars < MIN_TEXT_CHARS_PER_PAGE * max(1, pages)
+        method = "text"
+
+        if scanned:
+            if not use_ocr:
+                warnings.append("This PDF looks scanned (no readable text) and OCR is disabled.")
+            elif not ocr_available():
+                return {
+                    "ok": False,
+                    "filename": filename,
+                    "method": "none",
+                    "pages": pages,
+                    "warnings": warnings,
+                    "errors": ["This PDF looks scanned (image-only) and Tesseract OCR is not available."],
+                    "students": [],
+                }
+            else:
+                page_texts = _ocr_pages(file_bytes)
+                method = "ocr"
+
+        joined = "\n\n".join(page_texts)
+        if len(joined.strip()) < MIN_TEXT_CHARS_PER_PAGE:
+            return {
+                "ok": False,
+                "filename": filename,
+                "method": method,
+                "pages": pages,
+                "warnings": warnings,
+                "errors": ["No readable text was found in this PDF (it may be blank)."],
+                "students": [],
+            }
+        if method == "ocr":
+            warnings.append("Text was extracted using OCR; please verify numeric marks carefully.")
+
+        plumber = None
+        if method == "text":
+            try:
+                plumber = pdfplumber.open(io.BytesIO(file_bytes))
+            except Exception:
+                warnings.append("Table parser could not open this PDF; using plain-text fallback.")
+
+        # Collect candidate student segments per page (and split multi-student blocks on a page).
+        raw_segments: list[dict] = []
+        try:
+            for page_idx, p_text in enumerate(page_texts):
+                blocks = _split_page_student_blocks(p_text)
+                if len(blocks) == 1:
+                    sem = _page_semester(p_text)
+                    p_rows = []
+                    if plumber is not None and page_idx < len(plumber.pages):
+                        p_rows = _table_rows_for_page(plumber.pages[page_idx], sem)
+                    if not p_rows:
+                        note = "Read from OCR text - verify" if method == "ocr" else "Read from plain text - verify"
+                        p_rows = _rows_from_text(p_text, sem, note)
+                    raw_segments.append({
+                        "page": page_idx + 1,
+                        "text": p_text,
+                        "info": extract_info(p_text),
+                        "semester_gpas": extract_semester_gpas(p_text),
+                        "rows": p_rows,
+                        "key_values": _extract_key_values_from_text(p_text),
+                    })
+                else:
+                    # Multiple students inside a single page: parse each student block independently.
+                    for blk in blocks:
+                        sem = _page_semester(blk)
+                        note = "Read from OCR text - verify" if method == "ocr" else "Read from plain text - verify"
+                        blk_rows = _rows_from_text(blk, sem, note)
+                        raw_segments.append({
+                            "page": page_idx + 1,
+                            "text": blk,
+                            "info": extract_info(blk),
+                            "semester_gpas": extract_semester_gpas(blk),
+                            "rows": blk_rows,
+                            "key_values": _extract_key_values_from_text(blk),
+                        })
+        finally:
+            if plumber is not None:
+                plumber.close()
+
+        # Group consecutive segments belonging to the same student (e.g., 2-page multi-semester report).
+        groups: list[list[dict]] = []
+        current_key: tuple[str, str] | None = None
+        for seg in raw_segments:
+            sid = str(seg["info"].get("student_id") or "").strip().upper()
+            sname = str(seg["info"].get("student_name") or "").strip().lower()
+            seg_key = (sid, sname)
+            has_identity = bool(sid or sname)
+
+            if not groups:
+                groups.append([seg])
+                current_key = seg_key if has_identity else None
+            elif not has_identity:
+                # Continuation page with no new student header -> attach to previous student
+                groups[-1].append(seg)
+            elif current_key is None:
+                groups[-1].append(seg)
+                current_key = seg_key
+            elif (sid and current_key[0] and sid == current_key[0]) or (
+                not (sid and current_key[0]) and sname and sname == current_key[1]
+            ):
+                groups[-1].append(seg)
+                if sid and not current_key[0]:
+                    current_key = (sid, current_key[1] or sname)
+            else:
+                groups.append([seg])
+                current_key = seg_key
+
+        students_out: list[dict] = []
+        for idx, grp in enumerate(groups, start=1):
+            combined_text = "\n\n".join(g["text"] for g in grp)
+            merged_info = {k: None for k in INFO_FIELDS}
+            for g in grp:
+                for k, v in g["info"].items():
+                    if merged_info.get(k) is None and v is not None:
+                        merged_info[k] = v
+
+            sem_gpas: list = []
+            seen_sem = set()
+            for g in grp:
+                for item in g["semester_gpas"]:
+                    if item["semester"] not in seen_sem:
+                        seen_sem.add(item["semester"])
+                        sem_gpas.append(item)
+            if len(sem_gpas) >= 2:
+                merged_info["sgpa"] = None
+
+            grp_sems = _find_semesters(combined_text)
+            if len(grp_sems) >= 2:
+                merged_info["semester"] = None
+
+            all_rows = [r for g in grp for r in g["rows"]]
+            subjects_df = pd.DataFrame(all_rows, columns=SUBJECT_COLUMNS) if all_rows else empty_subjects_df()
+            subjects_df = clean_subjects_df(subjects_df).drop_duplicates(
+                subset=["Semester", "Subject", "Marks Obtained"], keep="first"
+            ).reset_index(drop=True)
+            issues = validate_extraction(merged_info, subjects_df)
+            kv: dict[str, str] = {}
+            for g in grp:
+                kv.update(g["key_values"])
+
+            students_out.append({
+                "record_index": idx,
+                "source_file": filename,
+                "pages": sorted({g["page"] for g in grp}),
+                "info": merged_info,
+                "subjects": subjects_df,
+                "semester_gpas": sem_gpas,
+                "issues": issues,
+                "key_values": kv,
+            })
+
+        return {
+            "ok": True,
+            "filename": filename,
+            "method": method,
+            "pages": pages,
+            "warnings": warnings,
+            "errors": [],
+            "students": students_out,
+        }
+    except Exception as exc:
+        return {
+            "ok": False,
+            "filename": filename,
+            "method": "none",
+            "pages": 0,
+            "warnings": warnings,
+            "errors": [f"Unexpected error reading {filename} ({type(exc).__name__})."],
+            "students": [],
+        }

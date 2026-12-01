@@ -16,6 +16,7 @@ hidden_imports = (
         "app.report_generator",
         "app.utils",
         "backend.main",
+        "backend.api.routes.batches",
         "backend.api.routes.system",
         "ml.evaluation.evaluate_models",
         "ml.explainability.explain",
@@ -32,6 +33,7 @@ hidden_imports = (
 datas = [
     (str(ROOT / "models"), "models"),
     (str(ROOT / "data" / "processed"), "data/processed"),
+    (str(ROOT / "data" / "templates"), "data/templates"),
     (str(ROOT / "desktop" / "dist"), "desktop/dist"),
     (str(ROOT / "backend" / "database" / "schema.sql"), "backend/database"),
 ]

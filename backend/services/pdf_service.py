@@ -259,6 +259,82 @@ def validate_edited_extraction(info: dict[str, Any], subjects: list[dict[str, An
     }
 
 
+def import_student_marksheet_with_connection(
+    connection,
+    document_id: int | None,
+    target_student_db_id: int | None,
+    create_new_student: bool,
+    info: dict[str, Any],
+    valid_rows: list[dict[str, Any]],
+    attendance: float | None,
+) -> dict[str, Any]:
+    """Insert or update a student's academic records inside an active SQLite transaction."""
+    student_row = None
+    if target_student_db_id is not None:
+        student_row = connection.execute(
+            "SELECT id, student_id, student_name FROM students WHERE id = ?",
+            (target_student_db_id,),
+        ).fetchone()
+        if student_row is None:
+            return {"ok": False, "error": "Selected student was not found."}
+    elif create_new_student:
+        code = str(info.get("student_id") or "").strip()
+        name = str(info.get("student_name") or "").strip()
+        if not code or not name:
+            return {
+                "ok": False,
+                "error": "Student ID and Student Name are required to register a new student.",
+            }
+        existing = connection.execute(
+            "SELECT id, student_id, student_name FROM students WHERE student_id = ?",
+            (code,),
+        ).fetchone()
+        if existing is not None:
+            student_row = existing
+        else:
+            sem = info.get("semester")
+            sem_int = int(float(sem)) if sem is not None and not pd.isna(sem) else None
+            cur = connection.execute(
+                """
+                INSERT INTO students (student_id, student_name, department, semester)
+                VALUES (?, ?, ?, ?)
+                """,
+                (code, name, info.get("course"), sem_int),
+            )
+            student_row = connection.execute(
+                "SELECT id, student_id, student_name FROM students WHERE id = ?",
+                (cur.lastrowid,),
+            ).fetchone()
+    else:
+        return {"ok": False, "error": "Select an existing student or enable creating a new student."}
+
+    db_student_id = student_row["id"]
+    inserted = 0
+    for item in valid_rows:
+        connection.execute(
+            """
+            INSERT INTO academic_records (student_id, semester, subject, marks, max_marks, attendance)
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (
+                db_student_id,
+                item["semester"],
+                item["subject"],
+                item["marks"],
+                item["max_marks"],
+                attendance,
+            ),
+        )
+        inserted += 1
+
+    if document_id is not None:
+        connection.execute(
+            "UPDATE uploaded_documents SET processing_status = ? WHERE id = ?",
+            ("imported", document_id),
+        )
+    return {"ok": True, "student": dict(student_row), "inserted": inserted}
+
+
 def import_extracted_records(
     document_id: int | None,
     target_student_db_id: int | None,
@@ -309,69 +385,20 @@ def import_extracted_records(
     attendance = float(attendance_val) if attendance_val is not None and not pd.isna(attendance_val) else None
 
     with get_connection() as connection:
-        student_row = None
-        if target_student_db_id is not None:
-            student_row = connection.execute(
-                "SELECT id, student_id, student_name FROM students WHERE id = ?",
-                (target_student_db_id,),
-            ).fetchone()
-            if student_row is None:
-                return {"ok": False, "error": "Selected student was not found."}
-        elif create_new_student:
-            code = str(info.get("student_id") or "").strip()
-            name = str(info.get("student_name") or "").strip()
-            if not code or not name:
-                return {
-                    "ok": False,
-                    "error": "Student ID and Student Name are required to register a new student.",
-                }
-            existing = connection.execute(
-                "SELECT id, student_id, student_name FROM students WHERE student_id = ?",
-                (code,),
-            ).fetchone()
-            if existing is not None:
-                student_row = existing
-            else:
-                sem = info.get("semester")
-                sem_int = int(float(sem)) if sem is not None and not pd.isna(sem) else None
-                cur = connection.execute(
-                    """
-                    INSERT INTO students (student_id, student_name, department, semester)
-                    VALUES (?, ?, ?, ?)
-                    """,
-                    (code, name, info.get("course"), sem_int),
-                )
-                student_row = connection.execute(
-                    "SELECT id, student_id, student_name FROM students WHERE id = ?",
-                    (cur.lastrowid,),
-                ).fetchone()
-        else:
-            return {"ok": False, "error": "Select an existing student or enable creating a new student."}
-
+        outcome = import_student_marksheet_with_connection(
+            connection=connection,
+            document_id=document_id,
+            target_student_db_id=target_student_db_id,
+            create_new_student=create_new_student,
+            info=info,
+            valid_rows=valid_rows,
+            attendance=attendance,
+        )
+        if not outcome.get("ok"):
+            return outcome
+        student_row = outcome["student"]
+        inserted = outcome["inserted"]
         db_student_id = student_row["id"]
-        inserted = 0
-        for item in valid_rows:
-            connection.execute(
-                """
-                INSERT INTO academic_records (student_id, semester, subject, marks, max_marks, attendance)
-                VALUES (?, ?, ?, ?, ?, ?)
-                """,
-                (
-                    db_student_id,
-                    item["semester"],
-                    item["subject"],
-                    item["marks"],
-                    item["max_marks"],
-                    attendance,
-                ),
-            )
-            inserted += 1
-
-        if document_id is not None:
-            connection.execute(
-                "UPDATE uploaded_documents SET processing_status = ? WHERE id = ?",
-                ("imported", document_id),
-            )
 
     create_notification(
         title="Academic records imported from PDF",

@@ -13,7 +13,13 @@ else:
 
 MODELS_DIR = RESOURCE_ROOT / "models"
 INSTALLER_DIR = RESOURCE_ROOT / "dist_installer"
+TEMPLATES_DIR = RESOURCE_ROOT / "data" / "templates"
 MAX_UPLOAD_MB = int(os.getenv("EDUPREDICT_MAX_UPLOAD_MB", "10"))
+BULK_MAX_FILE_MB = int(os.getenv("EDUPREDICT_BULK_MAX_FILE_MB", "50"))
+BULK_MAX_FILES_PER_UPLOAD = int(os.getenv("EDUPREDICT_BULK_MAX_FILES", "50"))
+BULK_MAX_ROWS = int(os.getenv("EDUPREDICT_BULK_MAX_ROWS", "50000"))
+BULK_MAX_PDF_PAGES = int(os.getenv("EDUPREDICT_BULK_MAX_PDF_PAGES", "500"))
+BULK_CHUNK_SIZE = int(os.getenv("EDUPREDICT_BULK_CHUNK_SIZE", "250"))
 LOG_LEVEL = os.getenv("EDUPREDICT_LOG_LEVEL", "INFO").upper()
 
 
@@ -65,6 +71,10 @@ def get_logs_dir() -> Path:
     return get_data_dir() / "logs"
 
 
+def get_batch_uploads_dir() -> Path:
+    return get_data_dir() / "batch_uploads"
+
+
 # Backward-compatible module constants
 DATA_DIR = get_data_dir()
 DATABASE_PATH = get_database_path()
@@ -72,6 +82,7 @@ UPLOADS_DIR = get_uploads_dir()
 DATASETS_DIR = get_datasets_dir()
 REPORTS_DIR = get_reports_dir()
 LOGS_DIR = get_logs_dir()
+BATCH_UPLOADS_DIR = get_batch_uploads_dir()
 
 
 def get_cors_origins() -> list[str]:
@@ -87,5 +98,6 @@ def ensure_data_directory() -> None:
         get_datasets_dir(),
         get_reports_dir(),
         get_logs_dir(),
+        get_batch_uploads_dir(),
     ):
         directory.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,5 @@
+student_id,student_name,course,semester,subject,code,marks_obtained,max_marks,grade,attendance,sgpa
+1SI23CS045,Asha Rao,B.E. Computer Science,3,Data Structures,CS301,82,100,A+,88,8.1
+1SI23CS045,Asha Rao,B.E. Computer Science,3,Discrete Mathematics,MA301,69,100,B+,88,8.1
+1SI23CS046,Karthik S,B.E. Computer Science,3,Data Structures,CS301,44,100,C,72,5.9
+1SI23CS046,Karthik S,B.E. Computer Science,3,Discrete Mathematics,MA301,31,100,F,72,5.9

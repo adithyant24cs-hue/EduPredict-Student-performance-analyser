@@ -1,6 +1,9 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { AlertTriangle, CheckCircle2, Info, RotateCcw, Sparkles } from "lucide-react";
 import Badge from "../components/ui/Badge";
+import BatchHistoryPanel from "../components/bulk/BatchHistoryPanel";
+import BulkUploadWorkflow from "../components/bulk/BulkUploadWorkflow";
+import ModuleModeTabs, { type ModuleTab } from "../components/bulk/ModuleModeTabs";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 import Input from "../components/ui/Input";
@@ -36,6 +39,9 @@ export default function DropoutPrediction({
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<DropoutPredictionResult | null>(null);
   const [sampleLoaded, setSampleLoaded] = useState(false);
+  const [activeTab, setActiveTab] = useState<ModuleTab>("individual");
+  const [inspectBatchId, setInspectBatchId] = useState<number | null>(null);
+  const [historyRefresh, setHistoryRefresh] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -145,16 +151,48 @@ export default function DropoutPrediction({
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          <Button variant="secondary" size="sm" onClick={handleLoadSmokeSample}>
-            Load Technical Smoke-Test Row
-          </Button>
-          <Button variant="ghost" size="sm" onClick={handleClear}>
-            <RotateCcw className="h-3.5 w-3.5" />
-            Clear Form
-          </Button>
+        <div className="flex flex-wrap items-center gap-3">
+          <ModuleModeTabs
+            activeTab={activeTab}
+            onChange={setActiveTab}
+            individualLabel="Individual Prediction"
+            bulkLabel="Bulk Prediction"
+          />
+          {activeTab === "individual" && (
+            <div className="flex flex-wrap gap-2">
+              <Button variant="secondary" size="sm" onClick={handleLoadSmokeSample}>
+                Load Technical Smoke-Test Row
+              </Button>
+              <Button variant="ghost" size="sm" onClick={handleClear}>
+                <RotateCcw className="h-3.5 w-3.5" />
+                Clear Form
+              </Button>
+            </div>
+          )}
         </div>
       </header>
+
+      {activeTab === "bulk" && (
+        <BulkUploadWorkflow
+          module="dropout_prediction"
+          inspectBatchId={inspectBatchId}
+          onBatchCompleted={() => setHistoryRefresh((n) => n + 1)}
+        />
+      )}
+
+      {activeTab === "history" && (
+        <BatchHistoryPanel
+          module="dropout_prediction"
+          refreshTrigger={historyRefresh}
+          onInspectBatch={(id) => {
+            setInspectBatchId(id);
+            setActiveTab("bulk");
+          }}
+        />
+      )}
+
+      {activeTab === "individual" && (
+        <>
 
       {sampleLoaded && (
         <div className="flex items-start gap-2 rounded-xl border border-[var(--warning)]/40 bg-[var(--warning-soft)] px-4 py-3 text-xs text-[var(--text-primary)]">
@@ -369,6 +407,8 @@ export default function DropoutPrediction({
           </Card>
         </div>
       </div>
+        </>
+      )}
     </div>
   );
 }

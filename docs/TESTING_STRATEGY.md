@@ -34,6 +34,7 @@ Using Vitest + React Testing Library (or Node test runner + Vite build verificat
 - Loading, empty, and error banner states
 - Production build (`npm run build` -> `tsc -b && vite build`)
 
-### 1.4 End-to-End & Packaged Desktop Tests (`tests/integration/`)
-- Full flow: Register student -> upload PDF -> review & import records -> run prediction -> verify dashboard summary -> verify prediction history -> generate PDF report -> verify notifications.
+### 1.4 End-to-End, Bulk Batch & Packaged Desktop Tests (`tests/integration/`)
+- Full single-student flow (`tests/integration/test_end_to_end.py`): Register student -> upload PDF -> review & import records -> run prediction -> verify dashboard summary -> verify prediction history -> generate PDF report -> verify notifications.
+- Bulk upload & batch processing (`tests/integration/test_bulk_workflows.py`): Single-student & multi-student PDFs, multi-file PDF/Excel/CSV ingestion, duplicate/missing-field checks, inline edit/retry without duplicate predictions, strict 20-feature dropout rejection of marksheet PDFs, 520-row multi-chunk execution, UCI + marksheet bulk academic analysis, CSV/Excel/PDF exports, and spoofed-file signature rejection.
 - Packaged `.exe` / installer verification: install cleanly, launch without manual terminal, verify localhost backend starts, run UI smoke workflow, close app and verify backend process terminates.

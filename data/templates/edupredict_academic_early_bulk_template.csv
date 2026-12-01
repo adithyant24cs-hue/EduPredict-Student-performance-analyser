@@ -1,0 +1,3 @@
+student_id,student_name,department,semester,school,sex,age,address,famsize,Pstatus,Medu,Fedu,Mjob,Fjob,reason,guardian,traveltime,studytime,failures,schoolsup,famsup,paid,activities,nursery,higher,internet,romantic,famrel,freetime,goout,Dalc,Walc,health,absences
+1SI23CS045,Asha Rao,Mathematics,1,ms,m,19,r,gt3,t,1,1,other,services,other,mother,2,1,1,no,no,no,no,yes,yes,no,no,4,3,2,1,3,5,0
+1SI23CS046,Karthik S,Mathematics,1,ms,m,19,r,gt3,t,1,1,other,services,other,mother,2,1,2,no,no,no,no,yes,yes,no,no,4,3,2,1,3,5,14
