@@ -1,0 +1,1001 @@
+student_id,student_name,department,semester,Marital status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Admission grade,Displaced,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations)
+1SI24DR0001,Asha Reddy,B.E. Computer Science,1,1,17,5,171,1,1,122.0,127.3,1,0,1,1,0,20,0,0,0,0,0.0,0
+1SI24DR0002,Meera Menon,B.E. Electronics & Comm.,1,1,1,5,9070,1,1,122.0,124.8,1,0,0,1,0,19,0,6,0,0,0.0,0
+1SI24DR0003,Karthik Patel,B.E. Information Science,1,1,18,4,9254,1,1,119.0,113.1,1,0,0,1,0,22,0,5,5,0,0.0,0
+1SI24DR0004,Ananya Pillai,B.E. Mechanical Engg.,1,1,44,1,9130,1,39,120.0,120.0,0,1,0,0,0,20,2,6,13,3,11.67,0
+1SI24DR0005,Rohan Iyer,B.E. Computer Science,1,1,1,5,9773,1,1,126.0,121.1,0,1,1,0,0,18,0,6,6,4,12.75,0
+1SI24DR0006,Aditya Hegde,B.E. Electronics & Comm.,1,1,1,1,9670,1,1,139.0,130.6,1,0,1,0,0,18,0,6,6,6,12.33,0
+1SI24DR0007,Neha Sharma,B.E. Information Science,1,1,1,1,9500,1,1,136.0,119.3,1,0,1,0,1,18,0,8,8,7,13.21,0
+1SI24DR0008,Neha Sharma,B.E. Mechanical Engg.,1,1,53,1,9254,1,42,110.0,111.8,1,0,1,0,1,21,0,6,7,6,10.57,0
+1SI24DR0009,Nikhil Kulkarni,B.E. Computer Science,1,1,1,1,9773,1,1,127.0,120.7,1,0,1,0,0,20,0,6,6,5,13.2,0
+1SI24DR0010,Sneha Shetty,B.E. Electronics & Comm.,1,1,17,2,9500,1,1,135.0,127.3,1,0,1,0,0,18,0,7,8,7,13.31,0
+1SI24DR0011,Kavya Patel,B.E. Information Science,1,2,7,1,9254,1,3,130.0,130.0,0,0,1,0,0,39,0,6,10,0,0.0,0
+1SI24DR0012,Sneha Shetty,B.E. Mechanical Engg.,1,1,1,3,171,1,1,125.0,115.2,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0013,Nikhil Kulkarni,B.E. Computer Science,1,1,17,3,171,1,1,133.0,126.0,1,0,1,1,1,19,0,0,0,0,0.0,0
+1SI24DR0014,Arjun Das,B.E. Electronics & Comm.,1,1,43,2,9119,1,1,115.0,112.2,1,1,1,1,0,18,0,5,9,2,10.0,0
+1SI24DR0015,Varun Joshi,B.E. Information Science,1,999,15,1,9130,1,1,133.1,100.0,0,0,1,0,0,26,0,6,7,2,12.0,1
+1SI24DR0016,Varun Joshi,B.E. Mechanical Engg.,1,1,17,2,9238,1,1,115.0,116.4,1,0,1,0,0,21,0,6,9,6,11.38,0
+1SI24DR0017,Harsha Sharma,B.E. Computer Science,1,1,1,1,9085,1,1,138.0,131.0,1,0,1,0,0,18,0,5,9,5,12.67,2
+1SI24DR0018,Nandini Bhat,B.E. Electronics & Comm.,1,1,1,1,9147,1,1,135.0,122.1,1,0,1,0,0,20,0,5,6,5,12.0,0
+1SI24DR0019,Tanvi Deshmukh,B.E. Information Science,1,1,17,2,9500,1,1,127.0,118.8,1,0,1,1,0,19,0,7,9,6,12.93,0
+1SI24DR0020,Kiran Hegde,B.E. Mechanical Engg.,1,1,44,1,9003,1,39,150.0,150.0,0,0,1,1,0,21,0,6,15,5,11.86,0
+1SI24DR0021,Harsha Sharma,B.E. Computer Science,1,2,39,1,8014,0,1,130.0,113.5,1,0,1,0,0,36,0,6,0,0,0.0,0
+1SI24DR0022,Surya Reddy,B.E. Electronics & Comm.,1,1,18,1,9853,1,1,123.0,117.4,1,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0023,Kiran Hegde,B.E. Information Science,1,1,1,2,9238,1,1,122.0,118.2,1,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0024,Lakshmi Gupta,B.E. Mechanical Engg.,1,1,17,1,9853,1,1,138.0,124.7,1,0,1,0,0,18,0,6,11,3,12.33,0
+1SI24DR0025,Lakshmi Gupta,B.E. Computer Science,1,1,43,1,9853,1,1,115.0,108.7,1,0,1,0,0,21,0,6,10,3,12.67,0
+1SI24DR0026,Surya Reddy,B.E. Electronics & Comm.,1,1,1,6,9500,1,1,103.0,100.6,1,0,1,0,0,22,0,7,9,5,13.93,0
+1SI24DR0027,Surya Reddy,B.E. Information Science,1,1,17,2,9238,1,1,130.0,127.6,1,0,1,0,0,18,0,6,6,6,11.67,0
+1SI24DR0028,Lakshmi Gupta,B.E. Mechanical Engg.,1,1,17,6,9500,1,1,132.0,132.4,1,0,1,0,1,22,0,7,8,6,13.52,0
+1SI24DR0029,Aarav Pillai,B.E. Computer Science,1,1,44,1,8014,0,39,130.0,133.4,0,0,1,0,1,21,3,6,6,6,11.5,0
+1SI24DR0030,Asha Iyer,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,139.0,126.1,0,0,1,0,1,19,0,6,7,5,12.33,0
+1SI24DR0031,Asha Iyer,B.E. Information Science,1,1,51,1,9853,1,1,139.0,134.0,0,0,1,0,0,21,0,6,0,0,0.0,0
+1SI24DR0032,Vikram Verma,B.E. Mechanical Engg.,1,1,39,1,9991,0,40,130.0,152.0,1,0,1,0,0,27,0,5,0,0,0.0,0
+1SI24DR0033,Vikram Verma,B.E. Computer Science,1,1,7,1,9119,1,3,150.0,150.0,0,0,1,0,0,35,0,5,0,0,0.0,0
+1SI24DR0034,Rohan Chatterjee,B.E. Electronics & Comm.,1,1,18,2,9147,1,1,132.0,119.1,1,1,0,0,0,20,0,5,9,3,10.0,0
+1SI24DR0035,Siddharth Shetty,B.E. Information Science,1,1,39,1,9085,1,1,133.1,162.3,1,0,1,0,0,24,0,6,10,2,11.0,0
+1SI24DR0036,Divya Kulkarni,B.E. Mechanical Engg.,1,1,39,1,9130,1,40,129.0,155.3,1,0,1,0,0,27,0,6,9,5,13.0,0
+1SI24DR0037,Priya Das,B.E. Computer Science,1,1,17,1,9500,1,1,141.0,139.8,1,0,1,0,0,18,0,8,8,8,14.94,0
+1SI24DR0038,Nikhil Nair,B.E. Electronics & Comm.,1,1,1,2,9500,1,1,125.0,114.9,0,0,1,0,0,18,0,7,8,6,13.13,0
+1SI24DR0039,Siddharth Shetty,B.E. Information Science,1,1,44,1,9238,1,39,130.0,131.9,0,0,1,0,1,21,3,6,7,6,12.0,0
+1SI24DR0040,Nikhil Nair,B.E. Mechanical Engg.,1,1,17,1,9070,1,1,127.0,130.2,1,0,1,1,0,19,0,6,6,5,11.4,0
+1SI24DR0041,Nikhil Nair,B.E. Computer Science,1,1,1,1,9773,1,1,127.0,123.2,1,0,1,0,0,18,0,6,12,1,11.0,0
+1SI24DR0042,Sneha Joshi,B.E. Electronics & Comm.,1,2,39,1,9556,1,19,133.1,99.5,1,1,0,0,1,37,0,7,13,1,16.0,0
+1SI24DR0043,Rahul Pillai,B.E. Information Science,1,1,39,1,8014,0,1,100.0,100.0,0,0,1,0,0,34,0,6,0,0,0.0,0
+1SI24DR0044,Rahul Pillai,B.E. Mechanical Engg.,1,1,39,1,9085,1,19,133.1,140.0,0,1,0,0,0,24,2,6,11,3,11.75,0
+1SI24DR0045,Arjun Bhat,B.E. Computer Science,1,1,44,1,9003,1,39,130.0,130.0,0,1,0,0,0,29,0,6,13,3,12.75,0
+1SI24DR0046,Arjun Bhat,B.E. Electronics & Comm.,1,1,17,4,9500,1,1,150.0,130.8,0,0,1,1,1,22,0,7,7,7,14.84,0
+1SI24DR0047,Harsha Rao,B.E. Information Science,1,2,39,1,8014,0,1,120.0,117.0,0,0,1,1,0,33,0,6,8,6,12.0,0
+1SI24DR0048,Pooja Agarwal,B.E. Mechanical Engg.,1,1,1,6,9853,1,1,114.0,110.2,1,0,1,1,0,20,0,6,8,5,12.2,0
+1SI24DR0049,Nandini Reddy,B.E. Computer Science,1,1,17,1,9254,1,1,120.0,125.5,0,0,1,1,0,18,0,5,6,5,12.0,0
+1SI24DR0050,Kiran Patel,B.E. Electronics & Comm.,1,2,39,1,8014,0,1,130.0,110.0,1,0,1,0,0,33,0,6,7,6,11.0,0
+1SI24DR0051,Riya Pillai,B.E. Information Science,1,1,39,1,9003,1,1,133.1,130.0,0,1,1,0,1,30,0,6,6,0,0.0,0
+1SI24DR0052,Riya Pillai,B.E. Mechanical Engg.,1,1,39,1,9085,1,43,160.0,172.0,0,0,1,0,0,26,0,6,0,0,0.0,0
+1SI24DR0053,Riya Pillai,B.E. Computer Science,1,1,17,1,9085,1,1,134.0,131.2,0,0,1,0,0,19,0,5,8,1,11.0,0
+1SI24DR0054,Surya Iyer,B.E. Electronics & Comm.,1,1,51,1,9147,1,1,135.0,118.5,0,0,1,0,0,25,0,5,12,2,10.5,0
+1SI24DR0055,Surya Iyer,B.E. Information Science,1,1,5,3,9085,1,1,141.0,128.8,1,0,1,0,0,19,0,5,9,3,10.33,1
+1SI24DR0056,Lakshmi Verma,B.E. Mechanical Engg.,1,1,1,5,9773,1,1,135.0,124.9,1,0,1,0,0,18,0,6,6,6,13.67,0
+1SI24DR0057,Surya Iyer,B.E. Computer Science,1,1,1,5,9500,1,1,132.0,120.3,1,0,1,0,1,18,0,7,7,7,13.75,0
+1SI24DR0058,Tejas Kamble,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,135.0,134.3,1,0,1,0,0,19,0,5,7,5,14.2,2
+1SI24DR0059,Swathi Sharma,B.E. Information Science,1,1,53,1,9085,1,42,130.0,128.8,0,0,1,0,0,21,7,10,12,8,12.88,0
+1SI24DR0060,Meera Shetty,B.E. Mechanical Engg.,1,4,39,1,9003,1,12,133.1,160.0,0,0,1,0,0,43,13,18,19,18,14.63,0
+1SI24DR0061,Ananya Patel,B.E. Computer Science,1,1,1,1,9500,1,1,141.0,127.8,0,0,1,0,1,19,0,7,7,0,0.0,2
+1SI24DR0062,Meera Shetty,B.E. Electronics & Comm.,1,1,1,5,9670,1,1,133.1,133.0,1,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0063,Ananya Patel,B.E. Information Science,1,1,43,1,9556,1,1,147.0,100.0,0,0,1,0,0,18,0,2,2,0,0.0,0
+1SI24DR0064,Siddharth Joshi,B.E. Mechanical Engg.,1,1,44,1,9085,1,39,140.0,140.0,1,0,1,0,0,21,0,6,11,4,12.75,0
+1SI24DR0065,Karthik Rao,B.E. Computer Science,1,1,17,2,9085,1,1,120.0,115.0,0,0,0,0,0,20,0,5,8,2,10.5,0
+1SI24DR0066,Neha Pillai,B.E. Electronics & Comm.,1,1,17,2,9500,1,1,122.0,131.0,1,0,1,0,0,18,0,7,7,6,12.52,1
+1SI24DR0067,Aditya Sharma,B.E. Information Science,1,1,43,1,9500,1,1,130.0,100.0,0,0,1,0,0,20,0,7,11,6,11.62,0
+1SI24DR0068,Neha Pillai,B.E. Mechanical Engg.,1,1,1,2,9085,1,1,140.0,137.0,0,0,1,0,0,18,0,5,12,5,13.14,2
+1SI24DR0069,Nikhil Agarwal,B.E. Computer Science,1,1,1,1,9147,1,1,127.0,121.8,0,0,1,0,0,18,0,5,5,5,12.6,0
+1SI24DR0070,Priya Bhat,B.E. Electronics & Comm.,1,1,1,2,9147,1,1,120.0,118.6,1,0,1,0,0,19,0,5,8,5,10.8,0
+1SI24DR0071,Kavya Rao,B.E. Information Science,1,1,1,2,9147,1,1,125.0,115.2,0,0,1,0,0,21,0,5,6,0,0.0,0
+1SI24DR0072,Priya Bhat,B.E. Mechanical Engg.,1,2,39,1,8014,0,1,120.0,101.8,0,0,0,0,0,32,0,5,5,0,0.0,0
+1SI24DR0073,Rahul Hegde,B.E. Computer Science,1,1,39,1,9991,0,1,100.0,121.9,0,0,0,0,0,40,0,4,4,0,0.0,0
+1SI24DR0074,Arjun Reddy,B.E. Electronics & Comm.,1,1,7,3,9130,1,3,130.0,130.0,0,1,0,0,0,27,1,5,6,2,11.5,0
+1SI24DR0075,Varun Menon,B.E. Information Science,1,1,17,3,9085,1,1,134.0,120.4,1,0,1,0,0,20,0,5,13,3,11.33,2
+1SI24DR0076,Shreya Patel,B.E. Mechanical Engg.,1,1,17,3,9238,1,1,131.0,122.6,1,0,1,0,0,18,0,6,7,6,13.0,0
+1SI24DR0077,Harsha Pillai,B.E. Computer Science,1,1,17,6,9500,1,1,132.0,128.0,1,0,1,0,0,19,0,7,7,7,13.47,0
+1SI24DR0078,Pooja Gupta,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,138.0,124.9,1,0,1,0,1,18,0,7,9,7,13.24,0
+1SI24DR0079,Pranav Verma,B.E. Information Science,1,1,17,2,9070,1,1,130.0,123.7,1,0,1,0,0,18,0,6,6,6,12.33,0
+1SI24DR0080,Pranav Verma,B.E. Mechanical Engg.,1,1,1,4,9147,1,1,126.0,120.1,1,0,1,0,0,19,0,5,7,5,12.4,0
+1SI24DR0081,Harsha Pillai,B.E. Computer Science,1,1,17,1,9670,1,1,133.0,121.8,1,0,1,1,0,22,0,6,0,0,0.0,0
+1SI24DR0082,Surya Chatterjee,B.E. Electronics & Comm.,1,1,44,1,9070,1,39,120.0,120.0,0,1,0,1,0,20,0,6,11,0,0.0,6
+1SI24DR0083,Lakshmi Kulkarni,B.E. Information Science,1,1,44,1,171,1,39,150.0,150.0,0,0,1,1,0,25,0,0,0,0,0.0,0
+1SI24DR0084,Surya Chatterjee,B.E. Mechanical Engg.,1,1,17,1,9147,1,1,126.0,116.9,0,0,1,1,1,19,0,5,12,3,11.67,0
+1SI24DR0085,Surya Chatterjee,B.E. Computer Science,1,1,43,1,9991,0,1,150.0,100.0,1,0,1,1,0,24,0,5,10,4,11.5,0
+1SI24DR0086,Lakshmi Kulkarni,B.E. Electronics & Comm.,1,1,1,6,9773,1,1,116.0,110.1,1,0,1,0,1,19,0,6,8,6,12.67,0
+1SI24DR0087,Swathi Rao,B.E. Information Science,1,1,1,3,9238,1,1,135.0,121.0,1,0,1,0,1,19,0,6,7,6,11.33,0
+1SI24DR0088,Tejas Shetty,B.E. Mechanical Engg.,1,1,1,3,9500,1,1,141.0,131.7,1,0,1,0,1,19,0,7,10,7,13.61,0
+1SI24DR0089,Vikram Nair,B.E. Computer Science,1,1,17,5,9853,1,1,132.0,119.1,1,0,1,0,1,19,0,6,10,5,12.0,0
+1SI24DR0090,Meera Joshi,B.E. Electronics & Comm.,1,1,17,1,9254,1,1,113.0,117.2,1,0,1,0,0,20,0,6,8,5,11.2,0
+1SI24DR0091,Asha Das,B.E. Information Science,1,2,39,1,9085,1,9,133.1,120.0,1,0,0,1,0,29,0,5,12,0,0.0,4
+1SI24DR0092,Rohan Bhat,B.E. Mechanical Engg.,1,1,39,1,8014,0,1,133.1,118.5,1,0,1,0,0,31,0,6,12,0,0.0,0
+1SI24DR0093,Ananya Sharma,B.E. Computer Science,1,1,7,1,9130,1,3,140.0,140.0,1,0,1,0,0,23,0,6,0,0,0.0,0
+1SI24DR0094,Divya Agarwal,B.E. Electronics & Comm.,1,1,17,4,9119,1,1,129.0,118.9,1,0,1,1,0,18,0,5,9,3,11.67,0
+1SI24DR0095,Neha Hegde,B.E. Information Science,1,1,17,6,9119,1,1,111.0,106.5,1,0,1,1,0,19,0,5,10,3,10.5,0
+1SI24DR0096,Ananya Sharma,B.E. Mechanical Engg.,1,1,1,1,9147,1,1,131.0,126.5,0,0,1,0,1,18,0,5,5,5,10.6,0
+1SI24DR0097,Priya Reddy,B.E. Computer Science,1,1,17,2,9238,1,1,133.0,127.4,1,0,1,0,1,18,0,6,8,6,12.25,0
+1SI24DR0098,Neha Hegde,B.E. Electronics & Comm.,1,1,39,1,8014,0,1,120.0,122.0,0,0,1,0,1,24,0,6,11,5,11.0,0
+1SI24DR0099,Nikhil Gupta,B.E. Information Science,1,1,1,1,9670,1,1,128.0,118.2,0,0,1,0,0,19,0,6,6,6,13.17,0
+1SI24DR0100,Nikhil Gupta,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,127.0,123.9,1,0,1,0,1,18,0,7,9,7,12.86,0
+1SI24DR0101,Aditya Rao,B.E. Computer Science,1,1,1,1,171,1,1,151.0,161.9,1,0,1,0,1,19,0,0,0,0,0.0,0
+1SI24DR0102,Nikhil Gupta,B.E. Electronics & Comm.,1,4,39,1,9238,1,19,133.1,103.5,0,0,0,0,0,44,0,6,0,0,0.0,0
+1SI24DR0103,Rahul Patel,B.E. Information Science,1,4,39,2,9147,1,19,133.1,116.4,0,1,0,1,0,70,0,5,5,0,0.0,0
+1SI24DR0104,Kavya Pillai,B.E. Mechanical Engg.,1,1,17,2,9147,1,1,116.0,114.6,1,0,1,0,0,19,0,5,15,2,10.75,0
+1SI24DR0105,Rahul Patel,B.E. Computer Science,1,1,17,5,9853,1,1,117.0,114.6,1,0,1,0,0,19,0,6,11,4,13.25,0
+1SI24DR0106,Pooja Verma,B.E. Electronics & Comm.,1,1,17,2,9556,1,1,133.1,108.0,0,0,1,0,0,20,0,7,8,7,12.46,0
+1SI24DR0107,Arjun Iyer,B.E. Information Science,1,1,17,1,9500,1,1,131.0,132.3,1,0,1,0,0,19,0,7,7,6,11.68,0
+1SI24DR0108,Pranav Kulkarni,B.E. Mechanical Engg.,1,1,39,1,9853,1,1,130.0,102.5,0,0,1,0,0,27,0,6,9,5,13.2,0
+1SI24DR0109,Nandini Chatterjee,B.E. Computer Science,1,1,1,5,9853,1,1,141.0,133.0,1,0,1,0,0,18,0,6,8,5,12.4,0
+1SI24DR0110,Shreya Sharma,B.E. Electronics & Comm.,1,1,7,1,9500,1,3,140.0,140.0,0,0,1,0,0,33,2,7,8,6,14.35,0
+1SI24DR0111,Tanvi Shetty,B.E. Information Science,1,1,39,1,8014,0,1,140.0,115.5,0,0,0,1,0,33,0,6,6,1,11.0,0
+1SI24DR0112,Kiran Rao,B.E. Mechanical Engg.,1,1,7,3,9130,1,3,130.0,130.0,0,0,0,1,0,41,0,5,9,0,0.0,4
+1SI24DR0113,Tanvi Shetty,B.E. Computer Science,1,1,39,1,9991,0,1,133.1,143.2,0,0,1,1,0,35,0,5,5,0,0.0,0
+1SI24DR0114,Tanvi Shetty,B.E. Electronics & Comm.,1,1,17,1,9853,1,1,147.0,142.8,1,0,1,0,0,23,0,6,11,2,10.0,0
+1SI24DR0115,Tejas Joshi,B.E. Information Science,1,1,39,1,9085,1,39,120.0,137.7,1,0,0,1,0,41,3,3,3,3,12.33,0
+1SI24DR0116,Tejas Joshi,B.E. Mechanical Engg.,1,1,1,1,9254,1,1,125.0,121.5,0,0,1,0,1,21,0,6,7,6,12.0,0
+1SI24DR0117,Lakshmi Nair,B.E. Computer Science,1,1,1,4,9500,1,1,142.0,129.8,1,0,1,0,0,18,0,8,8,7,12.24,0
+1SI24DR0118,Vikram Agarwal,B.E. Electronics & Comm.,1,1,18,6,9500,1,1,126.0,122.8,1,0,1,0,0,18,0,8,8,8,12.93,0
+1SI24DR0119,Tejas Joshi,B.E. Information Science,1,1,1,1,9853,1,1,130.0,131.8,0,0,1,0,0,18,0,7,9,7,12.57,0
+1SI24DR0120,Swathi Pillai,B.E. Mechanical Engg.,1,1,1,4,9238,1,1,127.0,127.4,1,0,1,0,0,20,0,6,8,6,11.17,0
+1SI24DR0121,Ananya Rao,B.E. Computer Science,1,1,5,1,171,1,1,137.0,144.7,1,0,1,1,0,20,0,0,0,0,0.0,0
+1SI24DR0122,Rohan Reddy,B.E. Electronics & Comm.,1,1,15,1,9147,1,1,133.1,100.0,0,1,1,1,0,40,0,5,10,1,11.0,0
+1SI24DR0123,Rohan Reddy,B.E. Information Science,1,1,17,6,9773,1,1,126.0,119.0,1,0,1,0,0,18,0,6,0,0,0.0,0
+1SI24DR0124,Ananya Rao,B.E. Mechanical Engg.,1,4,39,1,9670,1,1,140.0,170.0,0,1,0,1,0,53,0,6,11,3,14.33,0
+1SI24DR0125,Karthik Hegde,B.E. Computer Science,1,1,43,1,9670,1,1,141.0,133.3,1,0,1,1,0,18,0,6,13,4,13.75,0
+1SI24DR0126,Siddharth Menon,B.E. Electronics & Comm.,1,1,39,1,9254,1,19,133.1,124.5,0,0,1,0,1,36,0,6,7,6,13.71,0
+1SI24DR0127,Siddharth Menon,B.E. Information Science,1,1,1,2,9500,1,1,131.0,128.3,1,0,1,0,1,18,0,8,8,7,12.64,0
+1SI24DR0128,Divya Gupta,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,149.0,136.0,0,0,1,0,1,18,0,7,7,6,12.92,0
+1SI24DR0129,Priya Iyer,B.E. Computer Science,1,1,43,1,9130,1,1,140.0,140.0,1,0,1,0,1,20,0,6,8,6,15.62,0
+1SI24DR0130,Sneha Kamble,B.E. Electronics & Comm.,1,1,43,1,9773,1,1,122.0,126.9,0,0,1,0,0,21,0,6,8,6,11.71,0
+1SI24DR0131,Priya Iyer,B.E. Information Science,1,2,39,1,9119,1,1,110.0,150.0,1,0,1,1,0,46,0,5,6,0,0.0,0
+1SI24DR0132,Priya Iyer,B.E. Mechanical Engg.,1,1,44,1,9130,1,39,150.0,150.0,0,0,0,1,0,22,0,5,5,0,0.0,0
+1SI24DR0133,Kavya Hegde,B.E. Computer Science,1,1,1,1,9147,1,1,108.0,107.0,0,1,0,0,0,19,0,5,14,0,0.0,0
+1SI24DR0134,Sneha Kamble,B.E. Electronics & Comm.,1,1,17,1,9670,1,1,113.0,106.7,1,1,1,0,0,20,0,6,10,2,11.67,0
+1SI24DR0135,Pooja Kulkarni,B.E. Information Science,1,1,39,1,9500,1,1,120.0,149.0,0,0,0,1,0,36,0,6,15,2,11.5,0
+1SI24DR0136,Shreya Rao,B.E. Mechanical Engg.,1,2,7,1,9991,0,43,140.0,140.0,0,0,1,0,0,33,2,6,7,6,15.33,0
+1SI24DR0137,Pooja Kulkarni,B.E. Computer Science,1,2,7,1,9147,1,3,130.0,130.0,0,0,1,0,0,45,0,5,6,5,11.0,0
+1SI24DR0138,Pranav Nair,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,135.0,133.3,0,0,1,0,1,20,0,6,6,6,12.0,0
+1SI24DR0139,Pranav Nair,B.E. Information Science,1,1,43,1,9500,1,1,120.0,112.0,1,0,1,0,1,19,0,8,15,7,11.57,0
+1SI24DR0140,Pranav Nair,B.E. Mechanical Engg.,1,1,1,2,9254,1,1,140.0,123.6,1,0,1,0,0,18,0,6,10,6,12.86,0
+1SI24DR0141,Harsha Patel,B.E. Computer Science,1,1,39,1,9119,1,19,133.1,96.7,0,0,1,1,1,29,0,5,6,0,0.0,0
+1SI24DR0142,Surya Bhat,B.E. Electronics & Comm.,1,1,1,1,171,1,1,163.0,143.1,0,0,1,1,0,18,0,0,0,0,0.0,0
+1SI24DR0143,Surya Bhat,B.E. Information Science,1,2,39,1,9119,1,1,120.0,140.0,1,0,1,1,0,33,0,5,14,1,18.0,0
+1SI24DR0144,Surya Bhat,B.E. Mechanical Engg.,1,1,44,1,9070,1,39,120.0,119.8,0,0,1,1,0,21,2,7,7,2,12.0,0
+1SI24DR0145,Riya Sharma,B.E. Computer Science,1,1,39,1,9670,1,1,133.1,122.9,0,1,0,1,0,25,0,6,7,3,14.0,0
+1SI24DR0146,Riya Sharma,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,125.0,119.4,1,0,1,0,0,19,0,7,10,6,12.47,0
+1SI24DR0147,Asha Reddy,B.E. Information Science,1,1,16,1,171,1,1,145.0,155.0,1,0,1,0,0,24,11,17,19,11,12.91,0
+1SI24DR0148,Tejas Deshmukh,B.E. Mechanical Engg.,1,1,1,2,9147,1,1,118.0,119.1,1,0,1,0,1,20,0,5,5,5,11.6,0
+1SI24DR0149,Swathi Hegde,B.E. Computer Science,1,1,1,1,9147,1,1,127.0,117.9,0,0,1,0,1,20,5,10,13,9,12.9,0
+1SI24DR0150,Karthik Patel,B.E. Electronics & Comm.,1,1,7,1,9500,1,3,130.0,130.0,0,0,1,0,0,23,0,8,8,8,13.22,0
+1SI24DR0151,Meera Menon,B.E. Information Science,1,1,39,1,9500,1,1,140.0,135.5,0,0,1,0,0,32,0,7,0,0,0.0,0
+1SI24DR0152,Ananya Pillai,B.E. Mechanical Engg.,1,2,39,1,9991,0,1,147.0,111.7,1,0,1,0,0,28,0,5,10,0,0.0,0
+1SI24DR0153,Karthik Patel,B.E. Computer Science,1,2,39,1,8014,0,9,133.1,100.0,1,0,1,0,0,37,0,6,0,0,0.0,0
+1SI24DR0154,Karthik Patel,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,128.0,135.7,1,0,1,0,0,20,0,5,7,4,12.75,0
+1SI24DR0155,Siddharth Kamble,B.E. Information Science,1,4,39,1,8014,0,19,140.0,131.0,0,0,1,0,1,29,0,6,11,4,11.75,0
+1SI24DR0156,Neha Sharma,B.E. Mechanical Engg.,1,1,1,1,9085,1,1,122.0,103.4,0,0,1,0,0,19,0,5,6,5,14.4,0
+1SI24DR0157,Divya Verma,B.E. Computer Science,1,1,17,1,9147,1,1,136.0,124.1,0,0,1,0,0,18,0,5,8,5,12.4,0
+1SI24DR0158,Nikhil Kulkarni,B.E. Electronics & Comm.,1,1,17,1,9991,0,40,127.0,124.9,0,0,1,0,0,29,0,5,10,5,13.57,0
+1SI24DR0159,Siddharth Kamble,B.E. Information Science,1,1,17,3,9070,1,1,116.0,110.8,0,0,1,0,0,18,0,6,6,6,11.83,0
+1SI24DR0160,Aditya Hegde,B.E. Mechanical Engg.,1,1,1,1,9238,1,1,121.0,118.9,1,0,1,0,1,19,0,6,8,5,11.67,0
+1SI24DR0161,Rahul Rao,B.E. Computer Science,1,1,17,2,9773,1,1,133.1,125.8,1,0,0,1,1,22,0,4,8,0,0.0,0
+1SI24DR0162,Rahul Rao,B.E. Electronics & Comm.,1,1,39,1,9147,1,1,140.0,135.1,0,0,1,1,0,61,0,5,0,0,0.0,0
+1SI24DR0163,Kavya Patel,B.E. Information Science,1,2,39,1,9991,0,1,133.1,132.8,0,1,0,1,0,45,0,5,9,0,0.0,0
+1SI24DR0164,Rahul Rao,B.E. Mechanical Engg.,1,1,1,2,9119,1,1,149.0,141.0,0,0,1,1,0,18,0,5,9,2,11.67,0
+1SI24DR0165,Rahul Rao,B.E. Computer Science,1,1,39,1,9119,1,1,150.0,120.0,0,0,1,1,0,24,0,5,6,3,10.67,0
+1SI24DR0166,Kavya Patel,B.E. Electronics & Comm.,1,1,1,1,9070,1,1,137.0,126.2,1,0,1,0,1,19,0,6,6,6,13.0,0
+1SI24DR0167,Shreya Pillai,B.E. Information Science,1,1,1,5,9500,1,1,151.0,127.8,0,0,1,0,1,18,0,8,8,7,13.67,0
+1SI24DR0168,Pooja Nair,B.E. Mechanical Engg.,1,1,44,1,9003,1,39,150.0,150.0,0,0,1,0,1,21,0,6,9,6,12.67,0
+1SI24DR0169,Shreya Pillai,B.E. Computer Science,1,1,17,1,9147,1,1,122.0,117.8,1,0,1,0,0,20,0,5,10,5,13.5,0
+1SI24DR0170,Tanvi Deshmukh,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,143.0,136.7,0,0,1,0,0,19,2,7,8,7,12.67,0
+1SI24DR0171,Kiran Hegde,B.E. Information Science,1,2,43,1,9853,1,1,110.0,100.0,0,0,1,1,0,40,0,2,4,1,16.0,0
+1SI24DR0172,Kiran Hegde,B.E. Mechanical Engg.,1,1,17,3,9070,1,1,132.0,124.3,0,0,1,0,0,18,0,6,0,0,0.0,0
+1SI24DR0173,Kiran Hegde,B.E. Computer Science,1,1,1,5,9670,1,1,116.0,119.5,1,0,0,0,0,18,0,6,0,0,0.0,0
+1SI24DR0174,Riya Rao,B.E. Electronics & Comm.,1,1,17,1,9147,1,1,138.0,123.7,1,1,1,0,1,19,0,5,5,4,11.0,0
+1SI24DR0175,Surya Reddy,B.E. Information Science,1,1,17,3,9085,1,1,128.0,124.2,0,0,0,0,0,21,0,5,8,2,11.5,0
+1SI24DR0176,Tejas Menon,B.E. Mechanical Engg.,1,4,1,1,8014,0,1,133.1,143.0,1,0,1,0,1,47,0,6,9,5,14.17,0
+1SI24DR0177,Aarav Pillai,B.E. Computer Science,1,2,51,1,9991,0,1,127.0,100.1,0,0,1,0,0,31,1,5,5,5,14.0,0
+1SI24DR0178,Lakshmi Gupta,B.E. Electronics & Comm.,1,1,1,1,9070,1,1,126.0,119.4,0,0,1,0,1,21,0,6,7,5,13.8,0
+1SI24DR0179,Meera Kamble,B.E. Information Science,1,1,1,1,8014,0,1,128.0,122.1,0,0,1,0,0,21,0,6,8,5,12.8,0
+1SI24DR0180,Swathi Patel,B.E. Mechanical Engg.,1,2,39,1,9773,1,12,100.0,100.0,0,0,1,0,0,24,0,6,6,6,12.17,0
+1SI24DR0181,Asha Iyer,B.E. Computer Science,1,1,43,1,171,1,1,116.0,117.3,1,1,1,0,0,20,0,0,0,0,0.0,0
+1SI24DR0182,Rohan Chatterjee,B.E. Electronics & Comm.,1,1,17,2,9130,1,1,127.0,116.5,0,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0183,Karthik Sharma,B.E. Information Science,1,1,43,1,171,1,1,133.0,133.0,0,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0184,Karthik Sharma,B.E. Mechanical Engg.,1,1,17,1,9254,1,1,158.0,138.1,1,0,1,0,0,19,0,6,8,4,12.5,0
+1SI24DR0185,Neha Rao,B.E. Computer Science,1,1,17,1,9130,1,1,130.0,123.8,0,0,1,0,0,18,0,5,7,4,12.0,0
+1SI24DR0186,Siddharth Shetty,B.E. Electronics & Comm.,1,1,17,4,9238,1,1,123.0,116.0,1,0,1,0,1,18,0,6,9,6,11.67,0
+1SI24DR0187,Siddharth Shetty,B.E. Information Science,1,1,1,1,9070,1,1,130.0,135.6,1,0,1,0,1,19,0,6,9,5,12.0,0
+1SI24DR0188,Siddharth Shetty,B.E. Mechanical Engg.,1,2,1,1,9500,1,1,137.0,121.0,0,0,1,0,1,19,0,8,8,7,14.73,0
+1SI24DR0189,Aditya Patel,B.E. Computer Science,1,1,17,2,9773,1,1,126.0,118.7,1,0,1,0,1,18,0,6,6,6,14.17,0
+1SI24DR0190,Nikhil Nair,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,125.0,125.7,1,0,1,0,0,18,0,6,10,6,11.57,0
+1SI24DR0191,Aditya Patel,B.E. Information Science,1,1,17,1,171,1,1,145.0,150.3,1,0,1,0,0,19,0,0,0,0,0.0,0
+1SI24DR0192,Sneha Joshi,B.E. Mechanical Engg.,1,1,42,1,9119,1,1,144.0,119.5,0,0,1,1,0,18,0,5,6,1,10.0,0
+1SI24DR0193,Kavya Sharma,B.E. Computer Science,1,1,17,1,9147,1,1,140.0,132.3,1,0,1,0,0,20,0,5,9,1,10.0,0
+1SI24DR0194,Sneha Joshi,B.E. Electronics & Comm.,1,1,44,1,171,1,39,110.0,108.3,0,0,0,0,0,26,4,9,9,4,11.25,0
+1SI24DR0195,Shreya Hegde,B.E. Information Science,1,1,1,1,9670,1,1,128.0,130.8,1,0,1,0,0,20,0,5,5,4,15.0,0
+1SI24DR0196,Arjun Bhat,B.E. Mechanical Engg.,1,1,1,3,9085,1,1,142.0,155.3,0,0,1,0,0,19,0,5,5,5,15.2,0
+1SI24DR0197,Arjun Bhat,B.E. Computer Science,1,1,17,2,9147,1,1,142.0,127.3,0,0,1,0,1,18,0,5,5,5,11.2,0
+1SI24DR0198,Pranav Gupta,B.E. Electronics & Comm.,1,1,17,4,9853,1,1,121.0,113.7,1,0,1,0,1,20,0,6,8,5,13.4,0
+1SI24DR0199,Shreya Hegde,B.E. Information Science,1,1,1,1,9147,1,1,153.0,146.7,0,0,1,0,0,18,0,5,5,5,16.2,0
+1SI24DR0200,Shreya Hegde,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,140.0,124.3,1,0,1,0,1,18,0,7,7,7,14.54,0
+1SI24DR0201,Kiran Patel,B.E. Computer Science,1,1,18,1,9119,1,1,146.0,132.4,1,0,1,1,0,18,0,5,5,1,16.0,0
+1SI24DR0202,Pranav Gupta,B.E. Electronics & Comm.,1,1,1,1,9670,1,1,133.1,95.0,0,0,1,1,0,19,0,6,7,0,0.0,0
+1SI24DR0203,Lakshmi Verma,B.E. Information Science,1,1,39,1,9119,1,19,133.1,100.0,0,0,1,1,0,25,0,5,13,1,11.0,0
+1SI24DR0204,Kiran Patel,B.E. Mechanical Engg.,1,1,39,1,9991,0,1,130.0,115.2,0,0,1,1,0,24,0,5,5,4,12.0,0
+1SI24DR0205,Lakshmi Verma,B.E. Computer Science,1,1,18,1,9670,1,1,140.0,130.2,1,0,1,1,0,22,0,6,11,4,13.0,0
+1SI24DR0206,Surya Iyer,B.E. Electronics & Comm.,1,1,43,4,9147,1,1,124.0,117.4,0,0,1,0,0,19,3,10,15,5,11.8,0
+1SI24DR0207,Lakshmi Verma,B.E. Information Science,1,1,1,1,9254,1,1,121.0,117.5,1,0,1,0,0,18,0,6,7,6,10.57,0
+1SI24DR0208,Tejas Kamble,B.E. Mechanical Engg.,1,1,43,1,9500,1,6,134.0,120.4,1,0,1,0,0,19,0,7,7,6,13.33,0
+1SI24DR0209,Aarav Hegde,B.E. Computer Science,1,1,1,1,9853,1,1,132.0,125.0,1,0,1,0,0,18,0,6,9,5,12.6,0
+1SI24DR0210,Meera Shetty,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,135.0,136.8,1,0,1,0,0,18,0,5,11,5,14.0,3
+1SI24DR0211,Ananya Patel,B.E. Information Science,1,1,39,1,9670,1,1,140.0,120.0,0,0,1,0,0,28,0,6,8,1,10.0,0
+1SI24DR0212,Meera Shetty,B.E. Mechanical Engg.,1,2,51,1,9853,1,1,130.0,120.3,0,0,1,0,0,35,0,7,7,0,0.0,0
+1SI24DR0213,Vikram Kulkarni,B.E. Computer Science,1,1,17,5,9254,1,1,121.0,116.5,1,0,0,1,0,18,0,6,12,0,0.0,0
+1SI24DR0214,Divya Nair,B.E. Electronics & Comm.,1,2,39,1,9003,1,1,120.0,125.7,0,1,0,0,0,43,0,6,10,4,12.25,0
+1SI24DR0215,Karthik Rao,B.E. Information Science,1,1,17,1,9238,1,1,123.0,113.2,0,0,1,0,1,20,0,6,11,4,10.75,0
+1SI24DR0216,Divya Nair,B.E. Mechanical Engg.,1,1,1,4,9500,1,1,141.0,132.5,1,0,1,0,1,18,0,8,8,8,13.39,0
+1SI24DR0217,Aditya Sharma,B.E. Computer Science,1,1,17,1,9238,1,1,122.0,114.7,0,0,1,0,0,19,0,6,9,5,12.17,0
+1SI24DR0218,Neha Pillai,B.E. Electronics & Comm.,1,2,39,1,8014,0,1,120.0,117.0,1,0,1,0,0,33,0,6,7,6,12.83,0
+1SI24DR0219,Aditya Sharma,B.E. Information Science,1,1,39,1,9003,1,3,130.0,150.0,0,0,1,0,0,35,0,6,10,6,14.0,0
+1SI24DR0220,Sneha Deshmukh,B.E. Mechanical Engg.,1,1,1,1,9773,1,1,140.0,135.1,1,0,1,0,0,18,0,6,7,6,13.5,0
+1SI24DR0221,Rahul Hegde,B.E. Computer Science,1,1,1,1,171,1,1,142.0,133.3,1,0,1,0,0,19,0,0,0,0,0.0,0
+1SI24DR0222,Priya Bhat,B.E. Electronics & Comm.,1,1,17,2,9853,1,1,145.0,127.9,1,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0223,Nikhil Agarwal,B.E. Information Science,1,1,39,1,9254,1,19,133.1,97.0,0,1,0,1,0,36,0,5,10,0,0.0,0
+1SI24DR0224,Sneha Deshmukh,B.E. Mechanical Engg.,1,1,17,5,9670,1,1,125.0,119.4,1,0,1,0,0,18,0,6,10,4,13.6,0
+1SI24DR0225,Kavya Rao,B.E. Computer Science,1,2,39,1,9147,1,1,133.1,140.0,0,0,0,0,0,35,0,5,8,4,12.5,1
+1SI24DR0226,Varun Menon,B.E. Electronics & Comm.,1,1,17,1,9085,1,1,133.0,127.1,1,0,1,0,0,18,0,6,7,6,15.0,0
+1SI24DR0227,Harsha Pillai,B.E. Information Science,1,1,39,1,9500,1,19,133.1,133.0,0,0,1,0,0,24,0,7,9,6,12.59,0
+1SI24DR0228,Harsha Pillai,B.E. Mechanical Engg.,1,1,17,4,9853,1,1,140.0,128.5,1,0,1,0,0,18,0,6,7,6,11.67,0
+1SI24DR0229,Nandini Iyer,B.E. Computer Science,1,1,53,1,9085,1,42,140.0,142.5,1,0,1,0,1,22,7,11,18,8,13.5,0
+1SI24DR0230,Harsha Pillai,B.E. Electronics & Comm.,1,1,1,4,9500,1,1,136.0,133.0,1,0,1,0,0,19,0,7,8,5,13.98,0
+1SI24DR0231,Kiran Sharma,B.E. Information Science,1,1,1,1,171,1,1,147.0,134.4,1,0,1,1,1,18,0,0,0,0,0.0,0
+1SI24DR0232,Riya Hegde,B.E. Mechanical Engg.,1,1,1,5,9070,1,1,117.0,131.0,1,1,0,1,0,21,0,6,6,1,14.0,0
+1SI24DR0233,Surya Chatterjee,B.E. Computer Science,1,1,51,1,9238,1,1,141.0,125.0,0,0,1,1,0,22,0,6,6,0,0.0,0
+1SI24DR0234,Tejas Shetty,B.E. Electronics & Comm.,1,1,1,5,9773,1,1,130.0,128.3,1,0,0,0,1,18,0,6,12,3,12.0,0
+1SI24DR0235,Tejas Shetty,B.E. Information Science,1,1,43,1,9254,1,1,130.0,130.0,0,0,1,0,1,19,0,6,11,4,12.0,0
+1SI24DR0236,Lakshmi Kulkarni,B.E. Mechanical Engg.,1,1,17,1,9773,1,1,161.0,148.4,0,0,1,0,1,19,0,6,6,6,13.83,0
+1SI24DR0237,Asha Das,B.E. Computer Science,1,4,39,1,9991,0,1,140.0,129.7,0,0,1,0,0,35,0,5,8,5,12.0,0
+1SI24DR0238,Swathi Rao,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,152.0,141.0,1,0,1,0,1,18,0,7,7,7,15.14,0
+1SI24DR0239,Aarav Patel,B.E. Information Science,1,1,17,1,9853,1,1,125.0,116.6,1,0,0,0,1,18,0,7,7,7,12.29,0
+1SI24DR0240,Karthik Pillai,B.E. Mechanical Engg.,1,1,44,1,9085,1,39,140.0,140.0,1,0,1,0,0,21,2,6,16,5,12.67,0
+1SI24DR0241,Aarav Patel,B.E. Computer Science,1,1,39,1,8014,0,19,133.1,135.5,0,0,1,0,0,58,0,6,6,0,0.0,0
+1SI24DR0242,Asha Das,B.E. Electronics & Comm.,1,1,17,5,9085,1,1,130.0,115.8,0,0,0,0,0,18,0,6,0,0,0.0,0
+1SI24DR0243,Ananya Sharma,B.E. Information Science,1,1,1,1,171,1,1,137.0,134.6,1,0,1,0,1,19,0,0,0,0,0.0,0
+1SI24DR0244,Ananya Sharma,B.E. Mechanical Engg.,1,1,1,2,9085,1,1,118.0,112.4,1,0,1,1,0,21,0,5,7,4,11.5,0
+1SI24DR0245,Ananya Sharma,B.E. Computer Science,1,1,17,1,9254,1,1,118.0,122.2,1,0,1,0,0,22,0,6,10,4,10.5,0
+1SI24DR0246,Divya Agarwal,B.E. Electronics & Comm.,1,1,1,1,9853,1,1,140.0,145.3,0,0,1,0,0,18,0,6,6,6,13.67,0
+1SI24DR0247,Siddharth Deshmukh,B.E. Information Science,1,1,39,1,9991,0,3,130.0,146.2,0,0,1,0,0,28,10,14,16,11,11.27,0
+1SI24DR0248,Divya Agarwal,B.E. Mechanical Engg.,1,1,17,1,9853,1,1,134.0,122.5,1,0,1,0,0,22,0,6,10,5,13.17,0
+1SI24DR0249,Neha Hegde,B.E. Computer Science,1,1,44,1,8014,0,39,160.0,156.1,0,0,1,0,1,21,3,6,6,6,14.67,0
+1SI24DR0250,Nikhil Gupta,B.E. Electronics & Comm.,1,1,39,1,9500,1,1,150.0,140.0,0,0,1,0,0,26,0,7,11,5,11.2,0
+1SI24DR0251,Sneha Menon,B.E. Information Science,1,1,43,1,8014,0,1,131.0,125.0,0,0,1,1,0,24,0,6,13,0,0.0,3
+1SI24DR0252,Arjun Iyer,B.E. Mechanical Engg.,1,1,39,1,9500,1,19,133.1,100.0,0,1,1,1,0,24,0,7,21,0,0.0,3
+1SI24DR0253,Kavya Pillai,B.E. Computer Science,1,1,1,1,9670,1,1,126.0,119.0,1,1,1,1,0,20,0,6,10,1,12.0,1
+1SI24DR0254,Rahul Patel,B.E. Electronics & Comm.,1,1,17,3,9119,1,1,138.0,125.4,1,0,1,1,1,18,0,5,9,4,12.25,0
+1SI24DR0255,Arjun Iyer,B.E. Information Science,1,1,44,1,9003,1,39,140.0,140.0,0,0,1,1,0,20,0,6,12,3,11.5,0
+1SI24DR0256,Pooja Verma,B.E. Mechanical Engg.,1,1,1,1,9254,1,1,128.0,127.0,0,0,1,0,0,19,0,6,6,6,12.0,0
+1SI24DR0257,Varun Kamble,B.E. Computer Science,1,1,17,1,9500,1,1,142.0,131.3,1,0,1,0,0,19,0,8,8,7,14.73,0
+1SI24DR0258,Shreya Sharma,B.E. Electronics & Comm.,1,1,7,1,9070,1,40,120.0,120.0,1,0,1,0,0,21,9,13,14,13,13.62,1
+1SI24DR0259,Varun Kamble,B.E. Information Science,1,1,39,1,9991,0,40,140.0,139.0,0,0,1,0,0,27,0,5,5,5,15.8,0
+1SI24DR0260,Kiran Rao,B.E. Mechanical Engg.,1,1,17,1,9238,1,1,135.0,129.1,0,0,1,0,0,19,0,6,6,6,14.67,0
+1SI24DR0261,Harsha Hegde,B.E. Computer Science,1,1,39,1,9147,1,12,133.1,140.0,1,1,0,1,0,24,0,5,5,0,0.0,0
+1SI24DR0262,Tanvi Shetty,B.E. Electronics & Comm.,1,1,39,1,9991,0,1,120.0,115.0,1,0,1,1,0,27,0,5,9,1,10.0,0
+1SI24DR0263,Lakshmi Nair,B.E. Information Science,1,1,1,1,171,1,1,134.0,141.7,1,0,1,1,0,18,0,0,0,0,0.0,0
+1SI24DR0264,Riya Patel,B.E. Mechanical Engg.,1,1,17,1,9119,1,1,131.0,123.7,1,0,1,1,0,20,0,5,7,4,12.0,0
+1SI24DR0265,Swathi Pillai,B.E. Computer Science,1,1,17,1,9130,1,1,130.0,122.5,0,0,1,1,0,19,0,5,11,4,12.0,1
+1SI24DR0266,Surya Das,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,131.0,137.0,0,0,1,0,0,18,0,5,5,5,14.0,0
+1SI24DR0267,Lakshmi Nair,B.E. Information Science,1,1,1,1,9085,1,1,126.0,127.4,1,0,1,0,0,19,0,6,13,6,15.23,0
+1SI24DR0268,Lakshmi Nair,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,133.1,97.0,1,0,1,0,0,23,0,6,9,5,11.6,0
+1SI24DR0269,Vikram Agarwal,B.E. Computer Science,1,1,1,4,9500,1,1,136.0,126.3,1,0,1,0,1,18,0,7,7,6,11.6,0
+1SI24DR0270,Vikram Agarwal,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,135.0,126.6,0,0,1,0,1,19,0,7,7,7,12.9,0
+1SI24DR0271,Karthik Hegde,B.E. Information Science,1,5,39,1,9500,1,1,110.0,110.0,0,0,0,0,0,37,0,8,8,0,0.0,1
+1SI24DR0272,Vikram Agarwal,B.E. Mechanical Engg.,1,1,1,1,9119,1,1,130.0,140.2,1,0,1,1,0,20,0,5,5,0,0.0,0
+1SI24DR0273,Divya Gupta,B.E. Computer Science,1,1,17,1,9147,1,1,139.0,143.6,1,1,1,1,0,18,0,5,9,0,0.0,0
+1SI24DR0274,Siddharth Menon,B.E. Electronics & Comm.,1,1,17,5,9773,1,1,122.0,123.1,1,0,0,0,0,19,0,6,12,3,11.0,0
+1SI24DR0275,Siddharth Menon,B.E. Information Science,1,1,39,1,9991,0,1,160.0,160.0,0,0,1,0,1,31,0,5,13,4,10.5,0
+1SI24DR0276,Neha Patel,B.E. Mechanical Engg.,1,1,17,1,9670,1,1,121.0,114.4,0,0,1,0,0,19,0,6,10,5,11.5,0
+1SI24DR0277,Divya Gupta,B.E. Computer Science,1,1,1,3,9500,1,1,134.0,120.3,1,0,1,0,1,18,0,8,8,7,12.08,0
+1SI24DR0278,Nikhil Verma,B.E. Electronics & Comm.,1,1,39,1,8014,0,1,120.0,120.0,0,0,1,0,1,27,0,6,8,6,11.83,0
+1SI24DR0279,Aditya Pillai,B.E. Information Science,1,1,17,2,9147,1,1,125.0,114.5,1,0,1,0,1,19,0,5,6,5,13.4,0
+1SI24DR0280,Rahul Sharma,B.E. Mechanical Engg.,1,999,1,1,9773,1,1,140.0,124.6,1,0,1,0,0,19,0,6,7,5,14.2,0
+1SI24DR0281,Nikhil Verma,B.E. Computer Science,1,1,16,2,9070,1,1,133.0,122.5,1,0,1,0,0,18,0,6,11,1,11.0,1
+1SI24DR0282,Nikhil Verma,B.E. Electronics & Comm.,1,1,43,1,9991,0,1,120.0,100.0,0,0,1,0,0,34,0,5,9,0,0.0,0
+1SI24DR0283,Nikhil Verma,B.E. Information Science,1,1,1,1,171,1,1,130.0,122.0,1,0,1,1,0,20,0,0,0,0,0.0,0
+1SI24DR0284,Varun Shetty,B.E. Mechanical Engg.,1,1,39,1,8014,0,1,133.1,100.0,1,0,1,0,0,27,0,6,11,4,12.25,0
+1SI24DR0285,Pooja Kulkarni,B.E. Computer Science,1,1,17,1,9070,1,1,139.0,131.3,1,0,1,0,0,19,0,6,10,4,12.0,1
+1SI24DR0286,Arjun Chatterjee,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,128.0,116.5,1,0,1,0,1,19,0,6,6,6,13.0,0
+1SI24DR0287,Nandini Das,B.E. Information Science,1,1,1,1,9500,1,1,128.0,127.8,0,0,1,0,1,19,0,7,8,7,14.41,0
+1SI24DR0288,Harsha Patel,B.E. Mechanical Engg.,1,1,1,2,9500,1,1,140.0,129.9,1,0,1,0,0,18,0,7,8,7,12.93,0
+1SI24DR0289,Pranav Nair,B.E. Computer Science,1,1,1,2,9773,1,1,121.0,118.9,1,0,1,0,0,20,0,6,6,6,13.33,0
+1SI24DR0290,Nandini Das,B.E. Electronics & Comm.,1,1,1,3,9254,1,1,122.0,114.3,1,0,1,0,1,20,0,6,8,5,12.8,0
+1SI24DR0291,Nandini Das,B.E. Information Science,1,2,39,1,9773,1,19,133.1,131.0,0,1,0,1,0,42,0,4,5,0,0.0,0
+1SI24DR0292,Tanvi Joshi,B.E. Mechanical Engg.,1,1,39,1,9670,1,9,133.1,110.0,0,1,1,1,0,26,0,5,5,0,0.0,0
+1SI24DR0293,Riya Sharma,B.E. Computer Science,1,1,1,2,171,1,1,120.0,119.7,1,0,1,0,0,21,0,0,0,0,0.0,0
+1SI24DR0294,Lakshmi Agarwal,B.E. Electronics & Comm.,1,1,17,1,9147,1,1,118.0,118.4,1,0,1,1,0,19,0,5,10,2,10.5,0
+1SI24DR0295,Lakshmi Agarwal,B.E. Information Science,1,1,1,1,9670,1,1,127.0,128.1,0,0,1,1,0,19,0,5,8,4,12.5,0
+1SI24DR0296,Riya Sharma,B.E. Mechanical Engg.,1,2,39,1,8014,0,1,130.0,114.8,0,0,1,0,0,44,0,6,9,6,11.17,0
+1SI24DR0297,Surya Bhat,B.E. Computer Science,1,1,43,1,9853,1,1,140.0,122.3,0,0,1,0,0,22,0,6,9,5,13.6,0
+1SI24DR0298,Asha Reddy,B.E. Electronics & Comm.,1,2,39,1,9003,1,1,130.0,152.4,1,0,1,0,0,36,4,12,14,12,13.85,0
+1SI24DR0299,Tejas Deshmukh,B.E. Information Science,1,1,17,1,9773,1,1,125.0,120.1,0,0,1,0,1,18,0,6,7,6,12.5,0
+1SI24DR0300,Asha Reddy,B.E. Mechanical Engg.,1,1,1,1,9130,1,1,160.0,155.1,1,0,1,0,0,20,0,5,5,5,16.4,0
+1SI24DR0301,Meera Menon,B.E. Computer Science,1,1,18,3,9070,1,1,142.0,130.8,1,0,0,1,0,19,0,6,0,0,0.0,0
+1SI24DR0302,Ananya Pillai,B.E. Electronics & Comm.,1,1,39,1,9119,1,3,130.0,147.6,0,0,1,1,0,31,0,5,0,0,0.0,0
+1SI24DR0303,Rohan Iyer,B.E. Information Science,1,1,39,1,9085,1,1,130.0,128.2,0,0,1,1,0,25,0,5,5,0,0.0,0
+1SI24DR0304,Rohan Iyer,B.E. Mechanical Engg.,1,1,44,1,9991,0,39,130.0,130.0,1,0,1,1,0,32,2,6,9,4,12.5,0
+1SI24DR0305,Siddharth Kamble,B.E. Computer Science,1,1,1,1,9670,1,1,141.0,137.9,1,0,0,1,0,20,0,5,6,3,12.0,0
+1SI24DR0306,Rohan Iyer,B.E. Electronics & Comm.,1,1,43,6,9238,1,1,129.0,125.2,0,0,1,0,1,23,15,16,18,16,13.0,0
+1SI24DR0307,Divya Verma,B.E. Information Science,1,1,1,5,9500,1,1,144.0,141.3,1,0,1,0,1,18,0,8,9,8,13.31,1
+1SI24DR0308,Neha Sharma,B.E. Mechanical Engg.,1,1,17,1,9238,1,1,120.0,117.1,1,0,1,0,1,18,0,6,10,5,10.57,1
+1SI24DR0309,Aditya Hegde,B.E. Computer Science,1,1,17,3,9500,1,1,144.0,126.5,1,0,1,0,1,20,0,8,8,7,13.49,0
+1SI24DR0310,Rahul Rao,B.E. Electronics & Comm.,1,1,1,1,9254,1,1,132.0,120.1,0,0,1,0,1,20,0,6,6,6,12.33,0
+1SI24DR0311,Sneha Shetty,B.E. Information Science,1,2,39,1,9070,1,19,133.1,126.3,0,0,0,1,0,38,0,6,6,0,0.0,0
+1SI24DR0312,Priya Chatterjee,B.E. Mechanical Engg.,1,1,39,1,9670,1,1,133.1,97.4,0,1,0,1,0,44,0,6,9,1,14.0,0
+1SI24DR0313,Rahul Rao,B.E. Computer Science,1,1,39,1,9003,1,1,130.0,126.1,1,0,0,1,0,27,0,6,6,0,0.0,0
+1SI24DR0314,Arjun Das,B.E. Electronics & Comm.,1,1,1,1,9119,1,1,128.0,124.5,1,0,1,1,0,19,0,5,10,3,10.67,0
+1SI24DR0315,Pooja Nair,B.E. Information Science,1,1,1,1,9773,1,1,117.0,109.3,0,0,1,1,0,19,0,6,11,4,12.25,0
+1SI24DR0316,Pooja Nair,B.E. Mechanical Engg.,1,1,18,6,9500,1,1,141.0,126.7,1,0,1,0,1,18,0,8,8,7,14.31,0
+1SI24DR0317,Harsha Sharma,B.E. Computer Science,1,1,44,1,9085,1,39,140.0,140.0,0,0,1,0,0,20,2,6,9,6,12.67,0
+1SI24DR0318,Pooja Nair,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,102.0,100.6,1,0,1,0,1,20,0,7,9,6,12.77,0
+1SI24DR0319,Varun Joshi,B.E. Information Science,1,1,17,1,9853,1,1,126.0,132.7,0,0,1,0,1,18,0,6,7,6,12.67,0
+1SI24DR0320,Shreya Pillai,B.E. Mechanical Engg.,1,1,43,2,9670,1,1,125.0,106.6,1,0,1,0,0,20,4,6,7,6,11.5,0
+1SI24DR0321,Tanvi Deshmukh,B.E. Computer Science,1,1,1,3,9773,1,1,149.0,148.7,0,0,0,1,0,20,0,4,4,0,0.0,0
+1SI24DR0322,Pranav Agarwal,B.E. Electronics & Comm.,1,2,39,1,9238,1,19,133.1,103.5,0,0,1,1,0,42,0,6,0,0,0.0,0
+1SI24DR0323,Tanvi Deshmukh,B.E. Information Science,1,1,1,4,9147,1,1,146.0,138.7,0,0,1,1,0,18,0,5,0,0,0.0,0
+1SI24DR0324,Riya Rao,B.E. Mechanical Engg.,1,2,39,1,9991,0,1,110.0,120.0,1,0,1,0,0,38,0,5,11,3,11.33,0
+1SI24DR0325,Swathi Patel,B.E. Computer Science,1,1,44,1,9130,1,39,130.0,130.0,1,0,1,0,1,20,0,6,11,4,12.0,0
+1SI24DR0326,Lakshmi Gupta,B.E. Electronics & Comm.,1,1,1,6,9500,1,1,137.0,121.3,1,0,1,0,0,20,0,7,7,6,12.6,0
+1SI24DR0327,Asha Iyer,B.E. Information Science,1,1,1,1,9853,1,1,126.0,116.9,1,0,1,0,0,18,0,7,10,6,10.67,0
+1SI24DR0328,Tejas Menon,B.E. Mechanical Engg.,1,1,17,1,9254,1,1,122.0,130.4,1,0,1,0,0,18,0,6,10,5,11.8,0
+1SI24DR0329,Swathi Patel,B.E. Computer Science,1,1,17,1,9070,1,1,126.0,118.7,0,0,1,0,0,18,0,6,7,5,11.8,0
+1SI24DR0330,Swathi Patel,B.E. Electronics & Comm.,1,1,17,1,9500,1,1,128.0,131.5,0,0,1,0,0,18,0,8,8,8,12.77,0
+1SI24DR0331,Vikram Verma,B.E. Information Science,1,1,7,1,9500,1,3,120.0,120.0,0,1,0,0,0,28,0,7,7,0,0.0,7
+1SI24DR0332,Meera Kamble,B.E. Mechanical Engg.,1,1,10,1,9773,1,1,151.0,151.0,1,0,1,0,0,18,0,6,12,0,0.0,1
+1SI24DR0333,Vikram Verma,B.E. Computer Science,1,1,7,1,9500,1,3,120.0,120.0,1,0,0,1,0,23,0,7,0,0,0.0,0
+1SI24DR0334,Meera Kamble,B.E. Electronics & Comm.,1,1,51,1,9147,1,1,116.0,115.2,0,1,1,1,0,32,2,7,16,3,12.0,0
+1SI24DR0335,Rohan Chatterjee,B.E. Information Science,1,1,16,3,9853,1,1,134.0,121.4,1,0,1,0,1,23,0,6,10,4,14.25,1
+1SI24DR0336,Siddharth Shetty,B.E. Mechanical Engg.,1,2,39,1,9003,1,1,120.0,148.8,0,0,1,0,0,50,0,6,7,6,12.5,0
+1SI24DR0337,Priya Das,B.E. Computer Science,1,1,17,2,9853,1,1,138.0,123.0,1,0,1,0,0,23,0,6,10,5,12.8,0
+1SI24DR0338,Nikhil Nair,B.E. Electronics & Comm.,1,1,1,6,9500,1,1,135.0,126.8,1,0,1,0,1,18,0,8,8,7,12.61,0
+1SI24DR0339,Priya Das,B.E. Information Science,1,1,15,1,9238,1,1,150.0,132.5,1,0,0,0,0,20,0,6,9,5,13.0,0
+1SI24DR0340,Nikhil Nair,B.E. Mechanical Engg.,1,1,1,2,9500,1,1,145.0,127.3,1,0,1,1,0,18,0,8,8,7,11.69,0
+1SI24DR0341,Priya Das,B.E. Computer Science,1,1,39,1,8014,0,1,133.1,97.5,1,0,1,1,0,29,0,6,10,0,0.0,1
+1SI24DR0342,Sneha Joshi,B.E. Electronics & Comm.,1,1,39,1,9556,1,19,133.1,110.5,0,0,1,1,0,37,0,7,15,0,0.0,0
+1SI24DR0343,Arjun Bhat,B.E. Information Science,1,1,1,5,9500,1,1,143.0,123.3,1,0,1,1,0,18,0,7,0,0,0.0,0
+1SI24DR0344,Varun Deshmukh,B.E. Mechanical Engg.,1,1,1,3,9085,1,1,126.0,132.0,1,0,1,0,1,18,0,5,8,3,15.0,2
+1SI24DR0345,Kavya Sharma,B.E. Computer Science,1,1,17,3,9254,1,1,114.0,127.3,1,1,0,0,0,20,0,6,14,3,12.33,0
+1SI24DR0346,Shreya Hegde,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,154.0,144.9,0,0,1,1,1,18,0,7,7,7,15.96,0
+1SI24DR0347,Harsha Rao,B.E. Information Science,1,1,17,2,9119,1,1,127.0,121.1,1,0,1,1,1,18,0,5,6,5,13.2,0
+1SI24DR0348,Pranav Gupta,B.E. Mechanical Engg.,1,1,39,1,9119,1,40,120.0,146.8,0,0,1,1,0,25,2,5,6,5,14.2,0
+1SI24DR0349,Tanvi Menon,B.E. Computer Science,1,1,1,1,9500,1,1,149.0,138.0,0,0,1,1,0,18,0,8,11,6,13.5,1
+1SI24DR0350,Nandini Reddy,B.E. Electronics & Comm.,1,1,17,2,9147,1,1,125.0,116.3,1,0,1,1,0,19,0,5,8,5,13.25,0
+1SI24DR0351,Riya Pillai,B.E. Information Science,1,1,1,1,171,1,1,143.0,155.3,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0352,Surya Iyer,B.E. Mechanical Engg.,1,1,17,1,9670,1,1,127.0,125.6,0,1,1,0,1,18,0,6,7,1,14.0,0
+1SI24DR0353,Pranav Gupta,B.E. Computer Science,1,1,1,1,9254,1,1,123.0,114.3,0,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0354,Riya Pillai,B.E. Electronics & Comm.,1,2,39,1,9991,0,1,140.0,130.0,1,0,1,1,0,41,0,5,9,4,10.75,0
+1SI24DR0355,Lakshmi Verma,B.E. Information Science,1,1,43,3,9254,1,1,135.0,122.1,0,0,1,1,0,19,0,6,14,3,12.5,0
+1SI24DR0356,Lakshmi Verma,B.E. Mechanical Engg.,1,1,39,1,9670,1,1,133.1,118.0,0,0,1,1,0,27,0,6,7,6,14.0,0
+1SI24DR0357,Tejas Kamble,B.E. Computer Science,1,1,17,1,9085,1,1,128.0,117.2,0,0,1,1,0,20,0,5,7,5,14.6,1
+1SI24DR0358,Aarav Hegde,B.E. Electronics & Comm.,1,1,39,1,9003,1,1,120.0,120.0,0,0,1,1,0,27,0,6,10,5,13.0,0
+1SI24DR0359,Meera Shetty,B.E. Information Science,1,1,1,1,8014,0,1,130.0,118.1,0,0,1,1,0,20,0,6,7,6,12.17,0
+1SI24DR0360,Vikram Kulkarni,B.E. Mechanical Engg.,1,1,1,2,9500,1,1,149.0,137.5,0,0,1,1,0,19,0,8,8,7,13.83,0
+1SI24DR0361,Karthik Rao,B.E. Computer Science,1,1,7,1,9853,1,3,140.0,140.0,1,0,0,0,0,24,0,6,12,0,0.0,0
+1SI24DR0362,Rohan Das,B.E. Electronics & Comm.,1,1,1,1,171,1,1,151.0,147.5,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0363,Meera Shetty,B.E. Information Science,1,1,1,6,9773,1,1,133.1,129.6,0,0,1,0,0,22,0,6,0,0,0.0,0
+1SI24DR0364,Karthik Rao,B.E. Mechanical Engg.,1,1,1,1,9085,1,1,105.0,102.6,0,0,1,0,0,21,0,6,13,4,12.0,0
+1SI24DR0365,Karthik Rao,B.E. Computer Science,1,2,17,3,8014,0,1,123.0,113.2,0,1,0,0,0,18,0,6,9,3,10.67,0
+1SI24DR0366,Ananya Patel,B.E. Electronics & Comm.,1,1,1,1,9147,1,1,143.0,133.9,0,0,1,0,1,18,0,5,5,5,15.0,0
+1SI24DR0367,Aditya Sharma,B.E. Information Science,1,1,17,1,9773,1,1,121.0,120.4,1,0,1,0,1,18,0,6,6,6,12.83,0
+1SI24DR0368,Aditya Sharma,B.E. Mechanical Engg.,1,1,1,3,9254,1,1,122.0,124.5,1,0,1,0,0,19,0,6,12,6,11.67,0
+1SI24DR0369,Priya Bhat,B.E. Computer Science,1,1,1,4,9556,1,1,122.0,123.9,0,0,1,0,0,19,0,7,9,7,12.16,0
+1SI24DR0370,Sneha Deshmukh,B.E. Electronics & Comm.,1,1,1,2,9670,1,1,123.0,117.8,1,0,1,0,0,18,0,6,6,6,13.83,0
+1SI24DR0371,Sneha Deshmukh,B.E. Information Science,1,2,39,2,9991,0,1,100.0,100.0,1,0,1,1,0,51,0,4,4,0,0.0,0
+1SI24DR0372,Rahul Hegde,B.E. Mechanical Engg.,1,1,1,2,9500,1,1,126.0,118.7,1,0,1,0,0,19,0,7,0,0,0.0,0
+1SI24DR0373,Arjun Reddy,B.E. Computer Science,1,1,1,4,9773,1,1,124.0,124.0,0,0,0,0,0,18,0,4,4,0,0.0,0
+1SI24DR0374,Sneha Deshmukh,B.E. Electronics & Comm.,1,1,17,2,9254,1,1,108.0,108.0,1,0,1,0,1,20,0,6,10,4,11.6,0
+1SI24DR0375,Pooja Gupta,B.E. Information Science,1,1,1,5,9670,1,1,120.0,112.0,1,0,1,0,0,18,0,6,10,4,11.25,0
+1SI24DR0376,Harsha Pillai,B.E. Mechanical Engg.,1,1,7,1,9500,1,40,170.0,170.0,0,0,1,0,0,24,4,7,7,7,16.89,0
+1SI24DR0377,Varun Menon,B.E. Computer Science,1,1,39,1,8014,0,1,120.0,150.5,0,0,1,0,0,27,0,6,6,6,12.5,0
+1SI24DR0378,Shreya Patel,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,143.0,128.0,0,0,1,0,1,18,0,7,9,7,13.06,0
+1SI24DR0379,Pranav Verma,B.E. Information Science,1,1,1,6,9500,1,1,131.0,125.3,1,0,1,0,1,19,0,8,8,7,12.36,0
+1SI24DR0380,Pranav Verma,B.E. Mechanical Engg.,1,1,43,3,9500,1,1,126.0,124.3,1,0,1,0,1,18,0,7,8,5,11.98,0
+1SI24DR0381,Kiran Sharma,B.E. Computer Science,1,1,43,1,9254,1,1,142.0,125.9,0,0,1,0,1,19,0,6,0,0,0.0,0
+1SI24DR0382,Riya Hegde,B.E. Electronics & Comm.,1,1,1,1,171,1,1,170.0,176.7,1,0,1,0,1,19,0,0,0,0,0.0,0
+1SI24DR0383,Surya Chatterjee,B.E. Information Science,1,1,39,1,9254,1,1,133.1,101.0,0,1,1,0,0,25,0,6,6,0,0.0,0
+1SI24DR0384,Tejas Shetty,B.E. Mechanical Engg.,1,1,44,1,9085,1,39,140.0,140.0,0,1,0,0,0,20,1,6,13,4,13.0,0
+1SI24DR0385,Lakshmi Kulkarni,B.E. Computer Science,1,1,17,6,9147,1,1,118.0,117.0,1,0,0,1,0,23,0,5,9,3,10.0,1
+1SI24DR0386,Aarav Patel,B.E. Electronics & Comm.,1,1,17,1,9500,1,1,143.0,130.6,1,0,1,0,0,20,0,7,8,7,12.85,0
+1SI24DR0387,Tejas Shetty,B.E. Information Science,1,1,17,2,9500,1,1,137.0,126.3,1,0,1,0,1,19,0,7,9,6,12.34,0
+1SI24DR0388,Tejas Shetty,B.E. Mechanical Engg.,1,1,44,1,9085,1,39,140.0,140.0,1,0,1,0,0,19,0,6,10,5,12.67,0
+1SI24DR0389,Aarav Patel,B.E. Computer Science,1,1,1,1,9773,1,1,133.1,105.0,1,0,1,0,0,20,0,6,6,6,13.83,0
+1SI24DR0390,Asha Das,B.E. Electronics & Comm.,1,1,17,1,9500,1,1,137.0,131.0,1,0,1,0,1,18,0,8,8,8,13.73,0
+1SI24DR0391,Aarav Patel,B.E. Information Science,1,1,17,1,171,1,1,144.0,129.3,1,0,1,1,1,18,0,0,0,0,0.0,0
+1SI24DR0392,Ananya Sharma,B.E. Mechanical Engg.,1,1,1,6,9500,1,1,138.0,124.7,1,0,1,1,0,18,0,7,0,0,0.0,0
+1SI24DR0393,Meera Joshi,B.E. Computer Science,1,1,1,1,171,1,1,136.0,129.0,1,0,1,1,1,19,0,0,0,0,0.0,0
+1SI24DR0394,Karthik Pillai,B.E. Electronics & Comm.,1,1,44,1,9085,1,39,130.0,130.0,1,0,1,0,0,21,1,6,13,3,11.75,0
+1SI24DR0395,Neha Hegde,B.E. Information Science,1,1,17,4,9254,1,1,133.0,128.5,1,0,1,0,1,18,0,6,14,2,11.0,0
+1SI24DR0396,Siddharth Deshmukh,B.E. Mechanical Engg.,1,1,1,1,9773,1,1,134.0,131.6,1,0,1,0,0,19,0,6,10,5,11.8,0
+1SI24DR0397,Aditya Rao,B.E. Computer Science,1,1,39,1,9500,1,1,133.1,120.0,0,0,1,0,1,25,0,8,8,7,12.04,0
+1SI24DR0398,Neha Hegde,B.E. Electronics & Comm.,1,1,1,2,9853,1,1,117.0,109.7,1,0,1,0,0,19,0,6,9,5,12.2,0
+1SI24DR0399,Sneha Menon,B.E. Information Science,1,1,1,1,9500,1,1,136.0,136.4,0,0,1,0,1,19,0,7,8,7,12.84,0
+1SI24DR0400,Neha Hegde,B.E. Mechanical Engg.,1,1,1,1,9670,1,1,135.0,132.6,1,0,1,0,1,18,0,6,7,6,13.5,0
+1SI24DR0401,Rahul Patel,B.E. Computer Science,1,1,1,4,171,1,1,137.0,141.2,1,0,1,1,0,19,0,0,0,0,0.0,0
+1SI24DR0402,Arjun Iyer,B.E. Electronics & Comm.,1,1,1,1,171,1,1,124.0,119.1,1,0,1,1,0,18,0,0,0,0,0.0,0
+1SI24DR0403,Arjun Iyer,B.E. Information Science,1,1,1,1,171,1,1,136.0,150.4,1,0,1,1,1,21,0,0,0,0,0.0,0
+1SI24DR0404,Varun Kamble,B.E. Mechanical Engg.,1,1,1,3,9147,1,1,136.0,127.3,1,0,1,1,0,19,0,5,8,3,11.0,0
+1SI24DR0405,Arjun Iyer,B.E. Computer Science,1,1,39,1,8014,0,1,140.0,122.0,1,1,0,1,0,29,0,6,11,4,12.5,0
+1SI24DR0406,Varun Kamble,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,135.0,121.0,0,0,1,0,0,21,0,6,11,5,11.2,0
+1SI24DR0407,Harsha Hegde,B.E. Information Science,1,2,39,1,9991,0,3,140.0,152.4,0,0,1,0,0,26,0,5,5,5,12.0,0
+1SI24DR0408,Varun Kamble,B.E. Mechanical Engg.,1,1,43,2,9556,1,1,120.0,110.2,0,0,1,0,0,27,0,7,9,7,12.23,0
+1SI24DR0409,Varun Kamble,B.E. Computer Science,1,1,17,1,9238,1,1,151.0,144.4,1,0,1,0,0,18,0,6,8,6,15.38,0
+1SI24DR0410,Shreya Sharma,B.E. Electronics & Comm.,1,1,53,1,9085,1,42,140.0,143.3,1,0,0,0,0,23,7,12,19,9,13.67,0
+1SI24DR0411,Kiran Rao,B.E. Information Science,1,2,39,1,9991,0,1,100.0,161.9,0,0,1,1,0,59,0,5,7,0,0.0,0
+1SI24DR0412,Tanvi Shetty,B.E. Mechanical Engg.,1,2,7,1,9991,0,3,140.0,140.0,1,0,0,1,0,33,0,5,5,0,0.0,0
+1SI24DR0413,Surya Das,B.E. Computer Science,1,2,1,4,8014,0,1,140.0,128.0,1,0,1,1,0,37,0,6,0,0,0.0,0
+1SI24DR0414,Riya Patel,B.E. Electronics & Comm.,1,1,39,1,9254,1,19,133.1,100.0,0,0,1,1,0,48,0,6,13,3,10.0,0
+1SI24DR0415,Tejas Joshi,B.E. Information Science,1,1,39,1,9991,0,1,120.0,128.2,0,0,0,1,0,31,0,5,5,2,11.0,0
+1SI24DR0416,Riya Patel,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,117.0,117.4,1,0,1,0,0,19,0,7,12,5,11.8,0
+1SI24DR0417,Lakshmi Nair,B.E. Computer Science,1,1,17,4,9773,1,1,127.0,115.8,1,0,1,0,0,18,0,6,7,6,12.57,0
+1SI24DR0418,Vikram Agarwal,B.E. Electronics & Comm.,1,1,17,3,9500,1,1,143.0,129.0,1,0,1,1,0,19,0,7,8,7,13.36,0
+1SI24DR0419,Meera Deshmukh,B.E. Information Science,1,1,1,1,9085,1,1,144.0,137.6,1,0,1,0,1,19,0,5,6,5,15.4,0
+1SI24DR0420,Vikram Agarwal,B.E. Mechanical Engg.,1,1,51,1,9238,1,39,140.0,129.1,1,0,1,0,1,20,6,11,11,11,12.82,0
+1SI24DR0421,Asha Bhat,B.E. Computer Science,1,4,43,2,9991,0,38,133.1,125.4,0,0,1,1,0,39,0,2,5,0,0.0,0
+1SI24DR0422,Vikram Agarwal,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,141.0,128.0,0,0,1,1,0,18,0,8,8,0,0.0,3
+1SI24DR0423,Divya Gupta,B.E. Information Science,1,1,39,1,9991,0,1,130.0,120.5,0,0,1,1,0,28,0,5,5,0,0.0,0
+1SI24DR0424,Divya Gupta,B.E. Mechanical Engg.,1,1,42,1,9119,1,1,136.0,117.5,0,0,1,1,0,19,2,5,6,4,11.8,0
+1SI24DR0425,Neha Patel,B.E. Computer Science,1,1,42,1,9119,1,1,120.0,115.0,0,0,1,1,0,30,1,6,9,2,15.0,0
+1SI24DR0426,Rohan Reddy,B.E. Electronics & Comm.,1,1,1,1,9254,1,1,116.0,110.8,1,0,1,0,0,18,0,6,8,6,12.17,0
+1SI24DR0427,Priya Iyer,B.E. Information Science,1,1,17,4,9070,1,1,160.0,155.5,1,0,1,0,0,18,0,6,6,6,14.0,0
+1SI24DR0428,Nikhil Verma,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,133.0,126.7,1,0,1,0,0,18,0,6,9,5,11.83,0
+1SI24DR0429,Nikhil Verma,B.E. Computer Science,1,1,17,2,9254,1,1,124.0,123.3,1,0,1,0,0,22,0,6,7,6,10.83,0
+1SI24DR0430,Priya Iyer,B.E. Electronics & Comm.,1,4,39,1,9003,1,19,133.1,110.0,0,0,1,1,0,49,6,12,17,7,12.0,0
+1SI24DR0431,Priya Iyer,B.E. Information Science,1,1,39,1,9003,1,1,133.1,110.0,1,0,1,1,0,31,0,6,8,0,0.0,0
+1SI24DR0432,Kavya Hegde,B.E. Mechanical Engg.,1,1,1,6,171,1,1,126.0,130.2,1,0,1,1,1,18,0,0,0,0,0.0,0
+1SI24DR0433,Rahul Sharma,B.E. Computer Science,1,1,39,1,9130,1,1,120.0,150.0,0,0,1,1,0,25,0,6,6,0,0.0,0
+1SI24DR0434,Sneha Kamble,B.E. Electronics & Comm.,1,2,39,1,9991,0,1,110.0,120.0,1,0,0,1,0,40,0,5,10,2,10.5,0
+1SI24DR0435,Arjun Chatterjee,B.E. Information Science,1,1,43,1,9991,0,1,100.0,130.0,0,0,1,1,0,40,1,5,6,4,10.25,0
+1SI24DR0436,Varun Shetty,B.E. Mechanical Engg.,1,2,1,1,8014,0,1,165.0,162.9,1,0,1,1,0,45,0,6,7,6,13.67,0
+1SI24DR0437,Harsha Patel,B.E. Computer Science,1,1,44,1,9003,1,39,140.0,140.0,1,0,1,1,0,22,0,6,12,5,12.6,0
+1SI24DR0438,Shreya Rao,B.E. Electronics & Comm.,1,1,44,1,9085,1,39,130.0,130.0,0,0,0,1,0,20,2,6,10,5,13.2,0
+1SI24DR0439,Harsha Patel,B.E. Information Science,1,1,39,1,9238,1,12,100.0,124.3,0,0,1,1,0,47,3,9,9,9,13.11,0
+1SI24DR0440,Shreya Rao,B.E. Mechanical Engg.,1,5,39,1,9991,0,1,120.0,138.1,0,0,1,1,1,37,0,5,8,5,13.0,0
+1SI24DR0441,Harsha Patel,B.E. Computer Science,1,1,39,1,9130,1,1,133.1,120.0,1,0,1,1,0,29,0,5,11,1,18.0,2
+1SI24DR0442,Nandini Das,B.E. Electronics & Comm.,1,1,1,5,171,1,1,139.0,136.9,1,0,1,1,1,19,0,0,0,0,0.0,0
+1SI24DR0443,Riya Sharma,B.E. Information Science,1,1,17,3,171,1,1,125.0,117.0,1,0,1,1,0,22,0,0,0,0,0.0,0
+1SI24DR0444,Riya Sharma,B.E. Mechanical Engg.,1,1,1,5,9147,1,1,118.0,114.2,1,0,1,1,0,20,0,5,9,3,10.33,0
+1SI24DR0445,Swathi Hegde,B.E. Computer Science,1,1,1,1,9003,1,1,144.0,132.8,0,0,1,1,1,19,0,6,9,4,12.0,2
+1SI24DR0446,Swathi Hegde,B.E. Electronics & Comm.,1,1,43,1,8014,0,1,161.0,100.0,0,0,1,1,0,44,9,13,18,13,11.85,0
+1SI24DR0447,Lakshmi Agarwal,B.E. Information Science,1,2,42,1,9991,0,6,123.0,123.0,0,0,1,1,0,37,0,5,10,5,15.8,0
+1SI24DR0448,Aarav Rao,B.E. Mechanical Engg.,1,1,43,1,9670,1,1,142.0,138.5,1,0,1,1,0,18,0,6,16,5,13.8,0
+1SI24DR0449,Vikram Gupta,B.E. Computer Science,1,1,1,1,9254,1,1,115.0,113.6,0,0,1,1,0,23,0,6,10,6,13.0,0
+1SI24DR0450,Karthik Patel,B.E. Electronics & Comm.,1,4,7,1,9500,1,3,140.0,140.0,0,0,1,1,0,51,4,7,7,7,15.2,0
+1SI24DR0451,Karthik Patel,B.E. Information Science,1,1,18,1,9991,0,1,112.0,106.4,0,0,1,1,0,22,0,5,0,0,0.0,0
+1SI24DR0452,Ananya Pillai,B.E. Mechanical Engg.,1,1,7,1,9119,1,3,130.0,130.0,0,0,1,1,0,26,0,5,5,0,0.0,0
+1SI24DR0453,Rohan Iyer,B.E. Computer Science,1,1,43,2,9238,1,1,129.0,118.9,1,0,1,1,0,22,0,6,11,0,0.0,0
+1SI24DR0454,Karthik Patel,B.E. Electronics & Comm.,1,1,1,1,9147,1,1,124.0,115.6,1,0,0,1,0,20,0,5,9,3,12.0,1
+1SI24DR0455,Divya Verma,B.E. Information Science,1,1,1,1,9500,1,1,142.0,127.0,0,1,0,1,0,21,0,7,12,4,12.94,0
+1SI24DR0456,Divya Verma,B.E. Mechanical Engg.,1,1,51,1,9773,1,1,158.0,117.1,1,0,1,1,0,20,1,7,7,6,13.83,0
+1SI24DR0457,Priya Chatterjee,B.E. Computer Science,1,1,1,1,9254,1,1,136.0,128.7,0,0,1,1,0,19,0,6,7,6,14.43,0
+1SI24DR0458,Priya Chatterjee,B.E. Electronics & Comm.,1,1,17,3,9500,1,1,142.0,132.9,1,0,1,1,0,18,0,7,8,5,14.2,0
+1SI24DR0459,Siddharth Kamble,B.E. Information Science,1,1,39,1,9773,1,12,120.0,129.8,1,0,1,1,0,52,0,6,7,5,13.0,0
+1SI24DR0460,Rahul Rao,B.E. Mechanical Engg.,1,1,43,1,9085,1,1,110.0,117.2,1,0,1,1,0,28,13,18,45,18,12.5,12
+1SI24DR0461,Aditya Hegde,B.E. Computer Science,1,1,43,1,9670,1,6,170.0,111.6,0,0,1,1,0,35,1,5,5,1,14.0,0
+1SI24DR0462,Priya Chatterjee,B.E. Electronics & Comm.,1,1,18,3,9147,1,1,133.1,101.0,1,0,0,1,0,23,0,5,0,0,0.0,0
+1SI24DR0463,Sneha Shetty,B.E. Information Science,1,2,43,1,9670,1,1,120.0,128.2,0,0,1,1,0,35,0,5,5,0,0.0,0
+1SI24DR0464,Pooja Nair,B.E. Mechanical Engg.,1,1,39,1,9003,1,1,100.0,120.0,0,1,0,1,0,44,2,7,14,4,12.0,2
+1SI24DR0465,Kavya Patel,B.E. Computer Science,1,1,1,1,9147,1,1,166.0,146.4,0,0,1,1,0,27,0,5,12,3,10.0,0
+1SI24DR0466,Harsha Sharma,B.E. Electronics & Comm.,1,2,43,2,9147,1,1,133.1,109.0,1,0,1,0,0,46,4,9,18,8,11.38,2
+1SI24DR0467,Varun Joshi,B.E. Information Science,1,1,17,1,9003,1,1,125.0,100.0,0,0,1,1,0,27,16,18,19,18,12.22,0
+1SI24DR0468,Varun Joshi,B.E. Mechanical Engg.,1,2,43,3,8014,0,19,100.0,120.0,1,0,1,1,0,41,5,9,11,9,12.0,0
+1SI24DR0469,Harsha Sharma,B.E. Computer Science,1,2,44,1,8014,0,39,150.0,154.0,0,0,1,1,0,37,12,16,17,16,14.12,0
+1SI24DR0470,Pranav Agarwal,B.E. Electronics & Comm.,1,1,1,4,9147,1,1,120.0,111.3,0,0,1,1,0,20,0,5,8,5,10.2,0
+1SI24DR0471,Kiran Hegde,B.E. Information Science,1,1,17,5,9254,1,1,130.0,122.7,1,1,1,1,1,20,0,6,7,0,0.0,0
+1SI24DR0472,Pranav Agarwal,B.E. Mechanical Engg.,1,2,39,2,9147,1,1,120.0,104.7,1,0,1,1,0,36,0,4,4,0,0.0,0
+1SI24DR0473,Tanvi Deshmukh,B.E. Computer Science,1,2,39,1,9085,1,19,110.0,110.0,0,0,0,1,0,29,0,5,5,0,0.0,0
+1SI24DR0474,Surya Reddy,B.E. Electronics & Comm.,1,1,17,2,9773,1,1,124.0,127.9,1,0,1,1,0,20,0,6,11,3,13.67,0
+1SI24DR0475,Surya Reddy,B.E. Information Science,1,1,51,1,8014,0,1,120.0,128.5,0,1,0,1,0,26,2,8,13,4,10.5,0
+1SI24DR0476,Lakshmi Gupta,B.E. Mechanical Engg.,1,1,1,2,9238,1,1,129.0,129.4,1,0,1,0,0,18,0,6,7,6,12.33,0
+1SI24DR0477,Swathi Patel,B.E. Computer Science,1,1,43,1,9085,1,1,162.0,162.0,0,0,1,0,0,19,0,6,7,6,15.0,0
+1SI24DR0478,Swathi Patel,B.E. Electronics & Comm.,1,1,1,1,171,1,1,148.0,131.6,1,0,1,0,0,21,6,12,12,8,13.88,0
+1SI24DR0479,Tejas Menon,B.E. Information Science,1,1,17,1,9853,1,1,119.0,110.6,0,0,1,0,0,20,0,7,9,6,11.83,0
+1SI24DR0480,Meera Kamble,B.E. Mechanical Engg.,1,1,17,3,9773,1,1,123.0,117.4,1,0,1,0,1,18,0,6,6,6,12.5,0
+1SI24DR0481,Meera Kamble,B.E. Computer Science,1,1,18,3,9853,1,1,122.0,120.3,1,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0482,Asha Iyer,B.E. Electronics & Comm.,1,1,17,1,171,1,1,114.0,129.1,0,0,1,1,1,23,0,0,0,0,0.0,0
+1SI24DR0483,Rohan Chatterjee,B.E. Information Science,1,1,17,1,9853,1,1,108.0,107.3,0,0,1,0,0,20,0,6,0,0,0.0,0
+1SI24DR0484,Meera Kamble,B.E. Mechanical Engg.,1,1,17,2,9254,1,1,113.0,106.7,1,1,1,1,1,19,0,6,14,2,10.0,0
+1SI24DR0485,Neha Rao,B.E. Computer Science,1,1,17,1,9991,0,1,160.0,161.8,1,1,1,1,0,33,0,5,8,2,10.5,0
+1SI24DR0486,Rohan Chatterjee,B.E. Electronics & Comm.,1,1,1,1,9070,1,1,153.0,146.7,1,0,1,0,0,18,0,6,6,6,13.67,0
+1SI24DR0487,Aditya Patel,B.E. Information Science,1,1,1,1,9500,1,1,148.0,132.8,0,0,1,0,0,18,0,8,8,7,14.54,0
+1SI24DR0488,Divya Kulkarni,B.E. Mechanical Engg.,1,1,17,1,9773,1,1,138.0,124.0,0,0,1,0,1,19,0,6,6,6,13.17,0
+1SI24DR0489,Neha Rao,B.E. Computer Science,1,1,17,1,9238,1,1,145.0,129.6,0,0,1,0,1,19,0,6,7,6,11.33,0
+1SI24DR0490,Aditya Patel,B.E. Electronics & Comm.,1,1,17,3,9238,1,1,118.0,110.0,1,0,1,0,0,18,0,6,6,6,12.0,0
+1SI24DR0491,Priya Das,B.E. Information Science,1,1,39,1,9991,0,1,130.0,115.0,0,0,1,1,0,25,0,5,7,0,0.0,0
+1SI24DR0492,Priya Das,B.E. Mechanical Engg.,1,1,39,1,9991,0,1,110.0,134.3,0,0,1,1,0,24,0,5,10,0,0.0,0
+1SI24DR0493,Nikhil Nair,B.E. Computer Science,1,1,16,2,171,1,1,145.0,143.6,1,0,1,1,0,18,0,0,0,0,0.0,0
+1SI24DR0494,Arjun Bhat,B.E. Electronics & Comm.,1,1,18,2,9147,1,1,115.0,108.7,1,0,1,0,0,21,0,5,8,3,12.0,1
+1SI24DR0495,Arjun Bhat,B.E. Information Science,1,1,1,4,9147,1,1,133.1,106.0,1,0,1,0,0,24,0,5,11,2,10.5,0
+1SI24DR0496,Pooja Agarwal,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,127.0,137.2,1,0,1,0,0,18,0,6,7,6,12.17,0
+1SI24DR0497,Harsha Rao,B.E. Computer Science,1,1,53,1,9070,1,42,130.0,130.0,1,0,0,0,1,22,0,6,8,6,11.0,0
+1SI24DR0498,Pranav Gupta,B.E. Electronics & Comm.,1,1,17,4,9147,1,1,125.0,118.0,1,0,1,0,0,19,0,5,7,5,13.6,0
+1SI24DR0499,Pranav Gupta,B.E. Information Science,1,1,1,1,9773,1,1,141.0,128.4,1,0,1,0,0,18,0,6,6,6,15.5,0
+1SI24DR0500,Tanvi Menon,B.E. Mechanical Engg.,1,1,1,3,9853,1,1,122.0,113.6,0,0,1,0,0,19,0,7,7,7,13.86,0
+1SI24DR0501,Kiran Patel,B.E. Computer Science,1,1,44,1,9003,1,39,140.0,140.0,1,1,1,1,0,26,0,6,6,0,0.0,0
+1SI24DR0502,Tanvi Menon,B.E. Electronics & Comm.,1,1,7,1,9991,0,3,120.0,120.0,0,1,0,1,0,46,0,5,5,0,0.0,0
+1SI24DR0503,Tanvi Menon,B.E. Information Science,1,1,7,1,9003,1,3,130.0,130.0,0,0,1,1,0,27,0,6,8,0,0.0,0
+1SI24DR0504,Lakshmi Verma,B.E. Mechanical Engg.,1,1,43,1,9991,0,1,133.1,114.7,0,0,1,0,0,34,2,2,2,2,10.5,0
+1SI24DR0505,Lakshmi Verma,B.E. Computer Science,1,1,1,1,9147,1,1,120.0,111.3,0,0,1,1,1,18,0,5,10,4,10.8,0
+1SI24DR0506,Lakshmi Verma,B.E. Electronics & Comm.,1,1,1,1,9853,1,1,143.0,147.2,0,0,1,0,0,18,0,7,7,7,15.71,0
+1SI24DR0507,Surya Iyer,B.E. Information Science,1,1,51,1,9147,1,1,130.0,120.0,0,0,1,0,0,21,0,5,9,5,12.8,0
+1SI24DR0508,Swathi Sharma,B.E. Mechanical Engg.,1,1,17,1,9070,1,1,136.0,130.8,0,0,1,0,0,20,0,6,6,6,12.5,0
+1SI24DR0509,Swathi Sharma,B.E. Computer Science,1,1,16,1,9070,1,1,125.0,120.8,1,0,1,0,0,18,0,6,6,6,14.5,0
+1SI24DR0510,Swathi Sharma,B.E. Electronics & Comm.,1,1,17,2,9500,1,1,132.0,125.4,1,0,0,0,1,20,0,7,7,7,13.46,0
+1SI24DR0511,Asha Chatterjee,B.E. Information Science,1,1,1,1,9147,1,1,136.0,137.1,0,0,1,1,0,20,0,5,5,0,0.0,0
+1SI24DR0512,Asha Chatterjee,B.E. Mechanical Engg.,1,1,43,1,8014,0,1,113.0,128.2,0,0,0,0,0,41,0,6,6,0,0.0,6
+1SI24DR0513,Ananya Patel,B.E. Computer Science,1,2,39,2,9556,1,1,110.0,112.8,0,0,1,0,1,26,0,7,7,0,0.0,0
+1SI24DR0514,Siddharth Joshi,B.E. Electronics & Comm.,1,2,39,1,9991,0,1,120.0,132.9,0,0,1,1,0,32,0,5,11,4,10.75,0
+1SI24DR0515,Rohan Das,B.E. Information Science,1,1,1,1,9500,1,1,133.1,115.0,0,0,0,1,0,20,0,7,11,4,12.6,0
+1SI24DR0516,Rohan Das,B.E. Mechanical Engg.,1,1,17,3,9670,1,1,125.0,117.3,1,0,1,0,0,18,0,6,8,6,14.0,0
+1SI24DR0517,Divya Nair,B.E. Computer Science,1,1,17,1,9853,1,1,127.0,121.4,1,0,1,0,0,18,0,7,8,7,11.57,0
+1SI24DR0518,Aditya Sharma,B.E. Electronics & Comm.,1,1,1,3,9070,1,1,132.0,126.1,1,0,1,0,1,18,0,6,6,6,15.83,0
+1SI24DR0519,Nikhil Agarwal,B.E. Information Science,1,1,1,4,9500,1,1,148.0,137.0,1,0,1,0,0,18,0,8,8,8,14.25,0
+1SI24DR0520,Rahul Hegde,B.E. Mechanical Engg.,1,1,17,1,9254,1,1,136.0,128.7,1,0,1,0,0,20,0,6,8,6,11.67,0
+1SI24DR0521,Kavya Rao,B.E. Computer Science,1,1,44,1,9003,1,39,120.0,120.0,0,0,1,1,0,23,0,6,6,0,0.0,0
+1SI24DR0522,Nikhil Agarwal,B.E. Electronics & Comm.,1,6,17,3,8014,0,1,115.0,115.0,0,0,0,0,0,24,0,5,5,0,0.0,0
+1SI24DR0523,Arjun Reddy,B.E. Information Science,1,1,1,1,9500,1,1,124.0,116.7,1,0,1,0,1,18,0,7,9,0,0.0,0
+1SI24DR0524,Sneha Deshmukh,B.E. Mechanical Engg.,1,1,17,1,9773,1,1,145.0,132.8,1,0,0,1,0,21,0,6,10,2,12.0,0
+1SI24DR0525,Pooja Gupta,B.E. Computer Science,1,1,17,1,9147,1,1,133.1,100.0,0,0,1,1,0,21,0,5,7,4,10.75,0
+1SI24DR0526,Pooja Gupta,B.E. Electronics & Comm.,1,1,17,6,9500,1,1,143.0,129.9,0,0,1,0,1,20,3,7,7,7,13.91,0
+1SI24DR0527,Harsha Pillai,B.E. Information Science,1,1,1,6,9500,1,1,133.0,126.2,1,0,1,0,0,19,0,7,9,7,13.76,0
+1SI24DR0528,Pooja Gupta,B.E. Mechanical Engg.,1,1,5,2,9853,1,1,122.0,112.6,1,0,1,0,0,22,0,6,10,5,12.6,0
+1SI24DR0529,Nandini Iyer,B.E. Computer Science,1,1,1,1,9238,1,1,164.0,149.0,1,0,1,0,1,23,0,6,7,6,13.86,0
+1SI24DR0530,Kiran Sharma,B.E. Electronics & Comm.,1,2,39,1,9500,1,1,133.1,120.0,0,0,1,1,1,34,0,8,8,7,13.84,0
+1SI24DR0531,Harsha Pillai,B.E. Information Science,1,1,1,1,171,1,1,143.0,129.7,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0532,Pranav Verma,B.E. Mechanical Engg.,1,1,43,1,9773,1,1,127.0,117.6,1,0,1,0,0,18,0,6,6,0,0.0,0
+1SI24DR0533,Surya Chatterjee,B.E. Computer Science,1,1,18,5,9085,1,1,121.0,111.9,1,0,1,0,0,21,0,5,12,0,0.0,3
+1SI24DR0534,Tejas Shetty,B.E. Electronics & Comm.,1,1,17,2,9147,1,1,133.0,120.1,1,0,1,0,1,18,0,5,15,2,10.0,0
+1SI24DR0535,Riya Hegde,B.E. Information Science,1,1,1,1,9130,1,1,133.0,120.4,1,0,1,0,0,20,0,5,9,4,12.0,1
+1SI24DR0536,Swathi Rao,B.E. Mechanical Engg.,1,1,18,1,9254,1,1,137.0,126.9,0,0,1,1,0,20,0,6,7,6,13.86,0
+1SI24DR0537,Asha Das,B.E. Computer Science,1,1,1,1,9254,1,1,125.0,114.5,0,0,1,1,0,20,0,6,8,6,13.14,0
+1SI24DR0538,Asha Das,B.E. Electronics & Comm.,1,1,42,1,9991,0,1,150.0,113.7,0,0,1,1,0,30,11,15,15,13,11.46,0
+1SI24DR0539,Swathi Rao,B.E. Information Science,1,1,1,1,9556,1,1,135.0,131.5,0,0,1,1,1,21,0,7,14,5,11.2,0
+1SI24DR0540,Swathi Rao,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,138.0,126.8,0,0,1,1,1,19,0,7,9,7,14.24,0
+1SI24DR0541,Aarav Patel,B.E. Computer Science,1,1,1,1,9500,1,1,125.0,122.0,1,1,1,0,0,19,0,7,0,0,0.0,0
+1SI24DR0542,Rohan Bhat,B.E. Electronics & Comm.,1,1,1,1,171,1,1,163.0,149.7,1,0,1,0,1,18,0,0,0,0,0.0,0
+1SI24DR0543,Vikram Nair,B.E. Information Science,1,2,39,1,8014,0,19,133.1,123.5,0,0,1,0,0,50,0,1,1,0,0.0,1
+1SI24DR0544,Meera Joshi,B.E. Mechanical Engg.,1,1,43,1,9773,1,1,119.0,105.0,1,0,1,0,0,23,0,6,11,3,11.33,0
+1SI24DR0545,Rohan Bhat,B.E. Computer Science,1,1,39,1,9773,1,9,133.1,102.0,1,0,1,1,0,28,0,6,11,3,13.0,0
+1SI24DR0546,Divya Agarwal,B.E. Electronics & Comm.,1,1,43,2,9238,1,1,110.0,112.5,1,0,1,0,1,53,4,7,16,6,11.0,0
+1SI24DR0547,Neha Hegde,B.E. Information Science,1,1,1,1,9500,1,1,136.0,136.0,0,0,1,0,1,19,0,7,7,7,14.01,0
+1SI24DR0548,Divya Agarwal,B.E. Mechanical Engg.,1,1,1,2,9773,1,1,159.0,151.3,1,0,1,0,0,18,0,6,6,6,14.0,0
+1SI24DR0549,Sneha Menon,B.E. Computer Science,1,1,43,1,9500,1,1,150.0,130.8,1,0,1,0,1,21,0,8,8,7,14.43,0
+1SI24DR0550,Nikhil Gupta,B.E. Electronics & Comm.,1,1,42,1,9085,1,39,150.0,150.0,1,0,1,0,0,26,11,18,45,18,11.83,10
+1SI24DR0551,Kavya Pillai,B.E. Information Science,1,1,17,2,9773,1,1,123.0,120.9,1,0,1,0,0,18,0,6,0,0,0.0,0
+1SI24DR0552,Priya Reddy,B.E. Mechanical Engg.,1,1,43,4,9085,1,1,133.1,125.2,0,0,1,0,0,21,0,6,0,0,0.0,0
+1SI24DR0553,Pooja Verma,B.E. Computer Science,1,6,39,2,9147,1,1,133.1,110.0,0,0,1,0,0,47,0,5,0,0,0.0,0
+1SI24DR0554,Rahul Patel,B.E. Electronics & Comm.,1,1,39,1,9085,1,1,130.0,110.0,0,0,1,0,1,25,0,6,13,3,11.67,0
+1SI24DR0555,Rahul Patel,B.E. Information Science,1,2,39,1,9991,0,1,120.0,119.9,0,0,1,0,0,50,0,5,9,2,10.5,0
+1SI24DR0556,Arjun Iyer,B.E. Mechanical Engg.,1,1,7,1,9500,1,3,130.0,130.0,1,0,1,0,0,27,0,8,8,8,12.89,0
+1SI24DR0557,Shreya Sharma,B.E. Computer Science,1,1,1,2,9500,1,1,145.0,138.8,1,0,1,0,1,18,0,7,7,6,12.95,0
+1SI24DR0558,Pranav Kulkarni,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,114.0,114.5,1,0,1,0,1,19,0,7,7,7,13.09,0
+1SI24DR0559,Varun Kamble,B.E. Information Science,1,1,17,2,9238,1,1,145.0,128.6,1,0,1,0,1,19,0,6,12,5,11.71,0
+1SI24DR0560,Pranav Kulkarni,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,145.0,146.8,0,0,1,0,0,18,0,6,6,6,13.17,0
+1SI24DR0561,Kiran Rao,B.E. Computer Science,1,1,39,1,9991,0,1,130.0,111.9,0,1,1,0,0,36,0,5,5,0,0.0,0
+1SI24DR0562,Surya Das,B.E. Electronics & Comm.,1,2,39,1,8014,0,12,133.1,135.0,0,0,1,0,0,51,0,6,12,0,0.0,0
+1SI24DR0563,Tanvi Shetty,B.E. Information Science,1,1,43,1,9773,1,1,133.1,130.0,0,1,1,0,0,23,0,6,11,1,16.0,0
+1SI24DR0564,Tanvi Shetty,B.E. Mechanical Engg.,1,1,43,5,9853,1,1,150.0,150.2,1,0,0,0,0,28,0,6,9,4,12.75,1
+1SI24DR0565,Lakshmi Nair,B.E. Computer Science,1,2,39,1,9991,0,1,110.0,127.1,0,0,1,0,0,34,0,5,9,4,11.0,0
+1SI24DR0566,Swathi Pillai,B.E. Electronics & Comm.,1,1,39,1,8014,0,1,133.1,97.0,0,0,1,0,1,35,0,6,8,6,10.83,0
+1SI24DR0567,Tejas Joshi,B.E. Information Science,1,1,39,1,9500,1,1,130.0,133.0,1,0,1,0,1,26,0,7,7,6,13.7,0
+1SI24DR0568,Swathi Pillai,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,115.0,108.0,0,0,1,0,1,19,0,7,10,6,13.0,0
+1SI24DR0569,Aarav Sharma,B.E. Computer Science,1,2,7,1,9670,1,3,110.0,110.0,0,0,1,0,0,32,4,11,15,8,13.6,0
+1SI24DR0570,Asha Bhat,B.E. Electronics & Comm.,1,1,39,1,9500,1,1,100.0,121.3,1,0,1,0,0,34,0,8,11,7,11.71,0
+1SI24DR0571,Asha Bhat,B.E. Information Science,1,1,39,1,9991,0,3,120.0,134.0,0,0,1,0,0,25,0,5,14,1,11.0,0
+1SI24DR0572,Meera Deshmukh,B.E. Mechanical Engg.,1,1,1,1,171,1,1,124.0,113.9,1,0,1,0,0,19,0,0,0,0,0.0,0
+1SI24DR0573,Vikram Agarwal,B.E. Computer Science,1,1,1,2,9773,1,1,144.0,140.2,1,0,1,0,0,20,0,6,0,0,0.0,0
+1SI24DR0574,Siddharth Menon,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,135.0,133.6,1,0,0,0,0,22,0,5,12,4,14.6,3
+1SI24DR0575,Divya Gupta,B.E. Information Science,1,1,43,2,9853,1,1,118.0,110.0,1,0,1,0,0,20,0,6,10,4,12.25,0
+1SI24DR0576,Neha Patel,B.E. Mechanical Engg.,1,1,1,1,9238,1,1,128.0,127.3,1,0,1,0,1,19,0,6,8,6,14.0,0
+1SI24DR0577,Siddharth Menon,B.E. Computer Science,1,1,16,1,9556,1,1,137.0,122.7,1,0,1,0,1,18,0,7,7,7,15.29,0
+1SI24DR0578,Divya Gupta,B.E. Electronics & Comm.,1,1,17,2,9254,1,1,123.0,113.9,1,0,1,0,0,18,0,6,6,6,13.17,0
+1SI24DR0579,Priya Iyer,B.E. Information Science,1,2,43,1,9670,1,1,100.0,128.2,0,0,1,1,0,32,6,10,12,10,11.4,0
+1SI24DR0580,Sneha Kamble,B.E. Mechanical Engg.,1,1,39,1,9991,0,1,130.0,120.2,1,0,1,1,0,30,0,5,7,5,11.0,0
+1SI24DR0581,Priya Iyer,B.E. Computer Science,1,1,39,1,9085,1,12,133.1,144.0,0,0,1,1,0,51,0,6,0,0,0.0,0
+1SI24DR0582,Priya Iyer,B.E. Electronics & Comm.,1,1,39,1,8014,0,38,133.1,107.5,0,1,0,1,0,29,0,6,6,0,0.0,0
+1SI24DR0583,Kavya Hegde,B.E. Information Science,1,1,43,1,9119,1,1,130.0,128.0,0,1,0,1,0,27,0,5,5,0,0.0,0
+1SI24DR0584,Rahul Sharma,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,125.0,125.4,0,1,0,0,0,19,0,7,11,4,12.0,0
+1SI24DR0585,Shreya Rao,B.E. Computer Science,1,1,1,1,9085,1,1,146.0,126.0,0,0,1,0,0,19,0,5,7,3,12.33,0
+1SI24DR0586,Arjun Chatterjee,B.E. Electronics & Comm.,1,1,1,1,9773,1,1,121.0,113.0,1,0,1,1,1,18,0,6,7,6,11.67,0
+1SI24DR0587,Arjun Chatterjee,B.E. Information Science,1,1,44,1,9003,1,39,120.0,120.0,0,0,1,1,0,21,0,6,9,5,13.4,0
+1SI24DR0588,Pranav Nair,B.E. Mechanical Engg.,1,2,39,1,9991,0,1,170.0,151.1,0,0,1,1,0,48,0,5,9,5,12.29,0
+1SI24DR0589,Tanvi Joshi,B.E. Computer Science,1,1,39,1,9500,1,19,133.1,106.0,1,0,1,1,0,24,0,7,7,6,12.67,1
+1SI24DR0590,Shreya Rao,B.E. Electronics & Comm.,1,2,1,1,9085,1,1,139.0,127.1,0,0,1,1,1,23,0,5,6,5,11.8,0
+1SI24DR0591,Kiran Pillai,B.E. Information Science,1,1,1,1,171,1,1,138.0,149.9,1,0,1,0,0,20,0,0,0,0,0.0,0
+1SI24DR0592,Riya Sharma,B.E. Mechanical Engg.,1,1,1,1,9147,1,1,130.0,124.8,0,0,1,0,0,19,0,5,14,1,11.0,0
+1SI24DR0593,Tanvi Joshi,B.E. Computer Science,1,1,1,1,171,1,1,159.0,162.2,1,1,0,0,0,18,0,0,0,0,0.0,0
+1SI24DR0594,Tejas Deshmukh,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,123.0,115.0,1,0,1,0,0,19,0,6,10,4,10.25,0
+1SI24DR0595,Surya Bhat,B.E. Information Science,1,1,17,4,9773,1,1,119.0,118.3,0,0,1,0,0,19,0,6,8,4,11.25,0
+1SI24DR0596,Aarav Rao,B.E. Mechanical Engg.,1,1,17,1,9500,1,1,130.0,128.6,1,0,1,0,0,18,0,7,7,7,14.73,0
+1SI24DR0597,Asha Reddy,B.E. Computer Science,1,1,1,1,9130,1,1,135.0,137.1,1,0,1,0,0,18,0,6,8,6,12.0,0
+1SI24DR0598,Vikram Gupta,B.E. Electronics & Comm.,1,1,1,1,9773,1,1,143.0,149.0,1,0,1,0,0,18,0,6,8,6,11.43,0
+1SI24DR0599,Asha Reddy,B.E. Information Science,1,1,44,2,9238,1,39,150.0,147.0,1,0,1,0,0,19,3,6,6,6,14.17,0
+1SI24DR0600,Meera Menon,B.E. Mechanical Engg.,1,2,7,1,9238,1,3,150.0,150.0,0,0,1,0,0,31,1,6,12,5,12.5,0
+1SI24DR0601,Meera Menon,B.E. Computer Science,1,1,39,1,9003,1,1,130.0,100.0,0,0,0,1,0,29,0,6,9,0,0.0,0
+1SI24DR0602,Karthik Patel,B.E. Electronics & Comm.,1,1,17,2,9773,1,1,120.0,127.0,1,0,0,1,0,18,0,6,6,0,0.0,0
+1SI24DR0603,Meera Menon,B.E. Information Science,1,1,7,1,9254,1,3,110.0,110.0,0,0,1,1,0,35,0,6,7,0,0.0,0
+1SI24DR0604,Rohan Iyer,B.E. Mechanical Engg.,1,1,43,1,9070,1,1,135.0,122.8,1,0,1,1,1,20,0,6,8,3,11.0,0
+1SI24DR0605,Karthik Patel,B.E. Computer Science,1,1,17,2,9853,1,1,123.0,124.1,1,0,1,0,0,18,0,6,7,2,14.5,0
+1SI24DR0606,Ananya Pillai,B.E. Electronics & Comm.,1,1,17,2,9147,1,1,122.0,116.1,1,0,1,0,1,19,0,5,8,5,11.2,0
+1SI24DR0607,Rohan Iyer,B.E. Information Science,1,1,17,2,9238,1,1,136.0,126.6,1,0,1,0,0,18,0,6,6,6,16.5,0
+1SI24DR0608,Divya Verma,B.E. Mechanical Engg.,1,1,17,6,9500,1,1,139.0,133.5,1,0,1,0,1,18,0,8,8,7,15.23,0
+1SI24DR0609,Nikhil Kulkarni,B.E. Computer Science,1,1,53,1,9238,1,42,140.0,136.9,1,0,1,0,0,21,5,9,10,9,12.78,0
+1SI24DR0610,Aditya Hegde,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,165.0,142.3,0,0,1,0,1,18,0,8,8,7,14.43,0
+1SI24DR0611,Rahul Rao,B.E. Information Science,1,1,39,1,9147,1,12,133.1,118.2,0,0,1,0,0,31,0,5,8,1,13.0,2
+1SI24DR0612,Priya Chatterjee,B.E. Mechanical Engg.,1,1,17,3,9085,1,1,120.0,111.3,0,0,1,0,0,20,0,6,0,0,0.0,0
+1SI24DR0613,Rahul Rao,B.E. Computer Science,1,1,7,1,9556,1,2,130.0,130.0,1,0,1,0,1,36,0,7,9,1,9.8,0
+1SI24DR0614,Kavya Patel,B.E. Electronics & Comm.,1,1,44,1,9085,1,39,150.0,150.0,1,0,1,0,0,23,0,6,11,4,11.5,0
+1SI24DR0615,Varun Joshi,B.E. Information Science,1,2,39,1,9147,1,1,130.0,142.5,0,0,1,0,0,39,0,5,8,4,11.25,0
+1SI24DR0616,Kavya Patel,B.E. Mechanical Engg.,1,1,17,1,9254,1,1,116.0,119.9,1,0,1,0,0,20,0,6,6,6,12.33,0
+1SI24DR0617,Shreya Pillai,B.E. Computer Science,1,1,51,1,9070,1,1,135.0,121.8,0,0,1,0,1,19,5,11,11,11,13.18,0
+1SI24DR0618,Varun Joshi,B.E. Electronics & Comm.,1,1,1,2,9500,1,1,126.0,124.3,1,0,1,0,1,20,0,8,8,8,12.98,0
+1SI24DR0619,Shreya Pillai,B.E. Information Science,1,1,44,1,9147,1,39,117.4,117.4,1,0,1,0,0,21,4,7,10,6,11.33,0
+1SI24DR0620,Harsha Sharma,B.E. Mechanical Engg.,1,1,43,2,9500,1,1,120.0,112.7,0,0,1,0,0,21,0,8,12,6,11.68,0
+1SI24DR0621,Harsha Sharma,B.E. Computer Science,1,1,39,1,9003,1,1,130.0,113.0,1,0,0,1,0,35,0,6,17,1,13.0,0
+1SI24DR0622,Nandini Bhat,B.E. Electronics & Comm.,1,1,1,5,9500,1,1,141.0,132.5,1,0,0,0,0,19,0,7,0,0,0.0,0
+1SI24DR0623,Riya Rao,B.E. Information Science,1,1,1,1,171,1,1,138.0,130.7,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0624,Riya Rao,B.E. Mechanical Engg.,1,1,1,2,9085,1,1,162.0,165.2,1,0,1,0,1,18,0,5,6,4,15.75,0
+1SI24DR0625,Lakshmi Gupta,B.E. Computer Science,1,2,39,1,9991,0,39,140.0,110.0,0,0,1,0,1,35,0,5,9,3,11.67,0
+1SI24DR0626,Aarav Pillai,B.E. Electronics & Comm.,1,1,1,4,9500,1,1,136.0,123.8,1,0,1,0,1,19,0,8,8,7,13.31,0
+1SI24DR0627,Surya Reddy,B.E. Information Science,1,1,1,1,9773,1,1,144.0,138.4,0,0,1,0,0,18,0,6,7,6,13.43,0
+1SI24DR0628,Lakshmi Gupta,B.E. Mechanical Engg.,1,1,1,3,9070,1,1,125.0,118.0,0,0,1,0,1,18,0,6,6,6,14.33,0
+1SI24DR0629,Swathi Patel,B.E. Computer Science,1,1,1,1,9238,1,1,154.0,164.9,0,0,1,0,0,18,0,6,6,6,14.0,0
+1SI24DR0630,Vikram Verma,B.E. Electronics & Comm.,1,1,1,1,9853,1,1,124.0,121.6,0,0,1,0,0,18,0,6,9,5,12.33,0
+1SI24DR0631,Meera Kamble,B.E. Information Science,1,5,39,1,9119,1,1,120.0,116.0,0,1,1,1,1,34,0,5,14,1,17.0,0
+1SI24DR0632,Asha Iyer,B.E. Mechanical Engg.,1,1,39,2,9670,1,19,133.1,100.0,1,0,0,1,0,27,0,5,8,1,11.0,0
+1SI24DR0633,Meera Kamble,B.E. Computer Science,1,1,17,4,9773,1,1,129.0,132.5,1,0,1,1,0,21,0,6,7,0,0.0,0
+1SI24DR0634,Meera Kamble,B.E. Electronics & Comm.,1,1,43,1,9991,0,1,120.0,115.8,0,1,0,1,0,28,4,9,14,4,10.0,0
+1SI24DR0635,Siddharth Shetty,B.E. Information Science,1,1,17,4,9147,1,1,135.0,128.7,1,0,1,1,0,22,0,5,8,2,10.5,0
+1SI24DR0636,Aditya Patel,B.E. Mechanical Engg.,1,1,1,3,9773,1,1,175.0,157.5,1,0,1,0,0,19,0,6,8,6,13.17,0
+1SI24DR0637,Priya Das,B.E. Computer Science,1,1,1,6,9500,1,1,141.0,136.3,1,0,1,0,0,19,0,8,8,7,14.1,0
+1SI24DR0638,Priya Das,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,133.0,121.5,1,0,1,0,1,20,0,7,8,6,12.4,0
+1SI24DR0639,Neha Rao,B.E. Information Science,1,1,1,1,9500,1,1,143.0,133.9,0,0,1,0,0,18,0,7,7,7,15.01,0
+1SI24DR0640,Neha Rao,B.E. Mechanical Engg.,1,1,17,2,9500,1,1,134.0,133.5,1,0,1,0,0,19,0,7,8,7,14.05,0
+1SI24DR0641,Sneha Joshi,B.E. Computer Science,1,4,39,1,9500,1,1,133.1,154.3,0,0,1,0,0,32,0,7,0,0,0.0,0
+1SI24DR0642,Rahul Pillai,B.E. Electronics & Comm.,1,1,7,1,9147,1,2,150.0,150.0,1,1,0,0,0,38,0,5,6,0,0.0,0
+1SI24DR0643,Rahul Pillai,B.E. Information Science,1,1,7,1,9147,1,3,130.0,130.0,0,0,1,0,0,25,0,5,0,0,0.0,0
+1SI24DR0644,Rahul Pillai,B.E. Mechanical Engg.,1,2,39,2,9003,1,19,133.1,110.0,0,0,0,1,0,32,2,8,12,2,11.5,2
+1SI24DR0645,Arjun Bhat,B.E. Computer Science,1,1,1,1,9147,1,1,143.0,135.0,1,0,1,0,0,21,0,5,8,4,11.0,0
+1SI24DR0646,Harsha Rao,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,130.0,120.0,0,0,1,0,0,19,0,7,7,6,14.57,0
+1SI24DR0647,Harsha Rao,B.E. Information Science,1,1,1,1,9500,1,1,130.0,116.8,0,0,1,0,0,20,0,8,8,7,12.69,0
+1SI24DR0648,Varun Deshmukh,B.E. Mechanical Engg.,1,1,39,1,8014,0,1,130.0,131.5,0,0,1,0,0,27,0,6,8,5,11.0,0
+1SI24DR0649,Tanvi Menon,B.E. Computer Science,1,1,1,1,9500,1,1,149.0,134.8,0,0,1,0,0,18,0,8,8,8,14.45,0
+1SI24DR0650,Kiran Patel,B.E. Electronics & Comm.,1,1,1,6,9500,1,1,145.0,127.5,1,0,1,0,1,19,0,7,7,6,13.42,0
+1SI24DR0651,Riya Pillai,B.E. Information Science,1,1,1,1,9085,1,1,130.0,134.2,1,0,1,0,0,20,0,5,13,0,0.0,5
+1SI24DR0652,Surya Iyer,B.E. Mechanical Engg.,1,2,7,1,9147,1,3,140.0,140.0,0,0,1,0,0,23,0,5,0,0,0.0,0
+1SI24DR0653,Pranav Gupta,B.E. Computer Science,1,1,1,1,171,1,1,141.0,141.4,1,0,1,0,1,18,0,0,0,0,0.0,0
+1SI24DR0654,Surya Iyer,B.E. Electronics & Comm.,1,1,1,2,9147,1,1,129.0,118.9,1,0,1,0,0,19,0,5,8,4,12.8,0
+1SI24DR0655,Riya Pillai,B.E. Information Science,1,1,1,1,9254,1,1,133.1,98.6,0,0,1,0,0,21,0,6,16,2,11.0,0
+1SI24DR0656,Aarav Hegde,B.E. Mechanical Engg.,1,1,1,2,9773,1,1,116.0,110.1,1,0,1,0,0,18,0,6,6,6,13.33,0
+1SI24DR0657,Aarav Hegde,B.E. Computer Science,1,1,2,1,9853,1,1,120.0,122.5,0,0,0,0,0,28,11,11,11,11,11.73,0
+1SI24DR0658,Asha Chatterjee,B.E. Electronics & Comm.,1,1,1,2,9500,1,1,112.0,106.8,1,0,1,0,1,19,0,7,8,6,13.53,0
+1SI24DR0659,Vikram Kulkarni,B.E. Information Science,1,1,1,1,9070,1,1,126.0,120.1,0,0,1,0,1,20,0,6,6,6,13.17,0
+1SI24DR0660,Karthik Rao,B.E. Mechanical Engg.,1,1,1,2,9254,1,1,120.0,116.5,1,0,1,0,1,19,0,6,9,5,13.2,0
+1SI24DR0661,Vikram Kulkarni,B.E. Computer Science,1,1,1,1,171,1,1,162.0,142.8,1,0,1,1,0,21,0,0,0,0,0.0,0
+1SI24DR0662,Karthik Rao,B.E. Electronics & Comm.,1,2,43,3,9991,0,1,120.0,128.2,1,0,1,1,0,32,0,5,5,0,0.0,0
+1SI24DR0663,Meera Shetty,B.E. Information Science,1,2,39,1,9991,0,19,133.1,120.0,0,0,1,1,0,39,0,5,9,0,0.0,0
+1SI24DR0664,Siddharth Joshi,B.E. Mechanical Engg.,1,1,1,1,9147,1,1,124.0,128.6,1,0,1,0,0,20,0,5,5,4,12.0,0
+1SI24DR0665,Karthik Rao,B.E. Computer Science,1,2,39,1,9670,1,1,130.0,162.3,0,0,1,1,0,36,0,6,13,3,11.33,0
+1SI24DR0666,Aditya Sharma,B.E. Electronics & Comm.,1,1,17,3,9238,1,1,143.0,126.9,1,0,1,0,0,18,0,6,14,5,11.0,0
+1SI24DR0667,Rohan Das,B.E. Information Science,1,1,18,4,9773,1,1,130.0,121.3,1,0,1,0,0,20,0,6,12,5,12.0,0
+1SI24DR0668,Siddharth Joshi,B.E. Mechanical Engg.,1,1,17,3,9500,1,1,136.0,129.0,1,0,1,0,1,19,0,7,7,7,13.31,0
+1SI24DR0669,Siddharth Joshi,B.E. Computer Science,1,1,1,1,9254,1,1,130.0,133.9,1,0,1,0,0,18,0,6,10,5,12.2,0
+1SI24DR0670,Aditya Sharma,B.E. Electronics & Comm.,1,1,1,1,9773,1,1,135.0,124.9,0,0,1,0,1,20,0,6,7,6,12.67,0
+1SI24DR0671,Rahul Hegde,B.E. Information Science,1,1,17,1,171,1,1,123.0,116.4,1,1,1,1,0,19,0,0,0,0,0.0,0
+1SI24DR0672,Arjun Reddy,B.E. Mechanical Engg.,1,1,1,1,9119,1,1,136.0,121.7,1,0,1,1,0,18,0,5,10,0,0.0,0
+1SI24DR0673,Sneha Deshmukh,B.E. Computer Science,1,2,39,1,9254,1,19,133.1,120.0,0,1,0,1,0,45,0,6,12,0,0.0,0
+1SI24DR0674,Arjun Reddy,B.E. Electronics & Comm.,1,1,39,1,9991,0,1,120.0,120.5,1,0,1,1,0,30,0,5,5,2,11.0,0
+1SI24DR0675,Varun Menon,B.E. Information Science,1,1,17,5,9254,1,1,118.0,120.5,1,0,1,1,0,19,0,6,12,4,12.5,0
+1SI24DR0676,Kavya Rao,B.E. Mechanical Engg.,1,1,1,5,9500,1,1,126.0,115.5,1,0,1,0,1,19,0,7,8,7,12.14,0
+1SI24DR0677,Shreya Patel,B.E. Computer Science,1,1,1,2,9500,1,1,113.0,106.7,1,0,1,0,1,20,0,7,10,5,12.62,0
+1SI24DR0678,Pranav Verma,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,145.0,136.6,0,0,1,0,1,19,0,7,12,6,13.77,0
+1SI24DR0679,Shreya Patel,B.E. Information Science,1,1,18,1,9500,1,1,124.0,119.3,1,0,1,0,0,19,0,8,8,8,13.12,0
+1SI24DR0680,Harsha Pillai,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,138.0,144.3,0,0,1,0,0,20,0,7,9,6,12.7,0
+1SI24DR0681,Pranav Verma,B.E. Computer Science,1,1,39,1,9130,1,19,133.1,96.0,0,0,1,1,0,31,0,5,5,0,0.0,0
+1SI24DR0682,Tanvi Kamble,B.E. Electronics & Comm.,1,1,44,1,9119,1,39,130.0,130.0,0,1,0,1,0,23,0,5,5,0,0.0,0
+1SI24DR0683,Pranav Verma,B.E. Information Science,1,1,39,1,9085,1,19,133.1,103.0,0,0,1,1,0,25,0,6,0,0,0.0,0
+1SI24DR0684,Tanvi Kamble,B.E. Mechanical Engg.,1,1,39,1,33,1,1,133.1,96.1,0,0,1,1,0,25,0,7,13,2,15.0,0
+1SI24DR0685,Surya Chatterjee,B.E. Computer Science,1,1,1,1,9130,1,1,130.0,117.6,0,0,1,1,0,19,0,5,14,2,11.5,2
+1SI24DR0686,Lakshmi Kulkarni,B.E. Electronics & Comm.,1,1,1,2,9670,1,1,144.0,126.9,0,0,1,0,1,21,0,5,5,5,13.2,0
+1SI24DR0687,Swathi Rao,B.E. Information Science,1,1,39,1,9500,1,3,133.8,184.0,0,0,1,0,0,28,0,7,9,7,17.01,0
+1SI24DR0688,Asha Das,B.E. Mechanical Engg.,1,1,1,1,9147,1,1,150.0,138.5,0,0,1,0,1,18,0,5,5,5,14.0,0
+1SI24DR0689,Asha Das,B.E. Computer Science,1,5,17,5,9500,1,1,143.0,133.5,1,0,1,0,1,18,0,8,8,7,12.11,0
+1SI24DR0690,Vikram Nair,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,145.0,141.5,1,0,1,0,1,18,0,8,8,8,13.06,0
+1SI24DR0691,Asha Das,B.E. Information Science,1,1,43,1,171,1,1,144.0,121.6,0,0,1,1,0,22,0,0,0,0,0.0,0
+1SI24DR0692,Ananya Sharma,B.E. Mechanical Engg.,1,1,1,1,171,1,1,133.1,117.0,0,1,1,1,0,19,0,0,0,0,0.0,0
+1SI24DR0693,Karthik Pillai,B.E. Computer Science,1,1,1,1,9238,1,1,135.0,121.0,0,0,1,0,0,20,0,6,13,1,10.0,0
+1SI24DR0694,Ananya Sharma,B.E. Electronics & Comm.,1,1,1,2,9147,1,1,118.0,113.8,1,0,1,0,0,21,0,5,9,3,11.67,0
+1SI24DR0695,Karthik Pillai,B.E. Information Science,1,1,44,1,9238,1,39,140.0,136.1,1,1,1,0,0,21,3,6,8,3,12.0,0
+1SI24DR0696,Ananya Sharma,B.E. Mechanical Engg.,1,1,1,1,9085,1,1,149.0,147.6,1,0,1,0,0,20,0,6,14,6,13.92,0
+1SI24DR0697,Divya Agarwal,B.E. Computer Science,1,1,1,6,9500,1,1,130.0,125.1,1,0,1,0,0,18,0,7,11,7,13.37,0
+1SI24DR0698,Divya Agarwal,B.E. Electronics & Comm.,1,1,17,6,9147,1,1,121.0,123.8,0,0,1,0,1,19,0,5,5,5,12.4,0
+1SI24DR0699,Neha Hegde,B.E. Information Science,1,1,1,2,8014,0,1,107.0,103.5,1,0,1,0,0,22,0,6,7,5,13.4,0
+1SI24DR0700,Sneha Menon,B.E. Mechanical Engg.,1,1,18,2,9853,1,1,120.0,115.8,0,0,1,0,0,18,0,7,12,6,12.0,0
+1SI24DR0701,Kavya Pillai,B.E. Computer Science,1,1,39,1,9991,0,1,110.0,121.8,0,0,0,1,0,36,0,5,5,0,0.0,0
+1SI24DR0702,Priya Reddy,B.E. Electronics & Comm.,1,1,18,1,171,1,1,110.0,117.7,1,1,1,1,1,20,0,0,0,0,0.0,0
+1SI24DR0703,Kavya Pillai,B.E. Information Science,1,1,1,1,9147,1,1,132.0,119.1,0,0,0,1,0,19,0,5,16,1,12.0,0
+1SI24DR0704,Kavya Pillai,B.E. Mechanical Engg.,1,1,17,2,9670,1,1,132.0,124.0,1,0,1,1,0,21,0,5,7,3,12.33,0
+1SI24DR0705,Kavya Pillai,B.E. Computer Science,1,1,17,4,9085,1,1,137.0,141.6,0,0,1,1,0,21,0,5,7,4,12.25,0
+1SI24DR0706,Arjun Iyer,B.E. Electronics & Comm.,1,1,1,2,9773,1,1,150.0,130.8,0,0,1,0,1,20,0,6,9,5,11.8,0
+1SI24DR0707,Pooja Verma,B.E. Information Science,1,1,1,1,9147,1,1,121.0,112.6,1,0,1,0,1,20,0,5,7,5,14.2,0
+1SI24DR0708,Pooja Verma,B.E. Mechanical Engg.,1,1,39,1,9991,0,19,133.1,117.2,0,0,1,0,0,41,0,5,8,5,11.0,0
+1SI24DR0709,Harsha Hegde,B.E. Computer Science,1,1,17,3,9500,1,1,139.0,131.8,1,0,1,0,0,18,0,8,8,7,14.65,0
+1SI24DR0710,Tanvi Shetty,B.E. Electronics & Comm.,1,4,39,1,8014,0,1,160.0,97.0,0,0,1,0,1,35,0,6,9,6,11.33,0
+1SI24DR0711,Tanvi Shetty,B.E. Information Science,1,1,17,3,171,1,1,125.0,120.5,1,0,1,1,0,22,0,0,0,0,0.0,0
+1SI24DR0712,Surya Das,B.E. Mechanical Engg.,1,1,44,1,171,1,39,160.0,160.0,1,1,1,1,1,21,0,0,0,0,0.0,0
+1SI24DR0713,Tanvi Shetty,B.E. Computer Science,1,1,43,1,33,1,1,134.0,100.0,1,0,1,1,0,32,0,7,7,0,0.0,0
+1SI24DR0714,Surya Das,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,150.0,132.1,1,1,1,0,0,29,4,5,11,4,12.5,2
+1SI24DR0715,Swathi Pillai,B.E. Information Science,1,1,44,1,9085,1,39,160.0,160.0,1,0,1,0,0,23,1,6,12,4,13.4,0
+1SI24DR0716,Riya Patel,B.E. Mechanical Engg.,1,1,17,4,9500,1,1,137.0,121.3,1,0,1,1,1,18,0,8,8,7,15.07,0
+1SI24DR0717,Tejas Joshi,B.E. Computer Science,1,1,16,2,9238,1,1,130.0,126.9,1,0,1,0,0,18,0,6,8,6,13.57,0
+1SI24DR0718,Tejas Joshi,B.E. Electronics & Comm.,1,1,1,2,9070,1,1,152.0,168.5,1,0,1,1,0,21,0,6,7,5,14.6,0
+1SI24DR0719,Swathi Pillai,B.E. Information Science,1,1,18,1,9556,1,1,140.0,122.8,0,0,1,0,1,19,0,7,11,7,12.62,0
+1SI24DR0720,Karthik Hegde,B.E. Mechanical Engg.,1,1,1,3,9500,1,1,133.1,108.5,1,0,1,0,0,19,0,7,9,7,12.61,0
+1SI24DR0721,Asha Bhat,B.E. Computer Science,1,1,1,3,171,1,1,155.0,144.2,1,0,1,1,0,19,0,0,0,0,0.0,0
+1SI24DR0722,Rohan Reddy,B.E. Electronics & Comm.,1,1,17,3,9119,1,1,131.0,118.4,0,0,1,1,0,18,0,5,10,0,0.0,0
+1SI24DR0723,Vikram Agarwal,B.E. Information Science,1,1,17,3,9853,1,1,133.1,134.8,1,0,1,0,0,18,0,6,12,0,0.0,0
+1SI24DR0724,Rohan Reddy,B.E. Mechanical Engg.,1,1,39,1,8014,0,1,133.1,121.0,0,1,0,0,0,44,2,8,12,4,12.0,2
+1SI24DR0725,Divya Gupta,B.E. Computer Science,1,1,1,1,9238,1,1,117.0,111.8,1,0,1,1,0,19,0,6,9,4,11.5,0
+1SI24DR0726,Divya Gupta,B.E. Electronics & Comm.,1,1,7,1,9254,1,40,130.0,130.0,0,0,1,0,0,39,12,13,14,13,13.77,0
+1SI24DR0727,Divya Gupta,B.E. Information Science,1,2,39,1,9003,1,1,130.0,144.0,0,0,1,0,0,29,13,18,20,18,15.44,0
+1SI24DR0728,Nikhil Verma,B.E. Mechanical Engg.,1,1,17,1,9853,1,1,125.0,128.5,1,0,1,0,0,18,0,7,9,6,11.5,0
+1SI24DR0729,Neha Patel,B.E. Computer Science,1,1,1,1,9238,1,1,147.0,137.2,0,0,0,0,0,18,0,6,6,6,14.5,0
+1SI24DR0730,Nikhil Verma,B.E. Electronics & Comm.,1,1,7,1,9085,1,40,140.0,140.0,1,0,1,0,0,23,0,6,7,6,15.57,0
+1SI24DR0731,Priya Iyer,B.E. Information Science,1,1,39,1,9085,1,19,133.1,100.0,1,1,0,0,1,26,0,6,7,0,0.0,0
+1SI24DR0732,Kavya Hegde,B.E. Mechanical Engg.,1,1,17,2,171,1,1,130.0,148.6,1,0,1,1,0,20,0,0,0,0,0.0,0
+1SI24DR0733,Rahul Sharma,B.E. Computer Science,1,1,18,1,9119,1,1,122.0,116.1,1,1,0,1,0,24,0,5,8,0,0.0,0
+1SI24DR0734,Sneha Kamble,B.E. Electronics & Comm.,1,1,43,1,9773,1,1,114.0,107.4,1,0,0,1,0,26,0,6,12,3,12.0,0
+1SI24DR0735,Rahul Sharma,B.E. Information Science,1,1,39,1,9238,1,1,133.1,120.5,0,0,0,1,0,32,0,6,10,2,11.0,0
+1SI24DR0736,Kavya Hegde,B.E. Mechanical Engg.,1,1,17,4,9238,1,1,124.0,117.7,1,0,1,0,0,18,0,6,10,5,12.0,0
+1SI24DR0737,Varun Shetty,B.E. Computer Science,1,1,44,1,8014,0,39,120.0,121.8,1,0,1,0,0,22,3,6,6,6,12.5,0
+1SI24DR0738,Shreya Rao,B.E. Electronics & Comm.,1,1,1,2,9500,1,1,140.0,128.3,1,0,1,0,0,19,0,8,8,7,12.76,0
+1SI24DR0739,Pranav Nair,B.E. Information Science,1,1,18,2,9147,1,1,143.0,132.2,1,0,1,0,1,18,0,5,8,5,13.75,0
+1SI24DR0740,Pranav Nair,B.E. Mechanical Engg.,1,999,1,1,9500,1,1,132.0,123.4,0,0,1,0,1,18,0,7,7,7,14.6,0
+1SI24DR0741,Nandini Das,B.E. Computer Science,1,1,39,1,9003,1,1,160.0,168.6,0,0,1,1,0,26,0,6,9,0,0.0,0
+1SI24DR0742,Surya Bhat,B.E. Electronics & Comm.,1,1,1,1,9119,1,1,142.0,129.8,1,0,1,1,0,18,0,5,5,0,0.0,0
+1SI24DR0743,Kiran Pillai,B.E. Information Science,1,1,1,1,171,1,1,130.0,135.6,1,0,1,1,0,26,0,0,0,0,0.0,0
+1SI24DR0744,Kiran Pillai,B.E. Mechanical Engg.,1,1,17,3,9254,1,1,127.0,123.5,1,0,1,0,1,20,0,6,11,4,11.5,0
+1SI24DR0745,Swathi Hegde,B.E. Computer Science,1,2,39,1,9147,1,1,140.0,131.8,0,0,1,0,0,35,0,5,6,4,14.2,0
+1SI24DR0746,Swathi Hegde,B.E. Electronics & Comm.,1,1,7,1,9500,1,3,130.0,130.0,1,0,1,0,0,23,1,7,8,6,14.36,0
+1SI24DR0747,Lakshmi Agarwal,B.E. Information Science,1,1,17,2,9773,1,1,133.1,115.0,1,0,1,0,0,19,0,6,6,6,12.83,0
+1SI24DR0748,Vikram Gupta,B.E. Mechanical Engg.,1,1,17,6,9500,1,1,150.0,131.5,1,0,1,0,0,19,0,8,8,7,13.93,0
+1SI24DR0749,Asha Reddy,B.E. Computer Science,1,1,1,6,9500,1,1,141.0,126.8,1,0,1,0,0,18,0,7,7,7,13.44,0
+1SI24DR0750,Asha Reddy,B.E. Electronics & Comm.,1,1,44,1,9003,1,39,150.0,150.0,1,0,1,1,0,20,0,6,8,6,13.12,0
+1SI24DR0751,Asha Reddy,B.E. Information Science,1,1,17,1,9773,1,1,127.0,129.8,0,0,0,1,0,20,0,6,10,0,0.0,0
+1SI24DR0752,Asha Reddy,B.E. Mechanical Engg.,1,1,43,1,9991,0,1,120.0,107.0,0,0,0,1,0,47,0,5,5,0,0.0,0
+1SI24DR0753,Meera Menon,B.E. Computer Science,1,1,43,1,9003,1,1,120.0,120.0,1,0,1,1,0,39,0,6,8,0,0.0,0
+1SI24DR0754,Ananya Pillai,B.E. Electronics & Comm.,1,1,1,3,9254,1,1,121.0,125.9,1,0,1,0,0,22,0,6,10,4,10.0,0
+1SI24DR0755,Neha Sharma,B.E. Information Science,1,2,39,1,9147,1,1,120.0,124.6,0,0,1,0,0,36,0,5,8,3,11.0,0
+1SI24DR0756,Rohan Iyer,B.E. Mechanical Engg.,1,1,17,3,9670,1,1,123.0,118.8,1,0,1,0,1,18,0,6,10,5,12.0,0
+1SI24DR0757,Neha Sharma,B.E. Computer Science,1,1,17,1,9238,1,1,115.0,115.0,1,0,1,0,0,19,0,6,6,6,12.0,0
+1SI24DR0758,Siddharth Kamble,B.E. Electronics & Comm.,1,1,1,3,9556,1,1,132.0,119.0,1,0,1,0,0,19,0,7,9,7,11.68,0
+1SI24DR0759,Siddharth Kamble,B.E. Information Science,1,1,1,4,9500,1,1,132.0,121.8,1,0,1,0,1,19,0,8,8,7,13.6,0
+1SI24DR0760,Sneha Shetty,B.E. Mechanical Engg.,1,1,1,1,9085,1,1,143.0,133.4,1,0,1,0,0,19,0,6,7,6,16.0,0
+1SI24DR0761,Aditya Hegde,B.E. Computer Science,1,4,39,1,9085,1,1,110.0,110.0,0,0,0,0,0,35,0,5,14,1,12.0,2
+1SI24DR0762,Arjun Das,B.E. Electronics & Comm.,1,1,17,5,9070,1,1,125.0,122.6,1,0,1,1,0,22,0,6,6,1,11.0,0
+1SI24DR0763,Pooja Nair,B.E. Information Science,1,1,18,6,9500,1,1,142.0,128.0,1,0,0,0,0,19,0,7,14,0,0.0,0
+1SI24DR0764,Varun Joshi,B.E. Mechanical Engg.,1,1,1,1,9853,1,1,128.0,120.0,1,0,1,0,0,18,0,6,11,3,12.0,0
+1SI24DR0765,Shreya Pillai,B.E. Computer Science,1,1,39,1,9003,1,1,133.1,110.0,0,0,1,1,0,31,0,6,15,3,14.4,0
+1SI24DR0766,Kavya Patel,B.E. Electronics & Comm.,1,1,17,1,9773,1,1,121.0,113.7,0,0,1,0,0,18,0,6,8,5,12.6,0
+1SI24DR0767,Shreya Pillai,B.E. Information Science,1,1,43,1,9147,1,1,131.0,129.7,1,0,1,0,0,19,0,5,5,5,12.6,0
+1SI24DR0768,Varun Joshi,B.E. Mechanical Engg.,1,1,7,1,9991,0,40,120.0,120.0,0,0,1,0,0,32,0,5,7,5,11.6,0
+1SI24DR0769,Pranav Agarwal,B.E. Computer Science,1,1,17,2,9254,1,1,136.0,123.1,1,0,1,0,0,19,0,6,8,6,12.17,0
+1SI24DR0770,Tanvi Deshmukh,B.E. Electronics & Comm.,1,1,17,1,9238,1,1,120.0,113.0,1,0,1,0,1,20,0,6,7,6,11.71,0
+1SI24DR0771,Kiran Hegde,B.E. Information Science,1,5,39,1,9003,1,1,180.0,179.6,0,1,0,0,0,27,0,6,6,0,0.0,0
+1SI24DR0772,Surya Reddy,B.E. Mechanical Engg.,1,1,17,2,171,1,1,142.0,139.4,1,0,1,0,1,18,0,0,0,0,0.0,0
+1SI24DR0773,Lakshmi Gupta,B.E. Computer Science,1,1,17,4,9556,1,1,135.0,129.0,1,0,1,0,0,21,0,7,0,0,0.0,0
+1SI24DR0774,Riya Rao,B.E. Electronics & Comm.,1,1,43,1,9130,1,1,140.0,140.0,1,0,1,0,0,22,0,5,11,4,12.25,0
+1SI24DR0775,Swathi Patel,B.E. Information Science,1,1,1,2,9254,1,1,130.0,122.7,1,0,1,0,0,18,0,6,10,4,11.75,0
+1SI24DR0776,Surya Reddy,B.E. Mechanical Engg.,1,1,1,1,9238,1,1,137.0,132.8,0,0,1,1,0,19,0,6,6,6,12.83,0
+1SI24DR0777,Surya Reddy,B.E. Computer Science,1,1,1,1,9773,1,1,120.0,126.7,1,0,1,1,0,20,0,6,9,5,12.6,0
+1SI24DR0778,Vikram Verma,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,110.0,105.8,1,0,1,1,0,22,0,7,8,6,14.33,0
+1SI24DR0779,Swathi Patel,B.E. Information Science,1,1,1,1,9500,1,1,143.0,140.0,0,0,1,1,0,19,0,8,8,7,14.29,0
+1SI24DR0780,Karthik Sharma,B.E. Mechanical Engg.,1,1,17,5,9119,1,1,124.0,119.5,1,0,1,1,0,20,0,5,5,5,14.8,0
+1SI24DR0781,Meera Kamble,B.E. Computer Science,1,2,39,1,9085,1,1,150.0,112.0,0,0,1,1,0,34,0,6,0,0,0.0,0
+1SI24DR0782,Meera Kamble,B.E. Electronics & Comm.,1,1,17,5,9254,1,1,114.0,109.5,0,0,1,1,0,19,0,5,5,0,0.0,0
+1SI24DR0783,Meera Kamble,B.E. Information Science,1,1,39,1,9556,1,19,133.1,100.0,0,0,1,1,0,31,0,7,7,0,0.0,0
+1SI24DR0784,Divya Kulkarni,B.E. Mechanical Engg.,1,1,17,1,9853,1,1,160.0,144.3,1,0,1,0,0,18,0,6,10,4,13.0,0
+1SI24DR0785,Rohan Chatterjee,B.E. Computer Science,1,1,1,1,9085,1,1,147.0,133.7,1,0,1,0,1,19,0,5,10,2,13.5,0
+1SI24DR0786,Rohan Chatterjee,B.E. Electronics & Comm.,1,1,18,1,9500,1,1,140.0,126.0,1,0,1,0,0,18,0,8,8,7,13.31,0
+1SI24DR0787,Priya Das,B.E. Information Science,1,1,1,3,9500,1,1,132.0,119.3,1,0,1,0,0,19,0,8,8,7,11.99,0
+1SI24DR0788,Priya Das,B.E. Mechanical Engg.,1,1,53,1,9147,1,42,130.0,133.8,1,0,1,0,0,21,6,11,17,11,11.55,0
+1SI24DR0789,Siddharth Shetty,B.E. Computer Science,1,1,1,1,9085,1,1,130.0,126.5,1,0,1,0,1,18,0,6,13,6,16.46,0
+1SI24DR0790,Aditya Patel,B.E. Electronics & Comm.,1,1,1,1,9773,1,1,151.0,138.4,1,0,1,0,1,24,0,6,7,6,13.67,0
+1SI24DR0791,Kavya Sharma,B.E. Information Science,1,1,1,1,9500,1,1,140.0,129.9,0,0,1,0,0,19,0,7,0,0,0.0,0
+1SI24DR0792,Kavya Sharma,B.E. Mechanical Engg.,1,1,1,1,9130,1,1,164.0,163.0,0,0,1,0,0,18,0,6,0,0,0.0,0
+1SI24DR0793,Arjun Bhat,B.E. Computer Science,1,1,1,3,9773,1,1,130.0,157.0,1,0,0,0,0,18,0,6,0,0,0.0,0
+1SI24DR0794,Arjun Bhat,B.E. Electronics & Comm.,1,1,1,1,9853,1,1,121.0,116.8,1,0,1,0,0,18,0,6,11,3,11.67,0
+1SI24DR0795,Shreya Hegde,B.E. Information Science,1,1,18,1,9991,0,1,133.1,145.0,0,0,1,0,1,21,0,5,6,4,12.25,0
+1SI24DR0796,Shreya Hegde,B.E. Mechanical Engg.,1,1,1,5,9500,1,1,145.0,125.5,1,0,1,0,1,18,0,8,8,8,13.76,0
+1SI24DR0797,Pooja Agarwal,B.E. Computer Science,1,1,17,6,9556,1,1,118.0,117.8,1,0,1,0,1,19,0,7,11,6,12.4,0
+1SI24DR0798,Harsha Rao,B.E. Electronics & Comm.,1,1,1,2,9500,1,1,152.0,139.0,1,0,1,0,0,18,0,7,7,6,14.33,0
+1SI24DR0799,Varun Deshmukh,B.E. Information Science,1,1,1,4,9500,1,1,123.0,113.6,1,0,1,0,0,21,0,7,8,7,14.7,0
+1SI24DR0800,Tanvi Menon,B.E. Mechanical Engg.,1,1,17,3,9556,1,1,131.0,128.5,0,0,1,0,1,18,0,7,9,7,12.86,0
+1SI24DR0801,Pranav Gupta,B.E. Computer Science,1,4,7,1,9238,1,40,130.0,130.0,0,1,1,0,0,41,0,6,0,0,0.0,0
+1SI24DR0802,Surya Iyer,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,133.1,101.0,0,0,1,0,0,21,0,6,0,0,0.0,0
+1SI24DR0803,Lakshmi Verma,B.E. Information Science,1,1,1,1,171,1,1,135.0,143.8,1,1,1,0,0,19,0,0,0,0,0.0,0
+1SI24DR0804,Riya Pillai,B.E. Mechanical Engg.,1,1,5,1,9853,1,1,119.0,118.3,1,0,1,0,0,22,0,6,11,3,15.0,0
+1SI24DR0805,Lakshmi Verma,B.E. Computer Science,1,1,1,1,9147,1,1,133.1,95.0,0,0,1,0,0,20,0,5,10,4,11.75,0
+1SI24DR0806,Tejas Kamble,B.E. Electronics & Comm.,1,1,18,1,9500,1,1,130.0,119.3,1,0,1,0,1,19,0,8,8,7,11.4,0
+1SI24DR0807,Tejas Kamble,B.E. Information Science,1,1,44,1,9238,1,1,120.0,121.0,0,0,1,0,1,21,3,6,6,6,12.33,0
+1SI24DR0808,Swathi Sharma,B.E. Mechanical Engg.,1,1,1,5,9773,1,1,138.0,139.4,1,0,1,0,0,18,0,6,7,5,12.8,0
+1SI24DR0809,Meera Shetty,B.E. Computer Science,1,1,17,1,9085,1,1,124.0,113.9,1,0,1,0,1,20,0,5,8,5,12.0,1
+1SI24DR0810,Aarav Hegde,B.E. Electronics & Comm.,1,1,1,1,9853,1,1,133.0,124.6,1,0,1,0,1,18,0,6,8,5,13.0,0
+1SI24DR0811,Meera Shetty,B.E. Information Science,1,1,17,1,171,1,1,125.0,143.9,1,0,1,0,0,20,0,0,0,0,0.0,0
+1SI24DR0812,Asha Chatterjee,B.E. Mechanical Engg.,1,1,1,1,171,1,1,152.0,160.4,1,0,0,0,0,19,0,0,0,0,0.0,0
+1SI24DR0813,Vikram Kulkarni,B.E. Computer Science,1,1,1,1,171,1,1,140.0,137.9,1,1,0,0,0,18,0,0,0,0,0.0,0
+1SI24DR0814,Karthik Rao,B.E. Electronics & Comm.,1,2,39,1,9500,1,3,130.0,140.0,0,1,0,0,0,30,3,7,11,3,12.33,0
+1SI24DR0815,Karthik Rao,B.E. Information Science,1,1,1,1,9147,1,1,112.0,106.1,0,0,1,0,0,20,0,5,13,2,10.0,1
+1SI24DR0816,Rohan Das,B.E. Mechanical Engg.,1,1,1,2,9070,1,1,145.0,133.5,0,0,1,0,0,19,0,6,6,6,12.17,0
+1SI24DR0817,Rohan Das,B.E. Computer Science,1,1,1,1,9238,1,1,108.0,105.9,0,0,1,0,1,20,0,6,11,5,10.6,0
+1SI24DR0818,Priya Bhat,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,132.0,124.3,0,0,1,0,0,20,0,6,10,6,13.43,0
+1SI24DR0819,Aditya Sharma,B.E. Information Science,1,1,1,4,9500,1,1,139.0,124.0,1,0,1,1,1,18,0,8,8,7,13.33,0
+1SI24DR0820,Rahul Hegde,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,138.0,141.0,0,0,1,1,0,19,0,7,7,6,13.7,0
+1SI24DR0821,Rahul Hegde,B.E. Computer Science,1,1,17,1,9254,1,1,133.0,137.2,0,0,1,1,1,20,0,6,6,0,0.0,0
+1SI24DR0822,Arjun Reddy,B.E. Electronics & Comm.,1,1,39,1,9991,0,1,133.1,111.4,0,0,1,1,0,27,0,5,7,1,11.0,0
+1SI24DR0823,Arjun Reddy,B.E. Information Science,1,1,39,1,9147,1,19,100.0,132.0,0,1,0,1,0,28,0,5,7,1,11.0,0
+1SI24DR0824,Kavya Rao,B.E. Mechanical Engg.,1,1,18,2,9147,1,1,140.0,124.3,1,0,1,1,0,20,0,5,7,4,10.75,0
+1SI24DR0825,Arjun Reddy,B.E. Computer Science,1,1,1,5,9147,1,1,134.0,134.7,0,0,1,1,0,22,1,5,10,4,11.75,0
+1SI24DR0826,Kavya Rao,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,116.0,111.1,0,0,1,1,0,18,0,6,8,6,12.0,0
+1SI24DR0827,Varun Menon,B.E. Information Science,1,1,1,1,9773,1,1,130.0,128.6,1,0,1,1,0,19,0,6,8,5,12.0,0
+1SI24DR0828,Nandini Iyer,B.E. Mechanical Engg.,1,1,17,1,9147,1,1,136.0,122.7,1,0,1,1,0,18,0,5,6,5,12.0,0
+1SI24DR0829,Nandini Iyer,B.E. Computer Science,1,1,18,1,9556,1,1,133.1,106.0,1,0,1,1,0,21,0,7,8,7,12.38,0
+1SI24DR0830,Shreya Patel,B.E. Electronics & Comm.,1,1,7,1,9003,1,3,120.0,120.0,1,0,1,1,0,27,14,18,21,18,11.42,0
+1SI24DR0831,Tanvi Kamble,B.E. Information Science,1,1,17,1,9119,1,1,132.0,119.4,1,0,1,1,0,21,0,5,8,0,0.0,0
+1SI24DR0832,Surya Chatterjee,B.E. Mechanical Engg.,1,2,39,1,9147,1,12,133.1,120.0,0,0,1,0,0,25,0,5,0,0,0.0,0
+1SI24DR0833,Surya Chatterjee,B.E. Computer Science,1,1,1,4,9238,1,1,133.1,118.0,1,0,1,0,0,19,0,6,0,0,0.0,0
+1SI24DR0834,Tanvi Kamble,B.E. Electronics & Comm.,1,1,1,1,9254,1,1,125.0,121.9,1,0,1,1,0,18,0,6,15,3,11.67,0
+1SI24DR0835,Swathi Rao,B.E. Information Science,1,1,15,1,9147,1,1,135.0,135.0,0,1,1,1,0,21,0,5,9,3,12.33,0
+1SI24DR0836,Riya Hegde,B.E. Mechanical Engg.,1,1,17,1,9238,1,1,132.0,127.1,1,0,1,0,0,19,0,6,7,6,12.86,0
+1SI24DR0837,Aarav Patel,B.E. Computer Science,1,1,17,1,9254,1,1,115.0,108.7,1,0,1,0,1,18,0,6,9,5,11.4,0
+1SI24DR0838,Vikram Nair,B.E. Electronics & Comm.,1,1,1,1,9130,1,1,133.1,138.0,1,0,1,0,0,20,0,6,11,6,13.33,0
+1SI24DR0839,Aarav Patel,B.E. Information Science,1,2,39,1,9556,1,19,133.1,123.0,0,0,1,0,0,31,0,7,13,6,11.83,0
+1SI24DR0840,Swathi Rao,B.E. Mechanical Engg.,1,1,17,1,9853,1,1,141.0,142.8,0,0,1,0,1,19,0,7,7,7,14.43,0
+1SI24DR0841,Karthik Pillai,B.E. Computer Science,1,1,39,1,9003,1,1,130.0,126.1,0,0,1,1,0,24,0,6,7,0,0.0,0
+1SI24DR0842,Karthik Pillai,B.E. Electronics & Comm.,1,1,43,1,9991,0,1,161.0,100.0,1,0,1,0,0,27,0,5,5,0,0.0,0
+1SI24DR0843,Ananya Sharma,B.E. Information Science,1,1,1,2,9238,1,1,145.0,121.4,0,0,1,0,0,20,0,6,13,0,0.0,0
+1SI24DR0844,Ananya Sharma,B.E. Mechanical Engg.,1,4,39,1,9991,0,1,150.0,146.2,0,0,1,0,0,30,0,5,11,3,10.33,0
+1SI24DR0845,Divya Agarwal,B.E. Computer Science,1,1,39,1,9085,1,19,133.1,140.0,0,0,1,0,0,35,0,6,11,3,12.67,0
+1SI24DR0846,Siddharth Deshmukh,B.E. Electronics & Comm.,1,1,15,1,9147,1,1,150.0,150.0,0,0,1,1,0,19,0,5,5,5,10.6,0
+1SI24DR0847,Siddharth Deshmukh,B.E. Information Science,1,1,43,1,9670,1,1,127.0,127.0,1,0,1,1,0,23,3,9,11,6,10.5,0
+1SI24DR0848,Divya Agarwal,B.E. Mechanical Engg.,1,1,18,3,9500,1,1,131.0,127.5,1,0,1,0,0,18,0,7,7,7,13.46,0
+1SI24DR0849,Siddharth Deshmukh,B.E. Computer Science,1,1,1,2,9085,1,1,130.0,122.0,0,0,1,0,0,20,0,5,6,5,12.6,0
+1SI24DR0850,Nikhil Gupta,B.E. Electronics & Comm.,1,1,17,1,9670,1,1,130.0,121.6,0,0,1,0,0,18,0,6,6,6,13.67,0
+1SI24DR0851,Rahul Patel,B.E. Information Science,1,1,1,3,171,1,1,122.0,120.3,0,0,1,0,1,21,0,0,0,0,0.0,0
+1SI24DR0852,Rahul Patel,B.E. Mechanical Engg.,1,1,39,1,33,1,1,130.0,102.5,0,1,0,1,0,37,0,7,7,0,0.0,0
+1SI24DR0853,Kavya Pillai,B.E. Computer Science,1,1,39,1,9119,1,10,133.1,128.8,1,0,1,1,0,43,0,5,0,0,0.0,0
+1SI24DR0854,Pooja Verma,B.E. Electronics & Comm.,1,2,1,1,9991,0,1,150.0,131.8,0,0,0,0,0,29,0,5,6,4,12.25,0
+1SI24DR0855,Rahul Patel,B.E. Information Science,1,1,1,1,9147,1,1,151.0,138.4,0,0,1,0,0,18,0,5,6,4,11.25,0
+1SI24DR0856,Harsha Hegde,B.E. Mechanical Engg.,1,1,44,1,9085,1,1,140.0,140.0,0,0,1,0,0,22,2,6,9,6,13.33,0
+1SI24DR0857,Pooja Verma,B.E. Computer Science,1,1,1,1,9254,1,1,143.0,133.2,1,0,1,0,0,19,0,6,9,5,13.4,0
+1SI24DR0858,Pranav Kulkarni,B.E. Electronics & Comm.,1,1,17,1,9773,1,1,120.0,117.9,1,0,1,0,1,21,0,6,6,5,13.0,0
+1SI24DR0859,Nandini Chatterjee,B.E. Information Science,1,1,1,3,9500,1,1,144.0,128.0,1,0,1,0,1,18,0,8,11,7,12.91,0
+1SI24DR0860,Tanvi Shetty,B.E. Mechanical Engg.,1,1,1,3,9254,1,1,129.0,122.0,1,0,1,0,1,18,0,6,9,6,10.83,0
+1SI24DR0861,Riya Patel,B.E. Computer Science,1,1,17,1,9147,1,1,148.0,134.0,0,0,1,1,0,18,0,5,9,0,0.0,0
+1SI24DR0862,Tanvi Shetty,B.E. Electronics & Comm.,1,1,1,1,171,1,1,141.0,135.8,1,0,1,1,0,19,0,0,0,0,0.0,0
+1SI24DR0863,Riya Patel,B.E. Information Science,1,1,39,1,9991,0,2,140.0,155.7,1,0,1,1,0,35,0,1,1,0,0.0,1
+1SI24DR0864,Surya Das,B.E. Mechanical Engg.,1,1,1,1,9130,1,1,137.0,136.3,1,0,1,0,0,20,0,5,8,4,12.5,1
+1SI24DR0865,Swathi Pillai,B.E. Computer Science,1,1,1,1,9147,1,1,143.0,138.8,0,0,0,1,0,18,0,5,9,3,11.33,0
+1SI24DR0866,Swathi Pillai,B.E. Electronics & Comm.,1,1,17,6,9254,1,1,125.0,120.5,1,0,1,1,0,18,0,6,6,6,14.0,0
+1SI24DR0867,Aarav Sharma,B.E. Information Science,1,1,43,1,9991,0,1,140.0,100.0,0,0,1,1,0,34,0,5,5,5,13.8,0
+1SI24DR0868,Swathi Pillai,B.E. Mechanical Engg.,1,1,44,1,9070,1,39,140.0,140.0,0,0,1,1,0,25,2,7,9,6,12.57,0
+1SI24DR0869,Asha Bhat,B.E. Computer Science,1,1,17,1,9130,1,1,132.0,127.8,0,0,1,1,0,18,0,6,9,6,12.0,0
+1SI24DR0870,Meera Deshmukh,B.E. Electronics & Comm.,1,1,1,1,9003,1,1,148.0,131.6,1,0,1,1,0,19,8,12,17,11,12.0,2
+1SI24DR0871,Karthik Hegde,B.E. Information Science,1,1,1,4,9254,1,1,132.0,124.7,1,0,1,0,0,19,0,5,10,0,0.0,0
+1SI24DR0872,Rohan Reddy,B.E. Mechanical Engg.,1,1,1,1,171,1,1,136.0,121.7,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0873,Vikram Agarwal,B.E. Computer Science,1,3,39,1,9003,1,1,170.0,170.0,0,1,1,0,0,47,0,1,1,0,0.0,0
+1SI24DR0874,Karthik Hegde,B.E. Electronics & Comm.,1,1,39,1,9670,1,1,120.0,100.0,0,0,1,0,1,25,0,5,7,4,10.5,0
+1SI24DR0875,Divya Gupta,B.E. Information Science,1,1,1,6,9147,1,1,143.0,128.7,1,0,1,1,0,23,0,5,6,4,14.0,0
+1SI24DR0876,Rohan Reddy,B.E. Mechanical Engg.,1,1,43,4,8014,0,1,116.0,116.2,0,0,1,1,0,21,9,11,11,11,12.45,0
+1SI24DR0877,Divya Gupta,B.E. Computer Science,1,1,1,1,9773,1,1,170.0,155.0,0,0,1,1,1,18,0,6,6,6,15.5,0
+1SI24DR0878,Aditya Pillai,B.E. Electronics & Comm.,1,1,1,3,9254,1,1,123.0,123.4,1,0,1,1,0,18,0,6,8,6,12.33,0
+1SI24DR0879,Sneha Kamble,B.E. Information Science,1,1,17,1,9147,1,1,120.0,124.2,1,0,1,1,0,18,0,5,13,5,12.0,0
+1SI24DR0880,Rahul Sharma,B.E. Mechanical Engg.,1,1,17,1,9773,1,1,130.0,126.2,0,0,1,1,1,18,0,6,7,6,11.33,0
+1SI24DR0881,Priya Iyer,B.E. Computer Science,1,1,39,1,8014,0,1,133.1,102.5,0,0,1,0,1,27,0,6,16,1,10.0,0
+1SI24DR0882,Rahul Sharma,B.E. Electronics & Comm.,1,1,17,1,9085,1,1,121.0,131.5,0,0,1,0,0,21,0,5,10,0,0.0,1
+1SI24DR0883,Kavya Hegde,B.E. Information Science,1,1,39,2,9670,1,1,140.0,97.0,1,0,1,0,0,28,0,5,5,0,0.0,0
+1SI24DR0884,Rahul Sharma,B.E. Mechanical Engg.,1,1,17,1,9254,1,1,133.1,131.0,1,0,1,0,0,21,0,6,12,3,11.0,0
+1SI24DR0885,Varun Shetty,B.E. Computer Science,1,1,17,1,9670,1,1,120.0,113.0,1,0,1,0,0,20,0,5,7,4,12.2,0
+1SI24DR0886,Arjun Chatterjee,B.E. Electronics & Comm.,1,1,53,1,9085,1,42,140.0,142.8,1,0,0,0,1,20,7,12,15,11,13.38,0
+1SI24DR0887,Shreya Rao,B.E. Information Science,1,1,17,1,9670,1,1,133.1,96.0,1,0,1,0,1,25,0,6,8,6,11.29,0
+1SI24DR0888,Pooja Kulkarni,B.E. Mechanical Engg.,1,2,39,1,9003,1,1,120.0,155.8,0,0,1,1,0,29,0,6,9,6,16.11,0
+1SI24DR0889,Harsha Patel,B.E. Computer Science,1,1,1,1,9773,1,1,133.1,116.0,0,0,1,1,0,20,0,6,8,6,11.5,0
+1SI24DR0890,Pranav Nair,B.E. Electronics & Comm.,1,1,7,1,9119,1,40,140.0,140.0,0,0,1,1,0,23,0,5,5,5,13.8,0
+1SI24DR0891,Kiran Pillai,B.E. Information Science,1,1,7,1,9085,1,40,150.0,150.0,0,1,0,0,0,26,0,3,3,0,0.0,0
+1SI24DR0892,Pranav Nair,B.E. Mechanical Engg.,1,1,44,1,9119,1,39,151.0,151.0,0,1,1,0,0,26,0,5,6,0,0.0,0
+1SI24DR0893,Tanvi Joshi,B.E. Computer Science,1,1,1,1,171,1,1,188.0,178.3,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0894,Kiran Pillai,B.E. Electronics & Comm.,1,1,1,1,9670,1,1,131.0,123.0,1,0,1,0,1,18,0,5,6,3,11.67,0
+1SI24DR0895,Swathi Hegde,B.E. Information Science,1,1,1,2,9500,1,1,123.0,113.3,1,0,1,0,0,20,0,7,8,4,11.95,0
+1SI24DR0896,Lakshmi Agarwal,B.E. Mechanical Engg.,1,2,39,1,9991,0,1,120.0,156.0,1,0,1,1,0,33,0,5,5,5,14.2,0
+1SI24DR0897,Swathi Hegde,B.E. Computer Science,1,2,39,1,9500,1,1,130.0,163.7,0,0,1,0,0,35,0,7,11,5,13.34,0
+1SI24DR0898,Vikram Gupta,B.E. Electronics & Comm.,1,1,39,1,9500,1,40,130.0,130.0,0,0,1,0,0,27,3,8,12,7,12.46,0
+1SI24DR0899,Tejas Deshmukh,B.E. Information Science,1,1,43,1,9070,1,1,134.0,132.7,1,0,1,1,0,22,9,13,13,13,14.0,0
+1SI24DR0900,Karthik Patel,B.E. Mechanical Engg.,1,1,10,1,9254,1,1,115.0,116.1,1,0,1,0,0,19,0,6,6,6,13.5,0
+1SI24DR0901,Karthik Patel,B.E. Computer Science,1,1,1,1,171,1,1,135.0,137.1,1,0,1,0,0,18,0,0,0,0,0.0,0
+1SI24DR0902,Meera Menon,B.E. Electronics & Comm.,1,4,39,1,9085,1,1,133.1,128.2,0,0,1,0,0,25,0,5,5,0,0.0,0
+1SI24DR0903,Vikram Gupta,B.E. Information Science,1,1,1,4,9500,1,1,140.0,127.5,0,0,1,0,0,18,0,7,0,0,0.0,0
+1SI24DR0904,Ananya Pillai,B.E. Mechanical Engg.,1,1,1,1,9147,1,1,133.1,100.0,0,0,1,0,0,21,0,5,12,3,12.0,0
+1SI24DR0905,Karthik Patel,B.E. Computer Science,1,1,1,1,9130,1,1,126.0,122.5,1,0,0,0,0,25,0,5,14,4,13.5,2
+1SI24DR0906,Aditya Hegde,B.E. Electronics & Comm.,1,1,15,1,9254,1,1,140.0,140.0,1,0,0,0,0,21,0,6,6,6,11.5,0
+1SI24DR0907,Priya Chatterjee,B.E. Information Science,1,1,17,3,9500,1,1,143.0,133.8,1,0,1,0,0,18,0,7,7,6,13.03,0
+1SI24DR0908,Nikhil Kulkarni,B.E. Mechanical Engg.,1,2,15,1,9773,1,1,133.1,100.0,0,0,1,0,0,59,0,6,8,6,12.17,0
+1SI24DR0909,Siddharth Kamble,B.E. Computer Science,1,1,1,1,9085,1,1,136.0,130.8,1,0,1,0,0,18,0,5,7,5,14.4,1
+1SI24DR0910,Sneha Shetty,B.E. Electronics & Comm.,1,1,1,1,9238,1,1,141.0,125.6,1,0,1,0,1,18,0,6,6,6,12.67,0
+1SI24DR0911,Sneha Shetty,B.E. Information Science,1,1,39,1,9254,1,9,133.1,110.0,1,0,0,0,0,28,0,5,10,0,0.0,0
+1SI24DR0912,Nikhil Kulkarni,B.E. Mechanical Engg.,1,1,7,1,9500,1,3,140.0,140.0,0,0,1,0,0,28,0,7,0,0,0.0,0
+1SI24DR0913,Arjun Das,B.E. Computer Science,1,1,1,3,9500,1,1,130.0,133.8,0,0,1,0,0,19,0,7,0,0,0.0,0
+1SI24DR0914,Kavya Patel,B.E. Electronics & Comm.,1,1,1,1,9670,1,1,119.0,115.5,1,0,1,0,0,19,0,6,8,4,11.0,0
+1SI24DR0915,Arjun Das,B.E. Information Science,1,1,17,1,9853,1,1,133.1,118.9,1,0,1,0,0,21,0,6,12,3,11.33,0
+1SI24DR0916,Shreya Pillai,B.E. Mechanical Engg.,1,1,39,1,8014,0,1,133.1,112.5,0,0,1,0,1,30,0,7,7,6,14.67,1
+1SI24DR0917,Shreya Pillai,B.E. Computer Science,1,1,1,2,9500,1,1,97.0,98.1,1,0,1,0,0,21,0,7,7,7,12.84,0
+1SI24DR0918,Shreya Pillai,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,141.0,126.8,1,0,1,1,0,18,0,8,8,8,13.25,0
+1SI24DR0919,Harsha Sharma,B.E. Information Science,1,1,15,1,33,1,1,133.1,100.0,0,0,1,1,0,20,0,7,10,7,12.86,0
+1SI24DR0920,Harsha Sharma,B.E. Mechanical Engg.,1,1,17,1,9130,1,1,137.0,130.0,1,0,1,0,0,21,0,6,12,5,13.6,0
+1SI24DR0921,Pranav Agarwal,B.E. Computer Science,1,4,39,1,8014,0,19,133.1,100.0,0,0,1,0,0,48,0,6,11,1,10.0,0
+1SI24DR0922,Nandini Bhat,B.E. Electronics & Comm.,1,1,43,1,9119,1,1,133.1,136.0,0,0,1,1,0,31,0,5,12,1,12.0,0
+1SI24DR0923,Riya Rao,B.E. Information Science,1,1,39,1,9119,1,19,133.1,100.9,1,0,1,1,0,24,0,5,9,1,12.0,0
+1SI24DR0924,Lakshmi Gupta,B.E. Mechanical Engg.,1,4,39,1,9991,0,1,130.0,148.0,0,0,1,0,1,31,0,5,11,4,11.25,0
+1SI24DR0925,Riya Rao,B.E. Computer Science,1,1,1,1,9238,1,1,135.0,121.0,0,0,1,0,0,19,0,6,13,3,10.33,0
+1SI24DR0926,Aarav Pillai,B.E. Electronics & Comm.,1,2,39,2,9670,1,19,133.1,135.6,0,0,1,0,0,46,0,6,10,5,11.4,0
+1SI24DR0927,Aarav Pillai,B.E. Information Science,1,1,1,1,9773,1,1,146.0,149.2,1,0,1,1,1,21,0,6,6,6,13.5,0
+1SI24DR0928,Swathi Patel,B.E. Mechanical Engg.,1,1,17,1,9853,1,1,119.0,125.0,1,0,1,0,1,21,0,6,9,5,12.0,0
+1SI24DR0929,Meera Kamble,B.E. Computer Science,1,1,1,1,9773,1,1,132.0,131.0,1,0,1,0,1,18,0,6,8,5,13.0,0
+1SI24DR0930,Karthik Sharma,B.E. Electronics & Comm.,1,1,17,2,9119,1,1,133.1,117.0,1,0,1,1,0,21,0,5,10,5,11.17,0
+1SI24DR0931,Karthik Sharma,B.E. Information Science,1,1,1,1,171,1,1,161.0,144.2,1,0,1,1,0,18,0,0,0,0,0.0,0
+1SI24DR0932,Meera Kamble,B.E. Mechanical Engg.,1,1,39,1,9991,0,1,139.0,140.7,0,0,1,1,0,25,0,5,13,1,10.0,0
+1SI24DR0933,Divya Kulkarni,B.E. Computer Science,1,1,39,1,9003,1,19,133.1,120.0,0,0,1,1,0,25,0,3,4,0,0.0,0
+1SI24DR0934,Siddharth Shetty,B.E. Electronics & Comm.,1,1,1,1,9670,1,1,122.0,116.8,1,0,1,0,0,21,0,5,8,4,11.5,0
+1SI24DR0935,Ananya Hegde,B.E. Information Science,1,1,1,2,9556,1,1,133.1,104.5,1,0,1,0,0,21,0,2,2,2,12.5,0
+1SI24DR0936,Ananya Hegde,B.E. Mechanical Engg.,1,1,44,1,9003,1,39,120.0,120.0,1,0,1,1,0,19,0,6,8,6,12.14,0
+1SI24DR0937,Divya Kulkarni,B.E. Computer Science,1,1,1,6,9500,1,1,141.0,136.3,1,0,1,1,0,18,0,8,9,8,12.89,1
+1SI24DR0938,Divya Kulkarni,B.E. Electronics & Comm.,1,1,17,1,9773,1,1,128.0,125.2,1,0,1,1,0,18,0,6,6,6,12.67,0
+1SI24DR0939,Siddharth Shetty,B.E. Information Science,1,1,1,2,9070,1,1,145.0,130.0,1,0,1,1,0,18,0,6,7,6,12.83,0
+1SI24DR0940,Rahul Pillai,B.E. Mechanical Engg.,1,1,16,5,9085,1,1,134.0,123.9,1,0,1,1,0,18,0,5,11,5,13.0,2
+1SI24DR0941,Kavya Sharma,B.E. Computer Science,1,1,17,1,9085,1,1,127.0,117.6,0,0,1,0,0,18,0,6,0,0,0.0,0
+1SI24DR0942,Rahul Pillai,B.E. Electronics & Comm.,1,1,1,2,9773,1,1,108.0,115.0,1,1,0,0,0,20,0,6,0,0,0.0,0
+1SI24DR0943,Pooja Agarwal,B.E. Information Science,1,1,39,1,9003,1,1,130.0,120.0,0,0,1,0,0,25,0,6,6,0,0.0,0
+1SI24DR0944,Rahul Pillai,B.E. Mechanical Engg.,1,1,18,3,9085,1,1,149.0,132.2,1,0,1,0,1,18,0,5,9,4,12.0,0
+1SI24DR0945,Pooja Agarwal,B.E. Computer Science,1,1,1,1,9556,1,1,180.0,183.5,1,0,1,0,0,18,0,7,8,4,12.0,0
+1SI24DR0946,Pooja Agarwal,B.E. Electronics & Comm.,1,1,18,1,9670,1,1,128.0,120.0,1,0,1,0,0,19,0,6,8,6,14.12,0
+1SI24DR0947,Shreya Hegde,B.E. Information Science,1,2,39,1,9556,1,1,120.0,150.0,0,0,0,0,0,50,0,7,18,6,10.25,0
+1SI24DR0948,Pooja Agarwal,B.E. Mechanical Engg.,1,2,39,1,9556,1,1,100.0,120.0,0,0,1,0,0,47,1,7,16,6,12.51,0
+1SI24DR0949,Nandini Reddy,B.E. Computer Science,1,1,42,1,9853,1,1,120.0,111.3,0,0,1,0,0,24,9,13,17,10,11.5,0
+1SI24DR0950,Kiran Patel,B.E. Electronics & Comm.,1,1,1,1,9085,1,1,127.0,123.2,1,0,1,0,1,18,0,6,7,6,15.71,0
+1SI24DR0951,Nandini Reddy,B.E. Information Science,1,1,39,1,8014,0,1,133.1,96.0,0,1,0,1,0,50,0,6,6,0,0.0,0
+1SI24DR0952,Surya Iyer,B.E. Mechanical Engg.,1,2,39,1,9991,0,19,133.1,121.7,1,0,1,1,0,45,0,5,5,0,0.0,0
+1SI24DR0953,Tanvi Menon,B.E. Computer Science,1,1,39,1,9119,1,1,100.0,160.0,0,1,0,1,0,45,0,5,5,0,0.0,0
+1SI24DR0954,Surya Iyer,B.E. Electronics & Comm.,1,1,44,1,9254,1,39,130.0,130.0,1,1,1,1,0,23,0,6,12,3,11.5,0
+1SI24DR0955,Lakshmi Verma,B.E. Information Science,1,1,1,1,9130,1,1,132.0,143.9,1,0,1,1,0,20,0,5,14,2,11.0,3
+1SI24DR0956,Riya Pillai,B.E. Mechanical Engg.,1,1,1,1,9070,1,1,147.0,149.8,1,0,1,1,0,20,5,12,12,11,14.27,0
+1SI24DR0957,Surya Iyer,B.E. Computer Science,1,1,1,4,9500,1,1,128.0,117.9,1,0,1,0,1,19,0,7,9,7,12.14,0
+1SI24DR0958,Vikram Kulkarni,B.E. Electronics & Comm.,1,1,1,2,9070,1,1,164.0,165.8,1,0,1,0,0,18,0,6,7,6,14.17,0
+1SI24DR0959,Asha Chatterjee,B.E. Information Science,1,1,17,5,9500,1,1,137.0,127.6,1,0,1,0,0,18,0,7,7,7,13.53,0
+1SI24DR0960,Meera Shetty,B.E. Mechanical Engg.,1,1,17,2,8014,0,1,122.0,123.8,0,0,1,0,0,20,0,6,8,5,12.0,0
+1SI24DR0961,Aarav Hegde,B.E. Computer Science,1,1,1,1,9070,1,1,124.0,113.9,1,0,1,1,0,18,0,6,0,0,0.0,0
+1SI24DR0962,Asha Chatterjee,B.E. Electronics & Comm.,1,2,43,1,9003,1,1,149.0,156.1,1,0,0,1,0,29,0,6,6,0,0.0,0
+1SI24DR0963,Rohan Das,B.E. Information Science,1,1,39,1,9670,1,6,133.1,107.0,1,0,1,1,0,30,0,5,5,0,0.0,0
+1SI24DR0964,Meera Shetty,B.E. Mechanical Engg.,1,1,17,5,9070,1,1,122.0,119.6,0,1,0,0,0,21,0,6,6,4,13.0,0
+1SI24DR0965,Ananya Patel,B.E. Computer Science,1,1,17,3,9147,1,1,118.0,118.0,0,0,1,0,0,20,0,5,11,4,11.0,0
+1SI24DR0966,Rohan Das,B.E. Electronics & Comm.,1,1,1,1,9500,1,1,141.0,124.3,0,0,1,0,0,19,0,8,8,7,14.51,0
+1SI24DR0967,Siddharth Joshi,B.E. Information Science,1,1,1,3,9500,1,1,142.0,131.0,1,0,1,0,0,18,0,8,8,7,14.7,0
+1SI24DR0968,Neha Pillai,B.E. Mechanical Engg.,1,1,7,1,9991,0,40,120.0,120.0,0,0,1,0,0,27,0,5,5,5,15.2,0
+1SI24DR0969,Aditya Sharma,B.E. Computer Science,1,1,1,3,9556,1,1,122.0,113.3,1,0,1,0,1,20,0,7,7,7,13.0,0
+1SI24DR0970,Sneha Deshmukh,B.E. Electronics & Comm.,1,1,1,2,9853,1,1,131.0,121.9,1,0,1,0,0,20,0,6,6,6,13.5,0
+1SI24DR0971,Aditya Sharma,B.E. Information Science,1,1,1,4,9773,1,1,143.0,129.7,1,0,1,0,0,20,0,4,4,0,0.0,0
+1SI24DR0972,Sneha Deshmukh,B.E. Mechanical Engg.,1,1,1,1,9238,1,1,115.0,109.1,1,1,0,0,1,22,0,6,0,0,0.0,0
+1SI24DR0973,Pooja Gupta,B.E. Computer Science,1,1,1,3,171,1,1,147.0,151.6,1,0,1,0,0,19,0,0,0,0,0.0,0
+1SI24DR0974,Sneha Deshmukh,B.E. Electronics & Comm.,1,1,1,1,9773,1,1,125.0,115.9,0,0,1,0,0,19,0,6,13,4,11.75,0
+1SI24DR0975,Kavya Rao,B.E. Information Science,1,1,1,3,9670,1,1,126.0,136.5,1,0,1,0,0,18,0,5,7,3,12.0,0
+1SI24DR0976,Varun Menon,B.E. Mechanical Engg.,1,1,17,1,9500,1,1,148.0,143.3,0,0,1,0,1,18,0,7,7,7,13.44,0
+1SI24DR0977,Pooja Gupta,B.E. Computer Science,1,1,1,1,9085,1,1,120.0,123.2,0,0,1,0,0,20,0,5,8,5,14.17,2
+1SI24DR0978,Varun Menon,B.E. Electronics & Comm.,1,1,1,1,9773,1,1,150.0,138.1,1,0,1,0,0,19,0,6,7,6,14.0,0
+1SI24DR0979,Pranav Verma,B.E. Information Science,1,1,17,1,9238,1,1,158.0,140.5,0,0,1,0,1,20,0,6,9,6,11.33,0
+1SI24DR0980,Shreya Patel,B.E. Mechanical Engg.,1,1,1,4,9500,1,1,145.0,130.0,1,0,1,0,0,18,0,8,8,8,13.76,0
+1SI24DR0981,Harsha Pillai,B.E. Computer Science,1,1,17,4,9119,1,1,127.0,120.4,1,1,0,1,0,18,0,5,12,0,0.0,0
+1SI24DR0982,Riya Hegde,B.E. Electronics & Comm.,1,1,39,1,9003,1,12,133.1,130.0,0,0,1,1,0,28,0,6,6,0,0.0,0
+1SI24DR0983,Pranav Verma,B.E. Information Science,1,1,5,4,9119,1,1,115.0,113.3,1,0,1,1,0,23,0,5,7,0,0.0,0
+1SI24DR0984,Kiran Sharma,B.E. Mechanical Engg.,1,1,7,1,9556,1,4,190.0,190.0,1,0,1,1,0,43,4,4,4,4,13.88,0
+1SI24DR0985,Tejas Shetty,B.E. Computer Science,1,2,39,1,9085,1,1,133.1,110.3,0,0,1,1,0,33,0,5,7,4,13.5,0
+1SI24DR0986,Riya Hegde,B.E. Electronics & Comm.,1,1,17,3,9070,1,1,128.0,124.5,1,0,1,1,0,18,0,6,6,6,14.17,0
+1SI24DR0987,Tejas Shetty,B.E. Information Science,1,1,1,5,9070,1,1,125.0,140.8,1,0,1,1,0,22,0,6,6,6,14.67,0
+1SI24DR0988,Lakshmi Kulkarni,B.E. Mechanical Engg.,1,1,1,1,9500,1,1,133.0,130.2,1,0,1,1,1,19,0,7,7,7,13.7,0
+1SI24DR0989,Tejas Shetty,B.E. Computer Science,1,1,1,1,9147,1,1,131.0,123.3,0,0,1,1,0,19,0,5,7,5,11.8,0
+1SI24DR0990,Aarav Patel,B.E. Electronics & Comm.,1,1,17,1,9670,1,1,120.0,113.4,1,0,1,1,1,19,0,6,6,6,13.33,0
+1SI24DR0991,Ananya Sharma,B.E. Information Science,1,1,39,1,171,1,1,147.0,133.3,0,0,0,0,0,32,0,0,0,0,0.0,0
+1SI24DR0992,Meera Joshi,B.E. Mechanical Engg.,1,1,7,1,8014,0,3,140.0,140.0,0,0,0,0,0,26,0,5,9,0,0.0,0
+1SI24DR0993,Meera Joshi,B.E. Computer Science,1,1,1,2,9147,1,1,121.0,126.3,1,0,1,0,0,20,0,5,12,1,10.0,2
+1SI24DR0994,Rohan Bhat,B.E. Electronics & Comm.,1,1,44,1,9130,1,39,150.0,150.0,1,0,1,0,0,20,0,5,7,4,12.0,1
+1SI24DR0995,Neha Hegde,B.E. Information Science,1,1,1,1,9085,1,1,126.0,123.9,1,0,1,0,0,19,0,6,13,4,11.8,0
+1SI24DR0996,Neha Hegde,B.E. Mechanical Engg.,1,1,39,1,9670,1,1,133.1,140.0,0,0,1,1,1,25,0,6,8,6,12.29,0
+1SI24DR0997,Rohan Bhat,B.E. Computer Science,1,1,1,3,9500,1,1,130.0,130.5,1,0,1,0,0,19,0,7,7,6,12.45,0
+1SI24DR0998,Neha Hegde,B.E. Electronics & Comm.,1,1,1,3,9500,1,1,137.0,131.5,1,0,1,0,1,20,0,8,8,8,13.38,0
+1SI24DR0999,Sneha Menon,B.E. Information Science,1,1,42,1,9500,1,1,133.1,100.0,1,0,0,0,0,33,1,7,10,5,12.16,0
+1SI24DR1000,Priya Reddy,B.E. Mechanical Engg.,1,1,17,4,9238,1,1,140.0,130.2,1,0,1,0,1,18,0,6,8,6,12.75,0

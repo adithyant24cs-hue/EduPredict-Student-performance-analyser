@@ -208,6 +208,19 @@ def export_students_csv(
     )
 
 
+@router.delete("/students")
+def delete_all_students():
+    """Delete all registered students (cascading academic records, predictions, and recommendations)."""
+    with get_connection() as connection:
+        count = int(connection.execute("SELECT COUNT(*) FROM students").fetchone()[0])
+        connection.execute("DELETE FROM students")
+
+    return {
+        "message": f"Deleted {count} student record(s) successfully.",
+        "deleted_count": count,
+    }
+
+
 @router.get("/students/{student_id}")
 def get_student_detail(student_id: int):
     if student_id < 1:

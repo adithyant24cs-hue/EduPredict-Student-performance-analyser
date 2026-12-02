@@ -75,6 +75,20 @@ def test_student_crud_and_validation(client):
     assert dele.status_code == 200
     assert client.get(f"/api/students/{sid}").status_code == 404
 
+    # Bulk delete all students with cascade & empty idempotency
+    s_a = client.post("/api/students", json={"student_id": "DEL_A", "student_name": "Student A"}).json()["student"]["id"]
+    client.post("/api/students", json={"student_id": "DEL_B", "student_name": "Student B"})
+    client.post(f"/api/analytics/records/{s_a}", json={"semester": 1, "subject": "Math", "marks": 80, "max_marks": 100})
+
+    del_all = client.delete("/api/students")
+    assert del_all.status_code == 200
+    assert del_all.json()["deleted_count"] == 2
+    assert client.get("/api/students").json()["total"] == 0
+
+    del_empty = client.delete("/api/students")
+    assert del_empty.status_code == 200
+    assert del_empty.json()["deleted_count"] == 0
+
 
 def test_dropout_prediction_and_history(client):
     sch = client.get("/api/predictions/schema")

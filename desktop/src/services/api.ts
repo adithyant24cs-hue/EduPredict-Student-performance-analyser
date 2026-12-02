@@ -216,6 +216,13 @@ export function deleteStudent(
   return apiRequest(`/students/${id}`, { method: "DELETE" });
 }
 
+export function deleteAllStudents(): Promise<{
+  message: string;
+  deleted_count: number;
+}> {
+  return apiRequest("/students", { method: "DELETE" });
+}
+
 export function getStudentsExportUrl(params?: {
   search?: string;
   department?: string;

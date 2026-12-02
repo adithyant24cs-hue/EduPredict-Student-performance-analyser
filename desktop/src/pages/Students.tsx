@@ -23,6 +23,7 @@ import { Skeleton } from "../components/ui/Skeleton";
 import { useToast } from "../context/ToastContext";
 import {
   createStudent,
+  deleteAllStudents,
   deleteStudent,
   getStudentDetail,
   getStudents,
@@ -83,6 +84,8 @@ export default function Students({
   // Delete Confirmation
   const [deleteTarget, setDeleteTarget] = useState<Student | null>(null);
   const [deleting, setDeleting] = useState(false);
+  const [deleteAllOpen, setDeleteAllOpen] = useState(false);
+  const [deletingAll, setDeletingAll] = useState(false);
 
   const fetchStudents = useCallback(async () => {
     setLoading(true);
@@ -231,6 +234,21 @@ export default function Students({
     }
   };
 
+  const handleConfirmDeleteAll = async () => {
+    setDeletingAll(true);
+    try {
+      const res = await deleteAllStudents();
+      notify(res.message, "success");
+      setDeleteAllOpen(false);
+      setPage(1);
+      await fetchStudents();
+    } catch (err) {
+      notify(err instanceof Error ? err.message : "Delete all failed.", "error");
+    } finally {
+      setDeletingAll(false);
+    }
+  };
+
   const exportUrl = getStudentsExportUrl({
     search: search.trim() || undefined,
     department: departmentFilter || undefined,
@@ -373,6 +391,14 @@ export default function Students({
             <Download className="h-4 w-4" />
             Export CSV
           </a>
+          <Button
+            variant="danger"
+            onClick={() => setDeleteAllOpen(true)}
+            disabled={total === 0 || deletingAll}
+          >
+            <Trash2 className="h-4 w-4" />
+            Delete All
+          </Button>
           <Button onClick={openCreateModal}>
             <Plus className="h-4 w-4" />
             Add Student
@@ -788,6 +814,16 @@ export default function Students({
         busy={deleting}
         onConfirm={() => void handleConfirmDelete()}
         onCancel={() => setDeleteTarget(null)}
+      />
+
+      <ConfirmDialog
+        open={deleteAllOpen}
+        title="Delete All Students"
+        message={`Are you sure you want to delete all ${total} registered student record(s)? This permanently deletes every student's academic records, predictions, and recommendations and cannot be undone.`}
+        confirmLabel="Delete All Students"
+        busy={deletingAll}
+        onConfirm={() => void handleConfirmDeleteAll()}
+        onCancel={() => setDeleteAllOpen(false)}
       />
     </div>
   );

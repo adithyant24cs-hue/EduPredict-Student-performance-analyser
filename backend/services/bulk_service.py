@@ -295,7 +295,8 @@ _FIELD_SYNONYMS: dict[str, list[str]] = {
 
 
 def auto_detect_column_mapping(source_columns: list[str], target_fields: list[str]) -> dict[str, str]:
-    """Map canonical target field -> detected source column header."""
+    """Map canonical target field -> detected source column header, preferring exact case matches."""
+    source_set = set(source_columns)
     norm_to_src: dict[str, str] = {}
     for col in source_columns:
         norm = _normalize_col(col)
@@ -304,7 +305,17 @@ def auto_detect_column_mapping(source_columns: list[str], target_fields: list[st
 
     mapping: dict[str, str] = {}
     used_sources: set[str] = set()
+
+    # Pass 1: exact case-sensitive matches win (e.g. 'Course' feature vs lowercase 'course' metadata)
     for field in target_fields:
+        if field in source_set and field not in used_sources:
+            mapping[field] = field
+            used_sources.add(field)
+
+    # Pass 2: normalized and synonym fallbacks for remaining unmapped target fields
+    for field in target_fields:
+        if field in mapping:
+            continue
         norm_field = _normalize_col(field)
         if norm_field in norm_to_src and norm_to_src[norm_field] not in used_sources:
             src = norm_to_src[norm_field]

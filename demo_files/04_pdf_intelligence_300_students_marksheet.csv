@@ -1,0 +1,1501 @@
+student_id,student_name,course,semester,code,subject,marks_obtained,max_marks,grade,result,attendance,sgpa,backlogs
+1SI24CS0001,Meera Menon,B.E. Computer Science,1,MA101,Engineering Mathematics I,82,100,A+,Pass,76,8.42,0
+1SI24CS0001,Meera Menon,B.E. Computer Science,1,PH101,Engineering Physics,70,100,A,Pass,76,8.42,0
+1SI24CS0001,Meera Menon,B.E. Computer Science,1,CS101,Programming in C,86,100,A+,Pass,76,8.42,0
+1SI24CS0001,Meera Menon,B.E. Computer Science,1,EE101,Basic Electrical Engineering,72,100,A,Pass,76,8.42,0
+1SI24CS0001,Meera Menon,B.E. Computer Science,1,HS101,Technical Communication,91,100,O,Pass,76,8.42,0
+1SI24EC0002,Karthik Patel,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,57,100,B,Pass,93,6.44,0
+1SI24EC0002,Karthik Patel,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,64,100,B+,Pass,93,6.44,0
+1SI24EC0002,Karthik Patel,B.E. Electronics & Comm.,2,CS201,Data Structures,58,100,B,Pass,93,6.44,0
+1SI24EC0002,Karthik Patel,B.E. Electronics & Comm.,2,EC201,Digital Electronics,66,100,B+,Pass,93,6.44,0
+1SI24EC0002,Karthik Patel,B.E. Electronics & Comm.,2,HS201,Environmental Studies,57,100,B,Pass,93,6.44,0
+1SI24IS0003,Ananya Pillai,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,60,100,B+,Pass,74,5.9,0
+1SI24IS0003,Ananya Pillai,B.E. Information Science,3,CS302,Computer Organization,61,100,B+,Pass,74,5.9,0
+1SI24IS0003,Ananya Pillai,B.E. Information Science,3,CS303,Database Management Systems,55,100,B,Pass,74,5.9,0
+1SI24IS0003,Ananya Pillai,B.E. Information Science,3,MA301,Discrete Mathematics,42,100,C,Pass,74,5.9,0
+1SI24IS0003,Ananya Pillai,B.E. Information Science,3,CS304,Object Oriented Programming,57,100,B,Pass,74,5.9,0
+1SI24ME0004,Rohan Iyer,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,30,100,F,Fail,58,4.66,1
+1SI24ME0004,Rohan Iyer,B.E. Mechanical Engg.,1,PH101,Engineering Physics,46,100,C,Pass,58,4.66,1
+1SI24ME0004,Rohan Iyer,B.E. Mechanical Engg.,1,CS101,Programming in C,43,100,C,Pass,58,4.66,1
+1SI24ME0004,Rohan Iyer,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,48,100,C,Pass,58,4.66,1
+1SI24ME0004,Rohan Iyer,B.E. Mechanical Engg.,1,HS101,Technical Communication,46,100,C,Pass,58,4.66,1
+1SI24CS0005,Divya Verma,B.E. Computer Science,2,MA201,Engineering Mathematics II,76,100,A,Pass,79,8.46,0
+1SI24CS0005,Divya Verma,B.E. Computer Science,2,CH201,Engineering Chemistry,74,100,A,Pass,79,8.46,0
+1SI24CS0005,Divya Verma,B.E. Computer Science,2,CS201,Data Structures,86,100,A+,Pass,79,8.46,0
+1SI24CS0005,Divya Verma,B.E. Computer Science,2,EC201,Digital Electronics,93,100,O,Pass,79,8.46,0
+1SI24CS0005,Divya Verma,B.E. Computer Science,2,HS201,Environmental Studies,74,100,A,Pass,79,8.46,0
+1SI24EC0006,Siddharth Kamble,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,67,100,B+,Pass,83,7.04,0
+1SI24EC0006,Siddharth Kamble,B.E. Electronics & Comm.,3,CS302,Computer Organization,77,100,A,Pass,83,7.04,0
+1SI24EC0006,Siddharth Kamble,B.E. Electronics & Comm.,3,CS303,Database Management Systems,62,100,B+,Pass,83,7.04,0
+1SI24EC0006,Siddharth Kamble,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,71,100,A,Pass,83,7.04,0
+1SI24EC0006,Siddharth Kamble,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,55,100,B,Pass,83,7.04,0
+1SI24IS0007,Neha Sharma,B.E. Information Science,1,MA101,Engineering Mathematics I,50,100,B,Pass,82,5.46,0
+1SI24IS0007,Neha Sharma,B.E. Information Science,1,PH101,Engineering Physics,57,100,B,Pass,82,5.46,0
+1SI24IS0007,Neha Sharma,B.E. Information Science,1,CS101,Programming in C,58,100,B,Pass,82,5.46,0
+1SI24IS0007,Neha Sharma,B.E. Information Science,1,EE101,Basic Electrical Engineering,46,100,C,Pass,82,5.46,0
+1SI24IS0007,Neha Sharma,B.E. Information Science,1,HS101,Technical Communication,42,100,C,Pass,82,5.46,0
+1SI24ME0008,Aditya Hegde,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,33,100,F,Fail,61,4.14,4
+1SI24ME0008,Aditya Hegde,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,28,100,F,Fail,61,4.14,4
+1SI24ME0008,Aditya Hegde,B.E. Mechanical Engg.,2,CS201,Data Structures,38,100,F,Fail,61,4.14,4
+1SI24ME0008,Aditya Hegde,B.E. Mechanical Engg.,2,EC201,Digital Electronics,39,100,F,Fail,61,4.14,4
+1SI24ME0008,Aditya Hegde,B.E. Mechanical Engg.,2,HS201,Environmental Studies,49,100,C,Pass,61,4.14,4
+1SI24CS0009,Priya Chatterjee,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,89,100,A+,Pass,87,8.52,0
+1SI24CS0009,Priya Chatterjee,B.E. Computer Science,3,CS302,Computer Organization,75,100,A,Pass,87,8.52,0
+1SI24CS0009,Priya Chatterjee,B.E. Computer Science,3,CS303,Database Management Systems,87,100,A+,Pass,87,8.52,0
+1SI24CS0009,Priya Chatterjee,B.E. Computer Science,3,MA301,Discrete Mathematics,82,100,A+,Pass,87,8.52,0
+1SI24CS0009,Priya Chatterjee,B.E. Computer Science,3,CS304,Object Oriented Programming,73,100,A,Pass,87,8.52,0
+1SI24EC0010,Nikhil Kulkarni,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,78,100,A,Pass,90,7.02,0
+1SI24EC0010,Nikhil Kulkarni,B.E. Electronics & Comm.,1,PH101,Engineering Physics,60,100,B+,Pass,90,7.02,0
+1SI24EC0010,Nikhil Kulkarni,B.E. Electronics & Comm.,1,CS101,Programming in C,76,100,A,Pass,90,7.02,0
+1SI24EC0010,Nikhil Kulkarni,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,63,100,B+,Pass,90,7.02,0
+1SI24EC0010,Nikhil Kulkarni,B.E. Electronics & Comm.,1,HS101,Technical Communication,54,100,B,Pass,90,7.02,0
+1SI24IS0011,Sneha Shetty,B.E. Information Science,2,MA201,Engineering Mathematics II,50,100,B,Pass,90,5.82,0
+1SI24IS0011,Sneha Shetty,B.E. Information Science,2,CH201,Engineering Chemistry,51,100,B,Pass,90,5.82,0
+1SI24IS0011,Sneha Shetty,B.E. Information Science,2,CS201,Data Structures,61,100,B+,Pass,90,5.82,0
+1SI24IS0011,Sneha Shetty,B.E. Information Science,2,EC201,Digital Electronics,48,100,C,Pass,90,5.82,0
+1SI24IS0011,Sneha Shetty,B.E. Information Science,2,HS201,Environmental Studies,61,100,B+,Pass,90,5.82,0
+1SI24ME0012,Rahul Rao,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,38,100,F,Fail,70,3.96,5
+1SI24ME0012,Rahul Rao,B.E. Mechanical Engg.,3,CS302,Computer Organization,31,100,F,Fail,70,3.96,5
+1SI24ME0012,Rahul Rao,B.E. Mechanical Engg.,3,CS303,Database Management Systems,39,100,F,Fail,70,3.96,5
+1SI24ME0012,Rahul Rao,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,32,100,F,Fail,70,3.96,5
+1SI24ME0012,Rahul Rao,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,38,100,F,Fail,70,3.96,5
+1SI24CS0013,Kavya Patel,B.E. Computer Science,1,MA101,Engineering Mathematics I,78,100,A,Pass,82,8.5,0
+1SI24CS0013,Kavya Patel,B.E. Computer Science,1,PH101,Engineering Physics,86,100,A+,Pass,82,8.5,0
+1SI24CS0013,Kavya Patel,B.E. Computer Science,1,CS101,Programming in C,79,100,A,Pass,82,8.5,0
+1SI24CS0013,Kavya Patel,B.E. Computer Science,1,EE101,Basic Electrical Engineering,76,100,A,Pass,82,8.5,0
+1SI24CS0013,Kavya Patel,B.E. Computer Science,1,HS101,Technical Communication,86,100,A+,Pass,82,8.5,0
+1SI24EC0014,Arjun Das,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,58,100,B,Pass,75,6.42,0
+1SI24EC0014,Arjun Das,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,65,100,B+,Pass,75,6.42,0
+1SI24EC0014,Arjun Das,B.E. Electronics & Comm.,2,CS201,Data Structures,56,100,B,Pass,75,6.42,0
+1SI24EC0014,Arjun Das,B.E. Electronics & Comm.,2,EC201,Digital Electronics,68,100,B+,Pass,75,6.42,0
+1SI24EC0014,Arjun Das,B.E. Electronics & Comm.,2,HS201,Environmental Studies,54,100,B,Pass,75,6.42,0
+1SI24IS0015,Pooja Nair,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,53,100,B,Pass,89,5.32,0
+1SI24IS0015,Pooja Nair,B.E. Information Science,3,CS302,Computer Organization,43,100,C,Pass,89,5.32,0
+1SI24IS0015,Pooja Nair,B.E. Information Science,3,CS303,Database Management Systems,43,100,C,Pass,89,5.32,0
+1SI24IS0015,Pooja Nair,B.E. Information Science,3,MA301,Discrete Mathematics,56,100,B,Pass,89,5.32,0
+1SI24IS0015,Pooja Nair,B.E. Information Science,3,CS304,Object Oriented Programming,51,100,B,Pass,89,5.32,0
+1SI24ME0016,Varun Joshi,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,26,100,F,Fail,95,4.26,2
+1SI24ME0016,Varun Joshi,B.E. Mechanical Engg.,1,PH101,Engineering Physics,46,100,C,Pass,95,4.26,2
+1SI24ME0016,Varun Joshi,B.E. Mechanical Engg.,1,CS101,Programming in C,46,100,C,Pass,95,4.26,2
+1SI24ME0016,Varun Joshi,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,33,100,F,Fail,95,4.26,2
+1SI24ME0016,Varun Joshi,B.E. Mechanical Engg.,1,HS101,Technical Communication,42,100,C,Pass,95,4.26,2
+1SI24CS0017,Shreya Pillai,B.E. Computer Science,2,MA201,Engineering Mathematics II,88,100,A+,Pass,83,8.72,0
+1SI24CS0017,Shreya Pillai,B.E. Computer Science,2,CH201,Engineering Chemistry,83,100,A+,Pass,83,8.72,0
+1SI24CS0017,Shreya Pillai,B.E. Computer Science,2,CS201,Data Structures,79,100,A,Pass,83,8.72,0
+1SI24CS0017,Shreya Pillai,B.E. Computer Science,2,EC201,Digital Electronics,90,100,O,Pass,83,8.72,0
+1SI24CS0017,Shreya Pillai,B.E. Computer Science,2,HS201,Environmental Studies,76,100,A,Pass,83,8.72,0
+1SI24EC0018,Harsha Sharma,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,54,100,B,Pass,88,7.12,0
+1SI24EC0018,Harsha Sharma,B.E. Electronics & Comm.,3,CS302,Computer Organization,76,100,A,Pass,88,7.12,0
+1SI24EC0018,Harsha Sharma,B.E. Electronics & Comm.,3,CS303,Database Management Systems,75,100,A,Pass,88,7.12,0
+1SI24EC0018,Harsha Sharma,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,59,100,B,Pass,88,7.12,0
+1SI24EC0018,Harsha Sharma,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,72,100,A,Pass,88,7.12,0
+1SI24IS0019,Nandini Bhat,B.E. Information Science,1,MA101,Engineering Mathematics I,59,100,B,Pass,76,5.58,0
+1SI24IS0019,Nandini Bhat,B.E. Information Science,1,PH101,Engineering Physics,57,100,B,Pass,76,5.58,0
+1SI24IS0019,Nandini Bhat,B.E. Information Science,1,CS101,Programming in C,42,100,C,Pass,76,5.58,0
+1SI24IS0019,Nandini Bhat,B.E. Information Science,1,EE101,Basic Electrical Engineering,48,100,C,Pass,76,5.58,0
+1SI24IS0019,Nandini Bhat,B.E. Information Science,1,HS101,Technical Communication,53,100,B,Pass,76,5.58,0
+1SI24ME0020,Pranav Agarwal,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,33,100,F,Fail,64,3.6,5
+1SI24ME0020,Pranav Agarwal,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,28,100,F,Fail,64,3.6,5
+1SI24ME0020,Pranav Agarwal,B.E. Mechanical Engg.,2,CS201,Data Structures,38,100,F,Fail,64,3.6,5
+1SI24ME0020,Pranav Agarwal,B.E. Mechanical Engg.,2,EC201,Digital Electronics,29,100,F,Fail,64,3.6,5
+1SI24ME0020,Pranav Agarwal,B.E. Mechanical Engg.,2,HS201,Environmental Studies,32,100,F,Fail,64,3.6,5
+1SI24CS0021,Tanvi Deshmukh,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,83,100,A+,Pass,79,8.86,0
+1SI24CS0021,Tanvi Deshmukh,B.E. Computer Science,3,CS302,Computer Organization,94,100,O,Pass,79,8.86,0
+1SI24CS0021,Tanvi Deshmukh,B.E. Computer Science,3,CS303,Database Management Systems,92,100,O,Pass,79,8.86,0
+1SI24CS0021,Tanvi Deshmukh,B.E. Computer Science,3,MA301,Discrete Mathematics,76,100,A,Pass,79,8.86,0
+1SI24CS0021,Tanvi Deshmukh,B.E. Computer Science,3,CS304,Object Oriented Programming,78,100,A,Pass,79,8.86,0
+1SI24EC0022,Kiran Hegde,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,75,100,A,Pass,89,6.7,0
+1SI24EC0022,Kiran Hegde,B.E. Electronics & Comm.,1,PH101,Engineering Physics,60,100,B+,Pass,89,6.7,0
+1SI24EC0022,Kiran Hegde,B.E. Electronics & Comm.,1,CS101,Programming in C,67,100,B+,Pass,89,6.7,0
+1SI24EC0022,Kiran Hegde,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,56,100,B,Pass,89,6.7,0
+1SI24EC0022,Kiran Hegde,B.E. Electronics & Comm.,1,HS101,Technical Communication,57,100,B,Pass,89,6.7,0
+1SI24IS0023,Riya Rao,B.E. Information Science,2,MA201,Engineering Mathematics II,44,100,C,Pass,76,5.74,0
+1SI24IS0023,Riya Rao,B.E. Information Science,2,CH201,Engineering Chemistry,62,100,B+,Pass,76,5.74,0
+1SI24IS0023,Riya Rao,B.E. Information Science,2,CS201,Data Structures,53,100,B,Pass,76,5.74,0
+1SI24IS0023,Riya Rao,B.E. Information Science,2,EC201,Digital Electronics,44,100,C,Pass,76,5.74,0
+1SI24IS0023,Riya Rao,B.E. Information Science,2,HS201,Environmental Studies,64,100,B+,Pass,76,5.74,0
+1SI24ME0024,Surya Reddy,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,43,100,C,Pass,91,4.18,3
+1SI24ME0024,Surya Reddy,B.E. Mechanical Engg.,3,CS302,Computer Organization,38,100,F,Fail,91,4.18,3
+1SI24ME0024,Surya Reddy,B.E. Mechanical Engg.,3,CS303,Database Management Systems,28,100,F,Fail,91,4.18,3
+1SI24ME0024,Surya Reddy,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,39,100,F,Fail,91,4.18,3
+1SI24ME0024,Surya Reddy,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,41,100,C,Pass,91,4.18,3
+1SI24CS0025,Lakshmi Gupta,B.E. Computer Science,1,MA101,Engineering Mathematics I,93,100,O,Pass,77,9.34,0
+1SI24CS0025,Lakshmi Gupta,B.E. Computer Science,1,PH101,Engineering Physics,88,100,A+,Pass,77,9.34,0
+1SI24CS0025,Lakshmi Gupta,B.E. Computer Science,1,CS101,Programming in C,84,100,A+,Pass,77,9.34,0
+1SI24CS0025,Lakshmi Gupta,B.E. Computer Science,1,EE101,Basic Electrical Engineering,91,100,O,Pass,77,9.34,0
+1SI24CS0025,Lakshmi Gupta,B.E. Computer Science,1,HS101,Technical Communication,91,100,O,Pass,77,9.34,0
+1SI24EC0026,Tejas Menon,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,69,100,B+,Pass,95,7.08,0
+1SI24EC0026,Tejas Menon,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,69,100,B+,Pass,95,7.08,0
+1SI24EC0026,Tejas Menon,B.E. Electronics & Comm.,2,CS201,Data Structures,70,100,A,Pass,95,7.08,0
+1SI24EC0026,Tejas Menon,B.E. Electronics & Comm.,2,EC201,Digital Electronics,66,100,B+,Pass,95,7.08,0
+1SI24EC0026,Tejas Menon,B.E. Electronics & Comm.,2,HS201,Environmental Studies,60,100,B+,Pass,95,7.08,0
+1SI24IS0027,Swathi Patel,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,61,100,B+,Pass,90,5.76,0
+1SI24IS0027,Swathi Patel,B.E. Information Science,3,CS302,Computer Organization,55,100,B,Pass,90,5.76,0
+1SI24IS0027,Swathi Patel,B.E. Information Science,3,CS303,Database Management Systems,53,100,B,Pass,90,5.76,0
+1SI24IS0027,Swathi Patel,B.E. Information Science,3,MA301,Discrete Mathematics,48,100,C,Pass,90,5.76,0
+1SI24IS0027,Swathi Patel,B.E. Information Science,3,CS304,Object Oriented Programming,51,100,B,Pass,90,5.76,0
+1SI24ME0028,Aarav Pillai,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,39,100,F,Fail,63,4.0,4
+1SI24ME0028,Aarav Pillai,B.E. Mechanical Engg.,1,PH101,Engineering Physics,36,100,F,Fail,63,4.0,4
+1SI24ME0028,Aarav Pillai,B.E. Mechanical Engg.,1,CS101,Programming in C,36,100,F,Fail,63,4.0,4
+1SI24ME0028,Aarav Pillai,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,41,100,C,Pass,63,4.0,4
+1SI24ME0028,Aarav Pillai,B.E. Mechanical Engg.,1,HS101,Technical Communication,28,100,F,Fail,63,4.0,4
+1SI24CS0029,Asha Iyer,B.E. Computer Science,2,MA201,Engineering Mathematics II,83,100,A+,Pass,75,8.58,0
+1SI24CS0029,Asha Iyer,B.E. Computer Science,2,CH201,Engineering Chemistry,88,100,A+,Pass,75,8.58,0
+1SI24CS0029,Asha Iyer,B.E. Computer Science,2,CS201,Data Structures,81,100,A+,Pass,75,8.58,0
+1SI24CS0029,Asha Iyer,B.E. Computer Science,2,EC201,Digital Electronics,86,100,A+,Pass,75,8.58,0
+1SI24CS0029,Asha Iyer,B.E. Computer Science,2,HS201,Environmental Studies,71,100,A,Pass,75,8.58,0
+1SI24EC0030,Vikram Verma,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,72,100,A,Pass,78,6.92,0
+1SI24EC0030,Vikram Verma,B.E. Electronics & Comm.,3,CS302,Computer Organization,55,100,B,Pass,78,6.92,0
+1SI24EC0030,Vikram Verma,B.E. Electronics & Comm.,3,CS303,Database Management Systems,76,100,A,Pass,78,6.92,0
+1SI24EC0030,Vikram Verma,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,69,100,B+,Pass,78,6.92,0
+1SI24EC0030,Vikram Verma,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,54,100,B,Pass,78,6.92,0
+1SI24IS0031,Meera Kamble,B.E. Information Science,1,MA101,Engineering Mathematics I,49,100,C,Pass,80,5.74,0
+1SI24IS0031,Meera Kamble,B.E. Information Science,1,PH101,Engineering Physics,62,100,B+,Pass,80,5.74,0
+1SI24IS0031,Meera Kamble,B.E. Information Science,1,CS101,Programming in C,58,100,B,Pass,80,5.74,0
+1SI24IS0031,Meera Kamble,B.E. Information Science,1,EE101,Basic Electrical Engineering,58,100,B,Pass,80,5.74,0
+1SI24IS0031,Meera Kamble,B.E. Information Science,1,HS101,Technical Communication,40,100,C,Pass,80,5.74,0
+1SI24ME0032,Karthik Sharma,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,41,100,C,Pass,62,3.68,3
+1SI24ME0032,Karthik Sharma,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,43,100,C,Pass,62,3.68,3
+1SI24ME0032,Karthik Sharma,B.E. Mechanical Engg.,2,CS201,Data Structures,26,100,F,Fail,62,3.68,3
+1SI24ME0032,Karthik Sharma,B.E. Mechanical Engg.,2,EC201,Digital Electronics,29,100,F,Fail,62,3.68,3
+1SI24ME0032,Karthik Sharma,B.E. Mechanical Engg.,2,HS201,Environmental Studies,25,100,F,Fail,62,3.68,3
+1SI24CS0033,Ananya Hegde,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,73,100,A,Pass,81,8.22,0
+1SI24CS0033,Ananya Hegde,B.E. Computer Science,3,CS302,Computer Organization,90,100,O,Pass,81,8.22,0
+1SI24CS0033,Ananya Hegde,B.E. Computer Science,3,CS303,Database Management Systems,77,100,A,Pass,81,8.22,0
+1SI24CS0033,Ananya Hegde,B.E. Computer Science,3,MA301,Discrete Mathematics,80,100,A+,Pass,81,8.22,0
+1SI24CS0033,Ananya Hegde,B.E. Computer Science,3,CS304,Object Oriented Programming,71,100,A,Pass,81,8.22,0
+1SI24EC0034,Rohan Chatterjee,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,74,100,A,Pass,77,7.52,0
+1SI24EC0034,Rohan Chatterjee,B.E. Electronics & Comm.,1,PH101,Engineering Physics,69,100,B+,Pass,77,7.52,0
+1SI24EC0034,Rohan Chatterjee,B.E. Electronics & Comm.,1,CS101,Programming in C,67,100,B+,Pass,77,7.52,0
+1SI24EC0034,Rohan Chatterjee,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,77,100,A,Pass,77,7.52,0
+1SI24EC0034,Rohan Chatterjee,B.E. Electronics & Comm.,1,HS101,Technical Communication,69,100,B+,Pass,77,7.52,0
+1SI24IS0035,Divya Kulkarni,B.E. Information Science,2,MA201,Engineering Mathematics II,40,100,C,Pass,81,5.62,0
+1SI24IS0035,Divya Kulkarni,B.E. Information Science,2,CH201,Engineering Chemistry,62,100,B+,Pass,81,5.62,0
+1SI24IS0035,Divya Kulkarni,B.E. Information Science,2,CS201,Data Structures,40,100,C,Pass,81,5.62,0
+1SI24IS0035,Divya Kulkarni,B.E. Information Science,2,EC201,Digital Electronics,64,100,B+,Pass,81,5.62,0
+1SI24IS0035,Divya Kulkarni,B.E. Information Science,2,HS201,Environmental Studies,55,100,B,Pass,81,5.62,0
+1SI24ME0036,Siddharth Shetty,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,39,100,F,Fail,58,4.16,4
+1SI24ME0036,Siddharth Shetty,B.E. Mechanical Engg.,3,CS302,Computer Organization,47,100,C,Pass,58,4.16,4
+1SI24ME0036,Siddharth Shetty,B.E. Mechanical Engg.,3,CS303,Database Management Systems,31,100,F,Fail,58,4.16,4
+1SI24ME0036,Siddharth Shetty,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,32,100,F,Fail,58,4.16,4
+1SI24ME0036,Siddharth Shetty,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,39,100,F,Fail,58,4.16,4
+1SI24CS0037,Neha Rao,B.E. Computer Science,1,MA101,Engineering Mathematics I,82,100,A+,Pass,92,8.22,0
+1SI24CS0037,Neha Rao,B.E. Computer Science,1,PH101,Engineering Physics,70,100,A,Pass,92,8.22,0
+1SI24CS0037,Neha Rao,B.E. Computer Science,1,CS101,Programming in C,78,100,A,Pass,92,8.22,0
+1SI24CS0037,Neha Rao,B.E. Computer Science,1,EE101,Basic Electrical Engineering,74,100,A,Pass,92,8.22,0
+1SI24CS0037,Neha Rao,B.E. Computer Science,1,HS101,Technical Communication,87,100,A+,Pass,92,8.22,0
+1SI24EC0038,Aditya Patel,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,77,100,A,Pass,89,7.38,0
+1SI24EC0038,Aditya Patel,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,76,100,A,Pass,89,7.38,0
+1SI24EC0038,Aditya Patel,B.E. Electronics & Comm.,2,CS201,Data Structures,78,100,A,Pass,89,7.38,0
+1SI24EC0038,Aditya Patel,B.E. Electronics & Comm.,2,EC201,Digital Electronics,62,100,B+,Pass,89,7.38,0
+1SI24EC0038,Aditya Patel,B.E. Electronics & Comm.,2,HS201,Environmental Studies,56,100,B,Pass,89,7.38,0
+1SI24IS0039,Priya Das,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,54,100,B,Pass,95,6.06,0
+1SI24IS0039,Priya Das,B.E. Information Science,3,CS302,Computer Organization,57,100,B,Pass,95,6.06,0
+1SI24IS0039,Priya Das,B.E. Information Science,3,CS303,Database Management Systems,58,100,B,Pass,95,6.06,0
+1SI24IS0039,Priya Das,B.E. Information Science,3,MA301,Discrete Mathematics,63,100,B+,Pass,95,6.06,0
+1SI24IS0039,Priya Das,B.E. Information Science,3,CS304,Object Oriented Programming,51,100,B,Pass,95,6.06,0
+1SI24ME0040,Nikhil Nair,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,38,100,F,Fail,81,4.58,2
+1SI24ME0040,Nikhil Nair,B.E. Mechanical Engg.,1,PH101,Engineering Physics,40,100,C,Pass,81,4.58,2
+1SI24ME0040,Nikhil Nair,B.E. Mechanical Engg.,1,CS101,Programming in C,46,100,C,Pass,81,4.58,2
+1SI24ME0040,Nikhil Nair,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,47,100,C,Pass,81,4.58,2
+1SI24ME0040,Nikhil Nair,B.E. Mechanical Engg.,1,HS101,Technical Communication,38,100,F,Fail,81,4.58,2
+1SI24CS0041,Sneha Joshi,B.E. Computer Science,2,MA201,Engineering Mathematics II,81,100,A+,Pass,90,8.24,0
+1SI24CS0041,Sneha Joshi,B.E. Computer Science,2,CH201,Engineering Chemistry,83,100,A+,Pass,90,8.24,0
+1SI24CS0041,Sneha Joshi,B.E. Computer Science,2,CS201,Data Structures,71,100,A,Pass,90,8.24,0
+1SI24CS0041,Sneha Joshi,B.E. Computer Science,2,EC201,Digital Electronics,83,100,A+,Pass,90,8.24,0
+1SI24CS0041,Sneha Joshi,B.E. Computer Science,2,HS201,Environmental Studies,74,100,A,Pass,90,8.24,0
+1SI24EC0042,Rahul Pillai,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,78,100,A,Pass,88,7.4,0
+1SI24EC0042,Rahul Pillai,B.E. Electronics & Comm.,3,CS302,Computer Organization,75,100,A,Pass,88,7.4,0
+1SI24EC0042,Rahul Pillai,B.E. Electronics & Comm.,3,CS303,Database Management Systems,59,100,B,Pass,88,7.4,0
+1SI24EC0042,Rahul Pillai,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,73,100,A,Pass,88,7.4,0
+1SI24EC0042,Rahul Pillai,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,65,100,B+,Pass,88,7.4,0
+1SI24IS0043,Kavya Sharma,B.E. Information Science,1,MA101,Engineering Mathematics I,50,100,B,Pass,88,5.86,0
+1SI24IS0043,Kavya Sharma,B.E. Information Science,1,PH101,Engineering Physics,45,100,C,Pass,88,5.86,0
+1SI24IS0043,Kavya Sharma,B.E. Information Science,1,CS101,Programming in C,62,100,B+,Pass,88,5.86,0
+1SI24IS0043,Kavya Sharma,B.E. Information Science,1,EE101,Basic Electrical Engineering,63,100,B+,Pass,88,5.86,0
+1SI24IS0043,Kavya Sharma,B.E. Information Science,1,HS101,Technical Communication,53,100,B,Pass,88,5.86,0
+1SI24ME0044,Arjun Bhat,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,46,100,C,Pass,95,4.48,2
+1SI24ME0044,Arjun Bhat,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,39,100,F,Fail,95,4.48,2
+1SI24ME0044,Arjun Bhat,B.E. Mechanical Engg.,2,CS201,Data Structures,30,100,F,Fail,95,4.48,2
+1SI24ME0044,Arjun Bhat,B.E. Mechanical Engg.,2,EC201,Digital Electronics,49,100,C,Pass,95,4.48,2
+1SI24ME0044,Arjun Bhat,B.E. Mechanical Engg.,2,HS201,Environmental Studies,40,100,C,Pass,95,4.48,2
+1SI24CS0045,Pooja Agarwal,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,88,100,A+,Pass,78,8.8,0
+1SI24CS0045,Pooja Agarwal,B.E. Computer Science,3,CS302,Computer Organization,89,100,A+,Pass,78,8.8,0
+1SI24CS0045,Pooja Agarwal,B.E. Computer Science,3,CS303,Database Management Systems,78,100,A,Pass,78,8.8,0
+1SI24CS0045,Pooja Agarwal,B.E. Computer Science,3,MA301,Discrete Mathematics,93,100,O,Pass,78,8.8,0
+1SI24CS0045,Pooja Agarwal,B.E. Computer Science,3,CS304,Object Oriented Programming,72,100,A,Pass,78,8.8,0
+1SI24EC0046,Varun Deshmukh,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,73,100,A,Pass,89,6.94,0
+1SI24EC0046,Varun Deshmukh,B.E. Electronics & Comm.,1,PH101,Engineering Physics,56,100,B,Pass,89,6.94,0
+1SI24EC0046,Varun Deshmukh,B.E. Electronics & Comm.,1,CS101,Programming in C,61,100,B+,Pass,89,6.94,0
+1SI24EC0046,Varun Deshmukh,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,66,100,B+,Pass,89,6.94,0
+1SI24EC0046,Varun Deshmukh,B.E. Electronics & Comm.,1,HS101,Technical Communication,71,100,A,Pass,89,6.94,0
+1SI24IS0047,Shreya Hegde,B.E. Information Science,2,MA201,Engineering Mathematics II,40,100,C,Pass,82,5.08,0
+1SI24IS0047,Shreya Hegde,B.E. Information Science,2,CH201,Engineering Chemistry,44,100,C,Pass,82,5.08,0
+1SI24IS0047,Shreya Hegde,B.E. Information Science,2,CS201,Data Structures,55,100,B,Pass,82,5.08,0
+1SI24IS0047,Shreya Hegde,B.E. Information Science,2,EC201,Digital Electronics,46,100,C,Pass,82,5.08,0
+1SI24IS0047,Shreya Hegde,B.E. Information Science,2,HS201,Environmental Studies,49,100,C,Pass,82,5.08,0
+1SI24ME0048,Harsha Rao,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,29,100,F,Fail,96,3.66,4
+1SI24ME0048,Harsha Rao,B.E. Mechanical Engg.,3,CS302,Computer Organization,48,100,C,Pass,96,3.66,4
+1SI24ME0048,Harsha Rao,B.E. Mechanical Engg.,3,CS303,Database Management Systems,29,100,F,Fail,96,3.66,4
+1SI24ME0048,Harsha Rao,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,25,100,F,Fail,96,3.66,4
+1SI24ME0048,Harsha Rao,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,32,100,F,Fail,96,3.66,4
+1SI24CS0049,Nandini Reddy,B.E. Computer Science,1,MA101,Engineering Mathematics I,85,100,A+,Pass,93,8.42,0
+1SI24CS0049,Nandini Reddy,B.E. Computer Science,1,PH101,Engineering Physics,74,100,A,Pass,93,8.42,0
+1SI24CS0049,Nandini Reddy,B.E. Computer Science,1,CS101,Programming in C,86,100,A+,Pass,93,8.42,0
+1SI24CS0049,Nandini Reddy,B.E. Computer Science,1,EE101,Basic Electrical Engineering,79,100,A,Pass,93,8.42,0
+1SI24CS0049,Nandini Reddy,B.E. Computer Science,1,HS101,Technical Communication,77,100,A,Pass,93,8.42,0
+1SI24EC0050,Pranav Gupta,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,57,100,B,Pass,78,7.04,0
+1SI24EC0050,Pranav Gupta,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,74,100,A,Pass,78,7.04,0
+1SI24EC0050,Pranav Gupta,B.E. Electronics & Comm.,2,CS201,Data Structures,71,100,A,Pass,78,7.04,0
+1SI24EC0050,Pranav Gupta,B.E. Electronics & Comm.,2,EC201,Digital Electronics,71,100,A,Pass,78,7.04,0
+1SI24EC0050,Pranav Gupta,B.E. Electronics & Comm.,2,HS201,Environmental Studies,59,100,B,Pass,78,7.04,0
+1SI24IS0051,Tanvi Menon,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,48,100,C,Pass,86,5.64,0
+1SI24IS0051,Tanvi Menon,B.E. Information Science,3,CS302,Computer Organization,60,100,B+,Pass,86,5.64,0
+1SI24IS0051,Tanvi Menon,B.E. Information Science,3,CS303,Database Management Systems,40,100,C,Pass,86,5.64,0
+1SI24IS0051,Tanvi Menon,B.E. Information Science,3,MA301,Discrete Mathematics,61,100,B+,Pass,86,5.64,0
+1SI24IS0051,Tanvi Menon,B.E. Information Science,3,CS304,Object Oriented Programming,53,100,B,Pass,86,5.64,0
+1SI24ME0052,Kiran Patel,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,47,100,C,Pass,71,4.32,2
+1SI24ME0052,Kiran Patel,B.E. Mechanical Engg.,1,PH101,Engineering Physics,42,100,C,Pass,71,4.32,2
+1SI24ME0052,Kiran Patel,B.E. Mechanical Engg.,1,CS101,Programming in C,34,100,F,Fail,71,4.32,2
+1SI24ME0052,Kiran Patel,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,42,100,C,Pass,71,4.32,2
+1SI24ME0052,Kiran Patel,B.E. Mechanical Engg.,1,HS101,Technical Communication,31,100,F,Fail,71,4.32,2
+1SI24CS0053,Riya Pillai,B.E. Computer Science,2,MA201,Engineering Mathematics II,73,100,A,Pass,91,8.82,0
+1SI24CS0053,Riya Pillai,B.E. Computer Science,2,CH201,Engineering Chemistry,92,100,O,Pass,91,8.82,0
+1SI24CS0053,Riya Pillai,B.E. Computer Science,2,CS201,Data Structures,80,100,A+,Pass,91,8.82,0
+1SI24CS0053,Riya Pillai,B.E. Computer Science,2,EC201,Digital Electronics,85,100,A+,Pass,91,8.82,0
+1SI24CS0053,Riya Pillai,B.E. Computer Science,2,HS201,Environmental Studies,91,100,O,Pass,91,8.82,0
+1SI24EC0054,Surya Iyer,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,67,100,B+,Pass,91,7.12,0
+1SI24EC0054,Surya Iyer,B.E. Electronics & Comm.,3,CS302,Computer Organization,59,100,B,Pass,91,7.12,0
+1SI24EC0054,Surya Iyer,B.E. Electronics & Comm.,3,CS303,Database Management Systems,74,100,A,Pass,91,7.12,0
+1SI24EC0054,Surya Iyer,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,64,100,B+,Pass,91,7.12,0
+1SI24EC0054,Surya Iyer,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,72,100,A,Pass,91,7.12,0
+1SI24IS0055,Lakshmi Verma,B.E. Information Science,1,MA101,Engineering Mathematics I,52,100,B,Pass,83,5.44,0
+1SI24IS0055,Lakshmi Verma,B.E. Information Science,1,PH101,Engineering Physics,53,100,B,Pass,83,5.44,0
+1SI24IS0055,Lakshmi Verma,B.E. Information Science,1,CS101,Programming in C,57,100,B,Pass,83,5.44,0
+1SI24IS0055,Lakshmi Verma,B.E. Information Science,1,EE101,Basic Electrical Engineering,48,100,C,Pass,83,5.44,0
+1SI24IS0055,Lakshmi Verma,B.E. Information Science,1,HS101,Technical Communication,42,100,C,Pass,83,5.44,0
+1SI24ME0056,Tejas Kamble,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,42,100,C,Pass,67,4.4,2
+1SI24ME0056,Tejas Kamble,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,44,100,C,Pass,67,4.4,2
+1SI24ME0056,Tejas Kamble,B.E. Mechanical Engg.,2,CS201,Data Structures,34,100,F,Fail,67,4.4,2
+1SI24ME0056,Tejas Kamble,B.E. Mechanical Engg.,2,EC201,Digital Electronics,45,100,C,Pass,67,4.4,2
+1SI24ME0056,Tejas Kamble,B.E. Mechanical Engg.,2,HS201,Environmental Studies,35,100,F,Fail,67,4.4,2
+1SI24CS0057,Swathi Sharma,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,77,100,A,Pass,89,8.34,0
+1SI24CS0057,Swathi Sharma,B.E. Computer Science,3,CS302,Computer Organization,73,100,A,Pass,89,8.34,0
+1SI24CS0057,Swathi Sharma,B.E. Computer Science,3,CS303,Database Management Systems,82,100,A+,Pass,89,8.34,0
+1SI24CS0057,Swathi Sharma,B.E. Computer Science,3,MA301,Discrete Mathematics,75,100,A,Pass,89,8.34,0
+1SI24CS0057,Swathi Sharma,B.E. Computer Science,3,CS304,Object Oriented Programming,90,100,O,Pass,89,8.34,0
+1SI24EC0058,Aarav Hegde,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,57,100,B,Pass,86,6.86,0
+1SI24EC0058,Aarav Hegde,B.E. Electronics & Comm.,1,PH101,Engineering Physics,75,100,A,Pass,86,6.86,0
+1SI24EC0058,Aarav Hegde,B.E. Electronics & Comm.,1,CS101,Programming in C,58,100,B,Pass,86,6.86,0
+1SI24EC0058,Aarav Hegde,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,57,100,B,Pass,86,6.86,0
+1SI24EC0058,Aarav Hegde,B.E. Electronics & Comm.,1,HS101,Technical Communication,76,100,A,Pass,86,6.86,0
+1SI24IS0059,Asha Chatterjee,B.E. Information Science,2,MA201,Engineering Mathematics II,63,100,B+,Pass,93,6.22,0
+1SI24IS0059,Asha Chatterjee,B.E. Information Science,2,CH201,Engineering Chemistry,64,100,B+,Pass,93,6.22,0
+1SI24IS0059,Asha Chatterjee,B.E. Information Science,2,CS201,Data Structures,51,100,B,Pass,93,6.22,0
+1SI24IS0059,Asha Chatterjee,B.E. Information Science,2,EC201,Digital Electronics,56,100,B,Pass,93,6.22,0
+1SI24IS0059,Asha Chatterjee,B.E. Information Science,2,HS201,Environmental Studies,57,100,B,Pass,93,6.22,0
+1SI24ME0060,Vikram Kulkarni,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,41,100,C,Pass,74,4.14,2
+1SI24ME0060,Vikram Kulkarni,B.E. Mechanical Engg.,3,CS302,Computer Organization,28,100,F,Fail,74,4.14,2
+1SI24ME0060,Vikram Kulkarni,B.E. Mechanical Engg.,3,CS303,Database Management Systems,40,100,C,Pass,74,4.14,2
+1SI24ME0060,Vikram Kulkarni,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,43,100,C,Pass,74,4.14,2
+1SI24ME0060,Vikram Kulkarni,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,35,100,F,Fail,74,4.14,2
+1SI24CS0061,Meera Shetty,B.E. Computer Science,1,MA101,Engineering Mathematics I,93,100,O,Pass,80,8.76,0
+1SI24CS0061,Meera Shetty,B.E. Computer Science,1,PH101,Engineering Physics,91,100,O,Pass,80,8.76,0
+1SI24CS0061,Meera Shetty,B.E. Computer Science,1,CS101,Programming in C,78,100,A,Pass,80,8.76,0
+1SI24CS0061,Meera Shetty,B.E. Computer Science,1,EE101,Basic Electrical Engineering,77,100,A,Pass,80,8.76,0
+1SI24CS0061,Meera Shetty,B.E. Computer Science,1,HS101,Technical Communication,79,100,A,Pass,80,8.76,0
+1SI24EC0062,Karthik Rao,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,74,100,A,Pass,80,7.08,0
+1SI24EC0062,Karthik Rao,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,54,100,B,Pass,80,7.08,0
+1SI24EC0062,Karthik Rao,B.E. Electronics & Comm.,2,CS201,Data Structures,78,100,A,Pass,80,7.08,0
+1SI24EC0062,Karthik Rao,B.E. Electronics & Comm.,2,EC201,Digital Electronics,59,100,B,Pass,80,7.08,0
+1SI24EC0062,Karthik Rao,B.E. Electronics & Comm.,2,HS201,Environmental Studies,69,100,B+,Pass,80,7.08,0
+1SI24IS0063,Ananya Patel,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,46,100,C,Pass,86,5.44,0
+1SI24IS0063,Ananya Patel,B.E. Information Science,3,CS302,Computer Organization,61,100,B+,Pass,86,5.44,0
+1SI24IS0063,Ananya Patel,B.E. Information Science,3,CS303,Database Management Systems,60,100,B+,Pass,86,5.44,0
+1SI24IS0063,Ananya Patel,B.E. Information Science,3,MA301,Discrete Mathematics,42,100,C,Pass,86,5.44,0
+1SI24IS0063,Ananya Patel,B.E. Information Science,3,CS304,Object Oriented Programming,43,100,C,Pass,86,5.44,0
+1SI24ME0064,Rohan Das,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,47,100,C,Pass,62,3.84,4
+1SI24ME0064,Rohan Das,B.E. Mechanical Engg.,1,PH101,Engineering Physics,35,100,F,Fail,62,3.84,4
+1SI24ME0064,Rohan Das,B.E. Mechanical Engg.,1,CS101,Programming in C,36,100,F,Fail,62,3.84,4
+1SI24ME0064,Rohan Das,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,26,100,F,Fail,62,3.84,4
+1SI24ME0064,Rohan Das,B.E. Mechanical Engg.,1,HS101,Technical Communication,28,100,F,Fail,62,3.84,4
+1SI24CS0065,Divya Nair,B.E. Computer Science,2,MA201,Engineering Mathematics II,82,100,A+,Pass,87,8.8,0
+1SI24CS0065,Divya Nair,B.E. Computer Science,2,CH201,Engineering Chemistry,87,100,A+,Pass,87,8.8,0
+1SI24CS0065,Divya Nair,B.E. Computer Science,2,CS201,Data Structures,90,100,O,Pass,87,8.8,0
+1SI24CS0065,Divya Nair,B.E. Computer Science,2,EC201,Digital Electronics,89,100,A+,Pass,87,8.8,0
+1SI24CS0065,Divya Nair,B.E. Computer Science,2,HS201,Environmental Studies,72,100,A,Pass,87,8.8,0
+1SI24EC0066,Siddharth Joshi,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,75,100,A,Pass,86,7.16,0
+1SI24EC0066,Siddharth Joshi,B.E. Electronics & Comm.,3,CS302,Computer Organization,65,100,B+,Pass,86,7.16,0
+1SI24EC0066,Siddharth Joshi,B.E. Electronics & Comm.,3,CS303,Database Management Systems,59,100,B,Pass,86,7.16,0
+1SI24EC0066,Siddharth Joshi,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,71,100,A,Pass,86,7.16,0
+1SI24EC0066,Siddharth Joshi,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,68,100,B+,Pass,86,7.16,0
+1SI24IS0067,Neha Pillai,B.E. Information Science,1,MA101,Engineering Mathematics I,44,100,C,Pass,88,5.66,0
+1SI24IS0067,Neha Pillai,B.E. Information Science,1,PH101,Engineering Physics,58,100,B,Pass,88,5.66,0
+1SI24IS0067,Neha Pillai,B.E. Information Science,1,CS101,Programming in C,51,100,B,Pass,88,5.66,0
+1SI24IS0067,Neha Pillai,B.E. Information Science,1,EE101,Basic Electrical Engineering,64,100,B+,Pass,88,5.66,0
+1SI24IS0067,Neha Pillai,B.E. Information Science,1,HS101,Technical Communication,46,100,C,Pass,88,5.66,0
+1SI24ME0068,Aditya Sharma,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,34,100,F,Fail,58,3.9,4
+1SI24ME0068,Aditya Sharma,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,28,100,F,Fail,58,3.9,4
+1SI24ME0068,Aditya Sharma,B.E. Mechanical Engg.,2,CS201,Data Structures,45,100,C,Pass,58,3.9,4
+1SI24ME0068,Aditya Sharma,B.E. Mechanical Engg.,2,EC201,Digital Electronics,33,100,F,Fail,58,3.9,4
+1SI24ME0068,Aditya Sharma,B.E. Mechanical Engg.,2,HS201,Environmental Studies,35,100,F,Fail,58,3.9,4
+1SI24CS0069,Priya Bhat,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,77,100,A,Pass,88,8.54,0
+1SI24CS0069,Priya Bhat,B.E. Computer Science,3,CS302,Computer Organization,85,100,A+,Pass,88,8.54,0
+1SI24CS0069,Priya Bhat,B.E. Computer Science,3,CS303,Database Management Systems,72,100,A,Pass,88,8.54,0
+1SI24CS0069,Priya Bhat,B.E. Computer Science,3,MA301,Discrete Mathematics,94,100,O,Pass,88,8.54,0
+1SI24CS0069,Priya Bhat,B.E. Computer Science,3,CS304,Object Oriented Programming,79,100,A,Pass,88,8.54,0
+1SI24EC0070,Nikhil Agarwal,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,59,100,B,Pass,81,6.6,0
+1SI24EC0070,Nikhil Agarwal,B.E. Electronics & Comm.,1,PH101,Engineering Physics,54,100,B,Pass,81,6.6,0
+1SI24EC0070,Nikhil Agarwal,B.E. Electronics & Comm.,1,CS101,Programming in C,71,100,A,Pass,81,6.6,0
+1SI24EC0070,Nikhil Agarwal,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,55,100,B,Pass,81,6.6,0
+1SI24EC0070,Nikhil Agarwal,B.E. Electronics & Comm.,1,HS101,Technical Communication,71,100,A,Pass,81,6.6,0
+1SI24IS0071,Sneha Deshmukh,B.E. Information Science,2,MA201,Engineering Mathematics II,53,100,B,Pass,91,5.5,0
+1SI24IS0071,Sneha Deshmukh,B.E. Information Science,2,CH201,Engineering Chemistry,42,100,C,Pass,91,5.5,0
+1SI24IS0071,Sneha Deshmukh,B.E. Information Science,2,CS201,Data Structures,50,100,B,Pass,91,5.5,0
+1SI24IS0071,Sneha Deshmukh,B.E. Information Science,2,EC201,Digital Electronics,51,100,B,Pass,91,5.5,0
+1SI24IS0071,Sneha Deshmukh,B.E. Information Science,2,HS201,Environmental Studies,59,100,B,Pass,91,5.5,0
+1SI24ME0072,Rahul Hegde,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,27,100,F,Fail,58,3.76,4
+1SI24ME0072,Rahul Hegde,B.E. Mechanical Engg.,3,CS302,Computer Organization,49,100,C,Pass,58,3.76,4
+1SI24ME0072,Rahul Hegde,B.E. Mechanical Engg.,3,CS303,Database Management Systems,28,100,F,Fail,58,3.76,4
+1SI24ME0072,Rahul Hegde,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,37,100,F,Fail,58,3.76,4
+1SI24ME0072,Rahul Hegde,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,27,100,F,Fail,58,3.76,4
+1SI24CS0073,Kavya Rao,B.E. Computer Science,1,MA101,Engineering Mathematics I,82,100,A+,Pass,93,8.92,0
+1SI24CS0073,Kavya Rao,B.E. Computer Science,1,PH101,Engineering Physics,85,100,A+,Pass,93,8.92,0
+1SI24CS0073,Kavya Rao,B.E. Computer Science,1,CS101,Programming in C,94,100,O,Pass,93,8.92,0
+1SI24CS0073,Kavya Rao,B.E. Computer Science,1,EE101,Basic Electrical Engineering,79,100,A,Pass,93,8.92,0
+1SI24CS0073,Kavya Rao,B.E. Computer Science,1,HS101,Technical Communication,86,100,A+,Pass,93,8.92,0
+1SI24EC0074,Arjun Reddy,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,68,100,B+,Pass,75,7.26,0
+1SI24EC0074,Arjun Reddy,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,58,100,B,Pass,75,7.26,0
+1SI24EC0074,Arjun Reddy,B.E. Electronics & Comm.,2,CS201,Data Structures,78,100,A,Pass,75,7.26,0
+1SI24EC0074,Arjun Reddy,B.E. Electronics & Comm.,2,EC201,Digital Electronics,78,100,A,Pass,75,7.26,0
+1SI24EC0074,Arjun Reddy,B.E. Electronics & Comm.,2,HS201,Environmental Studies,61,100,B+,Pass,75,7.26,0
+1SI24IS0075,Pooja Gupta,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,60,100,B+,Pass,86,5.58,0
+1SI24IS0075,Pooja Gupta,B.E. Information Science,3,CS302,Computer Organization,48,100,C,Pass,86,5.58,0
+1SI24IS0075,Pooja Gupta,B.E. Information Science,3,CS303,Database Management Systems,50,100,B,Pass,86,5.58,0
+1SI24IS0075,Pooja Gupta,B.E. Information Science,3,MA301,Discrete Mathematics,52,100,B,Pass,86,5.58,0
+1SI24IS0075,Pooja Gupta,B.E. Information Science,3,CS304,Object Oriented Programming,49,100,C,Pass,86,5.58,0
+1SI24ME0076,Varun Menon,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,40,100,C,Pass,64,4.2,2
+1SI24ME0076,Varun Menon,B.E. Mechanical Engg.,1,PH101,Engineering Physics,39,100,F,Fail,64,4.2,2
+1SI24ME0076,Varun Menon,B.E. Mechanical Engg.,1,CS101,Programming in C,44,100,C,Pass,64,4.2,2
+1SI24ME0076,Varun Menon,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,42,100,C,Pass,64,4.2,2
+1SI24ME0076,Varun Menon,B.E. Mechanical Engg.,1,HS101,Technical Communication,25,100,F,Fail,64,4.2,2
+1SI24CS0077,Shreya Patel,B.E. Computer Science,2,MA201,Engineering Mathematics II,76,100,A,Pass,95,8.28,0
+1SI24CS0077,Shreya Patel,B.E. Computer Science,2,CH201,Engineering Chemistry,79,100,A,Pass,95,8.28,0
+1SI24CS0077,Shreya Patel,B.E. Computer Science,2,CS201,Data Structures,73,100,A,Pass,95,8.28,0
+1SI24CS0077,Shreya Patel,B.E. Computer Science,2,EC201,Digital Electronics,91,100,O,Pass,95,8.28,0
+1SI24CS0077,Shreya Patel,B.E. Computer Science,2,HS201,Environmental Studies,75,100,A,Pass,95,8.28,0
+1SI24EC0078,Harsha Pillai,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,77,100,A,Pass,83,7.56,0
+1SI24EC0078,Harsha Pillai,B.E. Electronics & Comm.,3,CS302,Computer Organization,74,100,A,Pass,83,7.56,0
+1SI24EC0078,Harsha Pillai,B.E. Electronics & Comm.,3,CS303,Database Management Systems,69,100,B+,Pass,83,7.56,0
+1SI24EC0078,Harsha Pillai,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,66,100,B+,Pass,83,7.56,0
+1SI24EC0078,Harsha Pillai,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,72,100,A,Pass,83,7.56,0
+1SI24IS0079,Nandini Iyer,B.E. Information Science,1,MA101,Engineering Mathematics I,60,100,B+,Pass,84,5.78,0
+1SI24IS0079,Nandini Iyer,B.E. Information Science,1,PH101,Engineering Physics,58,100,B,Pass,84,5.78,0
+1SI24IS0079,Nandini Iyer,B.E. Information Science,1,CS101,Programming in C,51,100,B,Pass,84,5.78,0
+1SI24IS0079,Nandini Iyer,B.E. Information Science,1,EE101,Basic Electrical Engineering,45,100,C,Pass,84,5.78,0
+1SI24IS0079,Nandini Iyer,B.E. Information Science,1,HS101,Technical Communication,55,100,B,Pass,84,5.78,0
+1SI24ME0080,Pranav Verma,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,30,100,F,Fail,70,4.08,4
+1SI24ME0080,Pranav Verma,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,46,100,C,Pass,70,4.08,4
+1SI24ME0080,Pranav Verma,B.E. Mechanical Engg.,2,CS201,Data Structures,38,100,F,Fail,70,4.08,4
+1SI24ME0080,Pranav Verma,B.E. Mechanical Engg.,2,EC201,Digital Electronics,31,100,F,Fail,70,4.08,4
+1SI24ME0080,Pranav Verma,B.E. Mechanical Engg.,2,HS201,Environmental Studies,39,100,F,Fail,70,4.08,4
+1SI24CS0081,Tanvi Kamble,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,84,100,A+,Pass,77,8.3,0
+1SI24CS0081,Tanvi Kamble,B.E. Computer Science,3,CS302,Computer Organization,74,100,A,Pass,77,8.3,0
+1SI24CS0081,Tanvi Kamble,B.E. Computer Science,3,CS303,Database Management Systems,72,100,A,Pass,77,8.3,0
+1SI24CS0081,Tanvi Kamble,B.E. Computer Science,3,MA301,Discrete Mathematics,83,100,A+,Pass,77,8.3,0
+1SI24CS0081,Tanvi Kamble,B.E. Computer Science,3,CS304,Object Oriented Programming,82,100,A+,Pass,77,8.3,0
+1SI24EC0082,Kiran Sharma,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,54,100,B,Pass,76,6.88,0
+1SI24EC0082,Kiran Sharma,B.E. Electronics & Comm.,1,PH101,Engineering Physics,61,100,B+,Pass,76,6.88,0
+1SI24EC0082,Kiran Sharma,B.E. Electronics & Comm.,1,CS101,Programming in C,69,100,B+,Pass,76,6.88,0
+1SI24EC0082,Kiran Sharma,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,73,100,A,Pass,76,6.88,0
+1SI24EC0082,Kiran Sharma,B.E. Electronics & Comm.,1,HS101,Technical Communication,67,100,B+,Pass,76,6.88,0
+1SI24IS0083,Riya Hegde,B.E. Information Science,2,MA201,Engineering Mathematics II,43,100,C,Pass,89,5.4,0
+1SI24IS0083,Riya Hegde,B.E. Information Science,2,CH201,Engineering Chemistry,49,100,C,Pass,89,5.4,0
+1SI24IS0083,Riya Hegde,B.E. Information Science,2,CS201,Data Structures,55,100,B,Pass,89,5.4,0
+1SI24IS0083,Riya Hegde,B.E. Information Science,2,EC201,Digital Electronics,40,100,C,Pass,89,5.4,0
+1SI24IS0083,Riya Hegde,B.E. Information Science,2,HS201,Environmental Studies,63,100,B+,Pass,89,5.4,0
+1SI24ME0084,Surya Chatterjee,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,39,100,F,Fail,95,4.34,3
+1SI24ME0084,Surya Chatterjee,B.E. Mechanical Engg.,3,CS302,Computer Organization,25,100,F,Fail,95,4.34,3
+1SI24ME0084,Surya Chatterjee,B.E. Mechanical Engg.,3,CS303,Database Management Systems,47,100,C,Pass,95,4.34,3
+1SI24ME0084,Surya Chatterjee,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,39,100,F,Fail,95,4.34,3
+1SI24ME0084,Surya Chatterjee,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,47,100,C,Pass,95,4.34,3
+1SI24CS0085,Lakshmi Kulkarni,B.E. Computer Science,1,MA101,Engineering Mathematics I,87,100,A+,Pass,96,8.72,0
+1SI24CS0085,Lakshmi Kulkarni,B.E. Computer Science,1,PH101,Engineering Physics,86,100,A+,Pass,96,8.72,0
+1SI24CS0085,Lakshmi Kulkarni,B.E. Computer Science,1,CS101,Programming in C,89,100,A+,Pass,96,8.72,0
+1SI24CS0085,Lakshmi Kulkarni,B.E. Computer Science,1,EE101,Basic Electrical Engineering,83,100,A+,Pass,96,8.72,0
+1SI24CS0085,Lakshmi Kulkarni,B.E. Computer Science,1,HS101,Technical Communication,71,100,A,Pass,96,8.72,0
+1SI24EC0086,Tejas Shetty,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,68,100,B+,Pass,88,6.68,0
+1SI24EC0086,Tejas Shetty,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,65,100,B+,Pass,88,6.68,0
+1SI24EC0086,Tejas Shetty,B.E. Electronics & Comm.,2,CS201,Data Structures,54,100,B,Pass,88,6.68,0
+1SI24EC0086,Tejas Shetty,B.E. Electronics & Comm.,2,EC201,Digital Electronics,59,100,B,Pass,88,6.68,0
+1SI24EC0086,Tejas Shetty,B.E. Electronics & Comm.,2,HS201,Environmental Studies,68,100,B+,Pass,88,6.68,0
+1SI24IS0087,Swathi Rao,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,46,100,C,Pass,84,6.04,0
+1SI24IS0087,Swathi Rao,B.E. Information Science,3,CS302,Computer Organization,57,100,B,Pass,84,6.04,0
+1SI24IS0087,Swathi Rao,B.E. Information Science,3,CS303,Database Management Systems,62,100,B+,Pass,84,6.04,0
+1SI24IS0087,Swathi Rao,B.E. Information Science,3,MA301,Discrete Mathematics,55,100,B,Pass,84,6.04,0
+1SI24IS0087,Swathi Rao,B.E. Information Science,3,CS304,Object Oriented Programming,62,100,B+,Pass,84,6.04,0
+1SI24ME0088,Aarav Patel,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,47,100,C,Pass,92,4.3,2
+1SI24ME0088,Aarav Patel,B.E. Mechanical Engg.,1,PH101,Engineering Physics,44,100,C,Pass,92,4.3,2
+1SI24ME0088,Aarav Patel,B.E. Mechanical Engg.,1,CS101,Programming in C,29,100,F,Fail,92,4.3,2
+1SI24ME0088,Aarav Patel,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,35,100,F,Fail,92,4.3,2
+1SI24ME0088,Aarav Patel,B.E. Mechanical Engg.,1,HS101,Technical Communication,40,100,C,Pass,92,4.3,2
+1SI24CS0089,Asha Das,B.E. Computer Science,2,MA201,Engineering Mathematics II,72,100,A,Pass,78,8.72,0
+1SI24CS0089,Asha Das,B.E. Computer Science,2,CH201,Engineering Chemistry,78,100,A,Pass,78,8.72,0
+1SI24CS0089,Asha Das,B.E. Computer Science,2,CS201,Data Structures,91,100,O,Pass,78,8.72,0
+1SI24CS0089,Asha Das,B.E. Computer Science,2,EC201,Digital Electronics,84,100,A+,Pass,78,8.72,0
+1SI24CS0089,Asha Das,B.E. Computer Science,2,HS201,Environmental Studies,91,100,O,Pass,78,8.72,0
+1SI24EC0090,Vikram Nair,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,59,100,B,Pass,84,6.92,0
+1SI24EC0090,Vikram Nair,B.E. Electronics & Comm.,3,CS302,Computer Organization,58,100,B,Pass,84,6.92,0
+1SI24EC0090,Vikram Nair,B.E. Electronics & Comm.,3,CS303,Database Management Systems,69,100,B+,Pass,84,6.92,0
+1SI24EC0090,Vikram Nair,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,77,100,A,Pass,84,6.92,0
+1SI24EC0090,Vikram Nair,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,63,100,B+,Pass,84,6.92,0
+1SI24IS0091,Meera Joshi,B.E. Information Science,1,MA101,Engineering Mathematics I,54,100,B,Pass,91,5.32,0
+1SI24IS0091,Meera Joshi,B.E. Information Science,1,PH101,Engineering Physics,49,100,C,Pass,91,5.32,0
+1SI24IS0091,Meera Joshi,B.E. Information Science,1,CS101,Programming in C,45,100,C,Pass,91,5.32,0
+1SI24IS0091,Meera Joshi,B.E. Information Science,1,EE101,Basic Electrical Engineering,42,100,C,Pass,91,5.32,0
+1SI24IS0091,Meera Joshi,B.E. Information Science,1,HS101,Technical Communication,56,100,B,Pass,91,5.32,0
+1SI24ME0092,Karthik Pillai,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,44,100,C,Pass,94,4.5,1
+1SI24ME0092,Karthik Pillai,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,45,100,C,Pass,94,4.5,1
+1SI24ME0092,Karthik Pillai,B.E. Mechanical Engg.,2,CS201,Data Structures,29,100,F,Fail,94,4.5,1
+1SI24ME0092,Karthik Pillai,B.E. Mechanical Engg.,2,EC201,Digital Electronics,42,100,C,Pass,94,4.5,1
+1SI24ME0092,Karthik Pillai,B.E. Mechanical Engg.,2,HS201,Environmental Studies,45,100,C,Pass,94,4.5,1
+1SI24CS0093,Ananya Sharma,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,93,100,O,Pass,79,8.88,0
+1SI24CS0093,Ananya Sharma,B.E. Computer Science,3,CS302,Computer Organization,73,100,A,Pass,79,8.88,0
+1SI24CS0093,Ananya Sharma,B.E. Computer Science,3,CS303,Database Management Systems,89,100,A+,Pass,79,8.88,0
+1SI24CS0093,Ananya Sharma,B.E. Computer Science,3,MA301,Discrete Mathematics,93,100,O,Pass,79,8.88,0
+1SI24CS0093,Ananya Sharma,B.E. Computer Science,3,CS304,Object Oriented Programming,76,100,A,Pass,79,8.88,0
+1SI24EC0094,Rohan Bhat,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,69,100,B+,Pass,91,7.44,0
+1SI24EC0094,Rohan Bhat,B.E. Electronics & Comm.,1,PH101,Engineering Physics,61,100,B+,Pass,91,7.44,0
+1SI24EC0094,Rohan Bhat,B.E. Electronics & Comm.,1,CS101,Programming in C,69,100,B+,Pass,91,7.44,0
+1SI24EC0094,Rohan Bhat,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,77,100,A,Pass,91,7.44,0
+1SI24EC0094,Rohan Bhat,B.E. Electronics & Comm.,1,HS101,Technical Communication,76,100,A,Pass,91,7.44,0
+1SI24IS0095,Divya Agarwal,B.E. Information Science,2,MA201,Engineering Mathematics II,59,100,B,Pass,93,5.38,0
+1SI24IS0095,Divya Agarwal,B.E. Information Science,2,CH201,Engineering Chemistry,56,100,B,Pass,93,5.38,0
+1SI24IS0095,Divya Agarwal,B.E. Information Science,2,CS201,Data Structures,49,100,C,Pass,93,5.38,0
+1SI24IS0095,Divya Agarwal,B.E. Information Science,2,EC201,Digital Electronics,42,100,C,Pass,93,5.38,0
+1SI24IS0095,Divya Agarwal,B.E. Information Science,2,HS201,Environmental Studies,43,100,C,Pass,93,5.38,0
+1SI24ME0096,Siddharth Deshmukh,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,37,100,F,Fail,77,4.28,2
+1SI24ME0096,Siddharth Deshmukh,B.E. Mechanical Engg.,3,CS302,Computer Organization,45,100,C,Pass,77,4.28,2
+1SI24ME0096,Siddharth Deshmukh,B.E. Mechanical Engg.,3,CS303,Database Management Systems,40,100,C,Pass,77,4.28,2
+1SI24ME0096,Siddharth Deshmukh,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,30,100,F,Fail,77,4.28,2
+1SI24ME0096,Siddharth Deshmukh,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,42,100,C,Pass,77,4.28,2
+1SI24CS0097,Neha Hegde,B.E. Computer Science,1,MA101,Engineering Mathematics I,86,100,A+,Pass,86,9.14,0
+1SI24CS0097,Neha Hegde,B.E. Computer Science,1,PH101,Engineering Physics,92,100,O,Pass,86,9.14,0
+1SI24CS0097,Neha Hegde,B.E. Computer Science,1,CS101,Programming in C,81,100,A+,Pass,86,9.14,0
+1SI24CS0097,Neha Hegde,B.E. Computer Science,1,EE101,Basic Electrical Engineering,89,100,A+,Pass,86,9.14,0
+1SI24CS0097,Neha Hegde,B.E. Computer Science,1,HS101,Technical Communication,89,100,A+,Pass,86,9.14,0
+1SI24EC0098,Aditya Rao,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,56,100,B,Pass,92,6.44,0
+1SI24EC0098,Aditya Rao,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,61,100,B+,Pass,92,6.44,0
+1SI24EC0098,Aditya Rao,B.E. Electronics & Comm.,2,CS201,Data Structures,60,100,B+,Pass,92,6.44,0
+1SI24EC0098,Aditya Rao,B.E. Electronics & Comm.,2,EC201,Digital Electronics,61,100,B+,Pass,92,6.44,0
+1SI24EC0098,Aditya Rao,B.E. Electronics & Comm.,2,HS201,Environmental Studies,64,100,B+,Pass,92,6.44,0
+1SI24IS0099,Priya Reddy,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,45,100,C,Pass,76,6.04,0
+1SI24IS0099,Priya Reddy,B.E. Information Science,3,CS302,Computer Organization,50,100,B,Pass,76,6.04,0
+1SI24IS0099,Priya Reddy,B.E. Information Science,3,CS303,Database Management Systems,62,100,B+,Pass,76,6.04,0
+1SI24IS0099,Priya Reddy,B.E. Information Science,3,MA301,Discrete Mathematics,63,100,B+,Pass,76,6.04,0
+1SI24IS0099,Priya Reddy,B.E. Information Science,3,CS304,Object Oriented Programming,62,100,B+,Pass,76,6.04,0
+1SI24ME0100,Nikhil Gupta,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,43,100,C,Pass,63,4.34,2
+1SI24ME0100,Nikhil Gupta,B.E. Mechanical Engg.,1,PH101,Engineering Physics,32,100,F,Fail,63,4.34,2
+1SI24ME0100,Nikhil Gupta,B.E. Mechanical Engg.,1,CS101,Programming in C,40,100,C,Pass,63,4.34,2
+1SI24ME0100,Nikhil Gupta,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,35,100,F,Fail,63,4.34,2
+1SI24ME0100,Nikhil Gupta,B.E. Mechanical Engg.,1,HS101,Technical Communication,47,100,C,Pass,63,4.34,2
+1SI24CS0101,Sneha Menon,B.E. Computer Science,2,MA201,Engineering Mathematics II,73,100,A,Pass,78,9.14,0
+1SI24CS0101,Sneha Menon,B.E. Computer Science,2,CH201,Engineering Chemistry,90,100,O,Pass,78,9.14,0
+1SI24CS0101,Sneha Menon,B.E. Computer Science,2,CS201,Data Structures,86,100,A+,Pass,78,9.14,0
+1SI24CS0101,Sneha Menon,B.E. Computer Science,2,EC201,Digital Electronics,94,100,O,Pass,78,9.14,0
+1SI24CS0101,Sneha Menon,B.E. Computer Science,2,HS201,Environmental Studies,94,100,O,Pass,78,9.14,0
+1SI24EC0102,Rahul Patel,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,59,100,B,Pass,75,7.02,0
+1SI24EC0102,Rahul Patel,B.E. Electronics & Comm.,3,CS302,Computer Organization,59,100,B,Pass,75,7.02,0
+1SI24EC0102,Rahul Patel,B.E. Electronics & Comm.,3,CS303,Database Management Systems,77,100,A,Pass,75,7.02,0
+1SI24EC0102,Rahul Patel,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,62,100,B+,Pass,75,7.02,0
+1SI24EC0102,Rahul Patel,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,74,100,A,Pass,75,7.02,0
+1SI24IS0103,Kavya Pillai,B.E. Information Science,1,MA101,Engineering Mathematics I,53,100,B,Pass,96,5.86,0
+1SI24IS0103,Kavya Pillai,B.E. Information Science,1,PH101,Engineering Physics,43,100,C,Pass,96,5.86,0
+1SI24IS0103,Kavya Pillai,B.E. Information Science,1,CS101,Programming in C,63,100,B+,Pass,96,5.86,0
+1SI24IS0103,Kavya Pillai,B.E. Information Science,1,EE101,Basic Electrical Engineering,54,100,B,Pass,96,5.86,0
+1SI24IS0103,Kavya Pillai,B.E. Information Science,1,HS101,Technical Communication,60,100,B+,Pass,96,5.86,0
+1SI24ME0104,Arjun Iyer,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,36,100,F,Fail,75,4.0,4
+1SI24ME0104,Arjun Iyer,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,39,100,F,Fail,75,4.0,4
+1SI24ME0104,Arjun Iyer,B.E. Mechanical Engg.,2,CS201,Data Structures,32,100,F,Fail,75,4.0,4
+1SI24ME0104,Arjun Iyer,B.E. Mechanical Engg.,2,EC201,Digital Electronics,27,100,F,Fail,75,4.0,4
+1SI24ME0104,Arjun Iyer,B.E. Mechanical Engg.,2,HS201,Environmental Studies,46,100,C,Pass,75,4.0,4
+1SI24CS0105,Pooja Verma,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,78,100,A,Pass,88,8.72,0
+1SI24CS0105,Pooja Verma,B.E. Computer Science,3,CS302,Computer Organization,81,100,A+,Pass,88,8.72,0
+1SI24CS0105,Pooja Verma,B.E. Computer Science,3,CS303,Database Management Systems,92,100,O,Pass,88,8.72,0
+1SI24CS0105,Pooja Verma,B.E. Computer Science,3,MA301,Discrete Mathematics,94,100,O,Pass,88,8.72,0
+1SI24CS0105,Pooja Verma,B.E. Computer Science,3,CS304,Object Oriented Programming,71,100,A,Pass,88,8.72,0
+1SI24EC0106,Varun Kamble,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,73,100,A,Pass,78,6.68,0
+1SI24EC0106,Varun Kamble,B.E. Electronics & Comm.,1,PH101,Engineering Physics,60,100,B+,Pass,78,6.68,0
+1SI24EC0106,Varun Kamble,B.E. Electronics & Comm.,1,CS101,Programming in C,58,100,B,Pass,78,6.68,0
+1SI24EC0106,Varun Kamble,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,64,100,B+,Pass,78,6.68,0
+1SI24EC0106,Varun Kamble,B.E. Electronics & Comm.,1,HS101,Technical Communication,59,100,B,Pass,78,6.68,0
+1SI24IS0107,Shreya Sharma,B.E. Information Science,2,MA201,Engineering Mathematics II,47,100,C,Pass,81,5.12,0
+1SI24IS0107,Shreya Sharma,B.E. Information Science,2,CH201,Engineering Chemistry,40,100,C,Pass,81,5.12,0
+1SI24IS0107,Shreya Sharma,B.E. Information Science,2,CS201,Data Structures,41,100,C,Pass,81,5.12,0
+1SI24IS0107,Shreya Sharma,B.E. Information Science,2,EC201,Digital Electronics,52,100,B,Pass,81,5.12,0
+1SI24IS0107,Shreya Sharma,B.E. Information Science,2,HS201,Environmental Studies,56,100,B,Pass,81,5.12,0
+1SI24ME0108,Harsha Hegde,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,42,100,C,Pass,77,4.26,2
+1SI24ME0108,Harsha Hegde,B.E. Mechanical Engg.,3,CS302,Computer Organization,30,100,F,Fail,77,4.26,2
+1SI24ME0108,Harsha Hegde,B.E. Mechanical Engg.,3,CS303,Database Management Systems,48,100,C,Pass,77,4.26,2
+1SI24ME0108,Harsha Hegde,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,43,100,C,Pass,77,4.26,2
+1SI24ME0108,Harsha Hegde,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,30,100,F,Fail,77,4.26,2
+1SI24CS0109,Nandini Chatterjee,B.E. Computer Science,1,MA101,Engineering Mathematics I,86,100,A+,Pass,80,8.06,0
+1SI24CS0109,Nandini Chatterjee,B.E. Computer Science,1,PH101,Engineering Physics,73,100,A,Pass,80,8.06,0
+1SI24CS0109,Nandini Chatterjee,B.E. Computer Science,1,CS101,Programming in C,75,100,A,Pass,80,8.06,0
+1SI24CS0109,Nandini Chatterjee,B.E. Computer Science,1,EE101,Basic Electrical Engineering,71,100,A,Pass,80,8.06,0
+1SI24CS0109,Nandini Chatterjee,B.E. Computer Science,1,HS101,Technical Communication,78,100,A,Pass,80,8.06,0
+1SI24EC0110,Pranav Kulkarni,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,74,100,A,Pass,86,7.2,0
+1SI24EC0110,Pranav Kulkarni,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,56,100,B,Pass,86,7.2,0
+1SI24EC0110,Pranav Kulkarni,B.E. Electronics & Comm.,2,CS201,Data Structures,76,100,A,Pass,86,7.2,0
+1SI24EC0110,Pranav Kulkarni,B.E. Electronics & Comm.,2,EC201,Digital Electronics,76,100,A,Pass,86,7.2,0
+1SI24EC0110,Pranav Kulkarni,B.E. Electronics & Comm.,2,HS201,Environmental Studies,58,100,B,Pass,86,7.2,0
+1SI24IS0111,Tanvi Shetty,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,46,100,C,Pass,87,5.46,0
+1SI24IS0111,Tanvi Shetty,B.E. Information Science,3,CS302,Computer Organization,54,100,B,Pass,87,5.46,0
+1SI24IS0111,Tanvi Shetty,B.E. Information Science,3,CS303,Database Management Systems,61,100,B+,Pass,87,5.46,0
+1SI24IS0111,Tanvi Shetty,B.E. Information Science,3,MA301,Discrete Mathematics,45,100,C,Pass,87,5.46,0
+1SI24IS0111,Tanvi Shetty,B.E. Information Science,3,CS304,Object Oriented Programming,47,100,C,Pass,87,5.46,0
+1SI24ME0112,Kiran Rao,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,34,100,F,Fail,60,3.96,4
+1SI24ME0112,Kiran Rao,B.E. Mechanical Engg.,1,PH101,Engineering Physics,37,100,F,Fail,60,3.96,4
+1SI24ME0112,Kiran Rao,B.E. Mechanical Engg.,1,CS101,Programming in C,29,100,F,Fail,60,3.96,4
+1SI24ME0112,Kiran Rao,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,37,100,F,Fail,60,3.96,4
+1SI24ME0112,Kiran Rao,B.E. Mechanical Engg.,1,HS101,Technical Communication,41,100,C,Pass,60,3.96,4
+1SI24CS0113,Riya Patel,B.E. Computer Science,2,MA201,Engineering Mathematics II,94,100,O,Pass,77,8.72,0
+1SI24CS0113,Riya Patel,B.E. Computer Science,2,CH201,Engineering Chemistry,74,100,A,Pass,77,8.72,0
+1SI24CS0113,Riya Patel,B.E. Computer Science,2,CS201,Data Structures,77,100,A,Pass,77,8.72,0
+1SI24CS0113,Riya Patel,B.E. Computer Science,2,EC201,Digital Electronics,87,100,A+,Pass,77,8.72,0
+1SI24CS0113,Riya Patel,B.E. Computer Science,2,HS201,Environmental Studies,84,100,A+,Pass,77,8.72,0
+1SI24EC0114,Surya Das,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,76,100,A,Pass,75,7.08,0
+1SI24EC0114,Surya Das,B.E. Electronics & Comm.,3,CS302,Computer Organization,59,100,B,Pass,75,7.08,0
+1SI24EC0114,Surya Das,B.E. Electronics & Comm.,3,CS303,Database Management Systems,54,100,B,Pass,75,7.08,0
+1SI24EC0114,Surya Das,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,76,100,A,Pass,75,7.08,0
+1SI24EC0114,Surya Das,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,69,100,B+,Pass,75,7.08,0
+1SI24IS0115,Lakshmi Nair,B.E. Information Science,1,MA101,Engineering Mathematics I,42,100,C,Pass,84,5.2,0
+1SI24IS0115,Lakshmi Nair,B.E. Information Science,1,PH101,Engineering Physics,54,100,B,Pass,84,5.2,0
+1SI24IS0115,Lakshmi Nair,B.E. Information Science,1,CS101,Programming in C,40,100,C,Pass,84,5.2,0
+1SI24IS0115,Lakshmi Nair,B.E. Information Science,1,EE101,Basic Electrical Engineering,58,100,B,Pass,84,5.2,0
+1SI24IS0115,Lakshmi Nair,B.E. Information Science,1,HS101,Technical Communication,46,100,C,Pass,84,5.2,0
+1SI24ME0116,Tejas Joshi,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,38,100,F,Fail,72,3.7,5
+1SI24ME0116,Tejas Joshi,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,33,100,F,Fail,72,3.7,5
+1SI24ME0116,Tejas Joshi,B.E. Mechanical Engg.,2,CS201,Data Structures,27,100,F,Fail,72,3.7,5
+1SI24ME0116,Tejas Joshi,B.E. Mechanical Engg.,2,EC201,Digital Electronics,35,100,F,Fail,72,3.7,5
+1SI24ME0116,Tejas Joshi,B.E. Mechanical Engg.,2,HS201,Environmental Studies,32,100,F,Fail,72,3.7,5
+1SI24CS0117,Swathi Pillai,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,76,100,A,Pass,96,8.34,0
+1SI24CS0117,Swathi Pillai,B.E. Computer Science,3,CS302,Computer Organization,93,100,O,Pass,96,8.34,0
+1SI24CS0117,Swathi Pillai,B.E. Computer Science,3,CS303,Database Management Systems,72,100,A,Pass,96,8.34,0
+1SI24CS0117,Swathi Pillai,B.E. Computer Science,3,MA301,Discrete Mathematics,86,100,A+,Pass,96,8.34,0
+1SI24CS0117,Swathi Pillai,B.E. Computer Science,3,CS304,Object Oriented Programming,70,100,A,Pass,96,8.34,0
+1SI24EC0118,Aarav Sharma,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,74,100,A,Pass,95,7.28,0
+1SI24EC0118,Aarav Sharma,B.E. Electronics & Comm.,1,PH101,Engineering Physics,59,100,B,Pass,95,7.28,0
+1SI24EC0118,Aarav Sharma,B.E. Electronics & Comm.,1,CS101,Programming in C,65,100,B+,Pass,95,7.28,0
+1SI24EC0118,Aarav Sharma,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,71,100,A,Pass,95,7.28,0
+1SI24EC0118,Aarav Sharma,B.E. Electronics & Comm.,1,HS101,Technical Communication,75,100,A,Pass,95,7.28,0
+1SI24IS0119,Asha Bhat,B.E. Information Science,2,MA201,Engineering Mathematics II,42,100,C,Pass,92,5.16,0
+1SI24IS0119,Asha Bhat,B.E. Information Science,2,CH201,Engineering Chemistry,53,100,B,Pass,92,5.16,0
+1SI24IS0119,Asha Bhat,B.E. Information Science,2,CS201,Data Structures,43,100,C,Pass,92,5.16,0
+1SI24IS0119,Asha Bhat,B.E. Information Science,2,EC201,Digital Electronics,49,100,C,Pass,92,5.16,0
+1SI24IS0119,Asha Bhat,B.E. Information Science,2,HS201,Environmental Studies,51,100,B,Pass,92,5.16,0
+1SI24ME0120,Vikram Agarwal,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,38,100,F,Fail,93,3.98,4
+1SI24ME0120,Vikram Agarwal,B.E. Mechanical Engg.,3,CS302,Computer Organization,43,100,C,Pass,93,3.98,4
+1SI24ME0120,Vikram Agarwal,B.E. Mechanical Engg.,3,CS303,Database Management Systems,30,100,F,Fail,93,3.98,4
+1SI24ME0120,Vikram Agarwal,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,34,100,F,Fail,93,3.98,4
+1SI24ME0120,Vikram Agarwal,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,34,100,F,Fail,93,3.98,4
+1SI24CS0121,Meera Deshmukh,B.E. Computer Science,1,MA101,Engineering Mathematics I,70,100,A,Pass,87,8.66,0
+1SI24CS0121,Meera Deshmukh,B.E. Computer Science,1,PH101,Engineering Physics,76,100,A,Pass,87,8.66,0
+1SI24CS0121,Meera Deshmukh,B.E. Computer Science,1,CS101,Programming in C,91,100,O,Pass,87,8.66,0
+1SI24CS0121,Meera Deshmukh,B.E. Computer Science,1,EE101,Basic Electrical Engineering,91,100,O,Pass,87,8.66,0
+1SI24CS0121,Meera Deshmukh,B.E. Computer Science,1,HS101,Technical Communication,85,100,A+,Pass,87,8.66,0
+1SI24EC0122,Karthik Hegde,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,70,100,A,Pass,86,7.38,0
+1SI24EC0122,Karthik Hegde,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,75,100,A,Pass,86,7.38,0
+1SI24EC0122,Karthik Hegde,B.E. Electronics & Comm.,2,CS201,Data Structures,64,100,B+,Pass,86,7.38,0
+1SI24EC0122,Karthik Hegde,B.E. Electronics & Comm.,2,EC201,Digital Electronics,69,100,B+,Pass,86,7.38,0
+1SI24EC0122,Karthik Hegde,B.E. Electronics & Comm.,2,HS201,Environmental Studies,71,100,A,Pass,86,7.38,0
+1SI24IS0123,Ananya Rao,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,50,100,B,Pass,81,5.58,0
+1SI24IS0123,Ananya Rao,B.E. Information Science,3,CS302,Computer Organization,43,100,C,Pass,81,5.58,0
+1SI24IS0123,Ananya Rao,B.E. Information Science,3,CS303,Database Management Systems,43,100,C,Pass,81,5.58,0
+1SI24IS0123,Ananya Rao,B.E. Information Science,3,MA301,Discrete Mathematics,61,100,B+,Pass,81,5.58,0
+1SI24IS0123,Ananya Rao,B.E. Information Science,3,CS304,Object Oriented Programming,62,100,B+,Pass,81,5.58,0
+1SI24ME0124,Rohan Reddy,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,33,100,F,Fail,85,3.96,3
+1SI24ME0124,Rohan Reddy,B.E. Mechanical Engg.,1,PH101,Engineering Physics,41,100,C,Pass,85,3.96,3
+1SI24ME0124,Rohan Reddy,B.E. Mechanical Engg.,1,CS101,Programming in C,30,100,F,Fail,85,3.96,3
+1SI24ME0124,Rohan Reddy,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,29,100,F,Fail,85,3.96,3
+1SI24ME0124,Rohan Reddy,B.E. Mechanical Engg.,1,HS101,Technical Communication,45,100,C,Pass,85,3.96,3
+1SI24CS0125,Divya Gupta,B.E. Computer Science,2,MA201,Engineering Mathematics II,88,100,A+,Pass,90,8.74,0
+1SI24CS0125,Divya Gupta,B.E. Computer Science,2,CH201,Engineering Chemistry,90,100,O,Pass,90,8.74,0
+1SI24CS0125,Divya Gupta,B.E. Computer Science,2,CS201,Data Structures,84,100,A+,Pass,90,8.74,0
+1SI24CS0125,Divya Gupta,B.E. Computer Science,2,EC201,Digital Electronics,75,100,A,Pass,90,8.74,0
+1SI24CS0125,Divya Gupta,B.E. Computer Science,2,HS201,Environmental Studies,80,100,A+,Pass,90,8.74,0
+1SI24EC0126,Siddharth Menon,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,67,100,B+,Pass,74,6.96,0
+1SI24EC0126,Siddharth Menon,B.E. Electronics & Comm.,3,CS302,Computer Organization,61,100,B+,Pass,74,6.96,0
+1SI24EC0126,Siddharth Menon,B.E. Electronics & Comm.,3,CS303,Database Management Systems,69,100,B+,Pass,74,6.96,0
+1SI24EC0126,Siddharth Menon,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,65,100,B+,Pass,74,6.96,0
+1SI24EC0126,Siddharth Menon,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,66,100,B+,Pass,74,6.96,0
+1SI24IS0127,Neha Patel,B.E. Information Science,1,MA101,Engineering Mathematics I,54,100,B,Pass,94,5.64,0
+1SI24IS0127,Neha Patel,B.E. Information Science,1,PH101,Engineering Physics,53,100,B,Pass,94,5.64,0
+1SI24IS0127,Neha Patel,B.E. Information Science,1,CS101,Programming in C,48,100,C,Pass,94,5.64,0
+1SI24IS0127,Neha Patel,B.E. Information Science,1,EE101,Basic Electrical Engineering,43,100,C,Pass,94,5.64,0
+1SI24IS0127,Neha Patel,B.E. Information Science,1,HS101,Technical Communication,64,100,B+,Pass,94,5.64,0
+1SI24ME0128,Aditya Pillai,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,48,100,C,Pass,94,4.4,2
+1SI24ME0128,Aditya Pillai,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,40,100,C,Pass,94,4.4,2
+1SI24ME0128,Aditya Pillai,B.E. Mechanical Engg.,2,CS201,Data Structures,43,100,C,Pass,94,4.4,2
+1SI24ME0128,Aditya Pillai,B.E. Mechanical Engg.,2,EC201,Digital Electronics,32,100,F,Fail,94,4.4,2
+1SI24ME0128,Aditya Pillai,B.E. Mechanical Engg.,2,HS201,Environmental Studies,37,100,F,Fail,94,4.4,2
+1SI24CS0129,Priya Iyer,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,73,100,A,Pass,87,8.58,0
+1SI24CS0129,Priya Iyer,B.E. Computer Science,3,CS302,Computer Organization,75,100,A,Pass,87,8.58,0
+1SI24CS0129,Priya Iyer,B.E. Computer Science,3,CS303,Database Management Systems,91,100,O,Pass,87,8.58,0
+1SI24CS0129,Priya Iyer,B.E. Computer Science,3,MA301,Discrete Mathematics,78,100,A,Pass,87,8.58,0
+1SI24CS0129,Priya Iyer,B.E. Computer Science,3,CS304,Object Oriented Programming,92,100,O,Pass,87,8.58,0
+1SI24EC0130,Nikhil Verma,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,59,100,B,Pass,91,6.34,0
+1SI24EC0130,Nikhil Verma,B.E. Electronics & Comm.,1,PH101,Engineering Physics,63,100,B+,Pass,91,6.34,0
+1SI24EC0130,Nikhil Verma,B.E. Electronics & Comm.,1,CS101,Programming in C,54,100,B,Pass,91,6.34,0
+1SI24EC0130,Nikhil Verma,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,55,100,B,Pass,91,6.34,0
+1SI24EC0130,Nikhil Verma,B.E. Electronics & Comm.,1,HS101,Technical Communication,66,100,B+,Pass,91,6.34,0
+1SI24IS0131,Sneha Kamble,B.E. Information Science,2,MA201,Engineering Mathematics II,45,100,C,Pass,93,5.44,0
+1SI24IS0131,Sneha Kamble,B.E. Information Science,2,CH201,Engineering Chemistry,60,100,B+,Pass,93,5.44,0
+1SI24IS0131,Sneha Kamble,B.E. Information Science,2,CS201,Data Structures,41,100,C,Pass,93,5.44,0
+1SI24IS0131,Sneha Kamble,B.E. Information Science,2,EC201,Digital Electronics,64,100,B+,Pass,93,5.44,0
+1SI24IS0131,Sneha Kamble,B.E. Information Science,2,HS201,Environmental Studies,42,100,C,Pass,93,5.44,0
+1SI24ME0132,Rahul Sharma,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,49,100,C,Pass,79,4.44,3
+1SI24ME0132,Rahul Sharma,B.E. Mechanical Engg.,3,CS302,Computer Organization,28,100,F,Fail,79,4.44,3
+1SI24ME0132,Rahul Sharma,B.E. Mechanical Engg.,3,CS303,Database Management Systems,39,100,F,Fail,79,4.44,3
+1SI24ME0132,Rahul Sharma,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,39,100,F,Fail,79,4.44,3
+1SI24ME0132,Rahul Sharma,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,47,100,C,Pass,79,4.44,3
+1SI24CS0133,Kavya Hegde,B.E. Computer Science,1,MA101,Engineering Mathematics I,88,100,A+,Pass,75,9.0,0
+1SI24CS0133,Kavya Hegde,B.E. Computer Science,1,PH101,Engineering Physics,84,100,A+,Pass,75,9.0,0
+1SI24CS0133,Kavya Hegde,B.E. Computer Science,1,CS101,Programming in C,93,100,O,Pass,75,9.0,0
+1SI24CS0133,Kavya Hegde,B.E. Computer Science,1,EE101,Basic Electrical Engineering,89,100,A+,Pass,75,9.0,0
+1SI24CS0133,Kavya Hegde,B.E. Computer Science,1,HS101,Technical Communication,76,100,A,Pass,75,9.0,0
+1SI24EC0134,Arjun Chatterjee,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,76,100,A,Pass,94,7.24,0
+1SI24EC0134,Arjun Chatterjee,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,77,100,A,Pass,94,7.24,0
+1SI24EC0134,Arjun Chatterjee,B.E. Electronics & Comm.,2,CS201,Data Structures,63,100,B+,Pass,94,7.24,0
+1SI24EC0134,Arjun Chatterjee,B.E. Electronics & Comm.,2,EC201,Digital Electronics,72,100,A,Pass,94,7.24,0
+1SI24EC0134,Arjun Chatterjee,B.E. Electronics & Comm.,2,HS201,Environmental Studies,54,100,B,Pass,94,7.24,0
+1SI24IS0135,Pooja Kulkarni,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,58,100,B,Pass,91,5.74,0
+1SI24IS0135,Pooja Kulkarni,B.E. Information Science,3,CS302,Computer Organization,44,100,C,Pass,91,5.74,0
+1SI24IS0135,Pooja Kulkarni,B.E. Information Science,3,CS303,Database Management Systems,55,100,B,Pass,91,5.74,0
+1SI24IS0135,Pooja Kulkarni,B.E. Information Science,3,MA301,Discrete Mathematics,63,100,B+,Pass,91,5.74,0
+1SI24IS0135,Pooja Kulkarni,B.E. Information Science,3,CS304,Object Oriented Programming,47,100,C,Pass,91,5.74,0
+1SI24ME0136,Varun Shetty,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,45,100,C,Pass,87,4.7,1
+1SI24ME0136,Varun Shetty,B.E. Mechanical Engg.,1,PH101,Engineering Physics,44,100,C,Pass,87,4.7,1
+1SI24ME0136,Varun Shetty,B.E. Mechanical Engg.,1,CS101,Programming in C,37,100,F,Fail,87,4.7,1
+1SI24ME0136,Varun Shetty,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,43,100,C,Pass,87,4.7,1
+1SI24ME0136,Varun Shetty,B.E. Mechanical Engg.,1,HS101,Technical Communication,46,100,C,Pass,87,4.7,1
+1SI24CS0137,Shreya Rao,B.E. Computer Science,2,MA201,Engineering Mathematics II,79,100,A,Pass,92,7.94,0
+1SI24CS0137,Shreya Rao,B.E. Computer Science,2,CH201,Engineering Chemistry,78,100,A,Pass,92,7.94,0
+1SI24CS0137,Shreya Rao,B.E. Computer Science,2,CS201,Data Structures,73,100,A,Pass,92,7.94,0
+1SI24CS0137,Shreya Rao,B.E. Computer Science,2,EC201,Digital Electronics,71,100,A,Pass,92,7.94,0
+1SI24CS0137,Shreya Rao,B.E. Computer Science,2,HS201,Environmental Studies,76,100,A,Pass,92,7.94,0
+1SI24EC0138,Harsha Patel,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,74,100,A,Pass,75,7.74,0
+1SI24EC0138,Harsha Patel,B.E. Electronics & Comm.,3,CS302,Computer Organization,75,100,A,Pass,75,7.74,0
+1SI24EC0138,Harsha Patel,B.E. Electronics & Comm.,3,CS303,Database Management Systems,74,100,A,Pass,75,7.74,0
+1SI24EC0138,Harsha Patel,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,66,100,B+,Pass,75,7.74,0
+1SI24EC0138,Harsha Patel,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,78,100,A,Pass,75,7.74,0
+1SI24IS0139,Nandini Das,B.E. Information Science,1,MA101,Engineering Mathematics I,52,100,B,Pass,76,5.46,0
+1SI24IS0139,Nandini Das,B.E. Information Science,1,PH101,Engineering Physics,51,100,B,Pass,76,5.46,0
+1SI24IS0139,Nandini Das,B.E. Information Science,1,CS101,Programming in C,41,100,C,Pass,76,5.46,0
+1SI24IS0139,Nandini Das,B.E. Information Science,1,EE101,Basic Electrical Engineering,62,100,B+,Pass,76,5.46,0
+1SI24IS0139,Nandini Das,B.E. Information Science,1,HS101,Technical Communication,47,100,C,Pass,76,5.46,0
+1SI24ME0140,Pranav Nair,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,30,100,F,Fail,61,3.7,4
+1SI24ME0140,Pranav Nair,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,41,100,C,Pass,61,3.7,4
+1SI24ME0140,Pranav Nair,B.E. Mechanical Engg.,2,CS201,Data Structures,38,100,F,Fail,61,3.7,4
+1SI24ME0140,Pranav Nair,B.E. Mechanical Engg.,2,EC201,Digital Electronics,25,100,F,Fail,61,3.7,4
+1SI24ME0140,Pranav Nair,B.E. Mechanical Engg.,2,HS201,Environmental Studies,31,100,F,Fail,61,3.7,4
+1SI24CS0141,Tanvi Joshi,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,77,100,A,Pass,88,8.58,0
+1SI24CS0141,Tanvi Joshi,B.E. Computer Science,3,CS302,Computer Organization,86,100,A+,Pass,88,8.58,0
+1SI24CS0141,Tanvi Joshi,B.E. Computer Science,3,CS303,Database Management Systems,77,100,A,Pass,88,8.58,0
+1SI24CS0141,Tanvi Joshi,B.E. Computer Science,3,MA301,Discrete Mathematics,76,100,A,Pass,88,8.58,0
+1SI24CS0141,Tanvi Joshi,B.E. Computer Science,3,CS304,Object Oriented Programming,93,100,O,Pass,88,8.58,0
+1SI24EC0142,Kiran Pillai,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,76,100,A,Pass,77,7.58,0
+1SI24EC0142,Kiran Pillai,B.E. Electronics & Comm.,1,PH101,Engineering Physics,71,100,A,Pass,77,7.58,0
+1SI24EC0142,Kiran Pillai,B.E. Electronics & Comm.,1,CS101,Programming in C,63,100,B+,Pass,77,7.58,0
+1SI24EC0142,Kiran Pillai,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,78,100,A,Pass,77,7.58,0
+1SI24EC0142,Kiran Pillai,B.E. Electronics & Comm.,1,HS101,Technical Communication,71,100,A,Pass,77,7.58,0
+1SI24IS0143,Riya Sharma,B.E. Information Science,2,MA201,Engineering Mathematics II,55,100,B,Pass,83,5.8,0
+1SI24IS0143,Riya Sharma,B.E. Information Science,2,CH201,Engineering Chemistry,46,100,C,Pass,83,5.8,0
+1SI24IS0143,Riya Sharma,B.E. Information Science,2,CS201,Data Structures,63,100,B+,Pass,83,5.8,0
+1SI24IS0143,Riya Sharma,B.E. Information Science,2,EC201,Digital Electronics,60,100,B+,Pass,83,5.8,0
+1SI24IS0143,Riya Sharma,B.E. Information Science,2,HS201,Environmental Studies,46,100,C,Pass,83,5.8,0
+1SI24ME0144,Surya Bhat,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,30,100,F,Fail,73,3.48,5
+1SI24ME0144,Surya Bhat,B.E. Mechanical Engg.,3,CS302,Computer Organization,30,100,F,Fail,73,3.48,5
+1SI24ME0144,Surya Bhat,B.E. Mechanical Engg.,3,CS303,Database Management Systems,38,100,F,Fail,73,3.48,5
+1SI24ME0144,Surya Bhat,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,27,100,F,Fail,73,3.48,5
+1SI24ME0144,Surya Bhat,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,29,100,F,Fail,73,3.48,5
+1SI24CS0145,Lakshmi Agarwal,B.E. Computer Science,1,MA101,Engineering Mathematics I,94,100,O,Pass,89,9.14,0
+1SI24CS0145,Lakshmi Agarwal,B.E. Computer Science,1,PH101,Engineering Physics,93,100,O,Pass,89,9.14,0
+1SI24CS0145,Lakshmi Agarwal,B.E. Computer Science,1,CS101,Programming in C,87,100,A+,Pass,89,9.14,0
+1SI24CS0145,Lakshmi Agarwal,B.E. Computer Science,1,EE101,Basic Electrical Engineering,80,100,A+,Pass,89,9.14,0
+1SI24CS0145,Lakshmi Agarwal,B.E. Computer Science,1,HS101,Technical Communication,83,100,A+,Pass,89,9.14,0
+1SI24EC0146,Tejas Deshmukh,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,71,100,A,Pass,89,7.58,0
+1SI24EC0146,Tejas Deshmukh,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,73,100,A,Pass,89,7.58,0
+1SI24EC0146,Tejas Deshmukh,B.E. Electronics & Comm.,2,CS201,Data Structures,77,100,A,Pass,89,7.58,0
+1SI24EC0146,Tejas Deshmukh,B.E. Electronics & Comm.,2,EC201,Digital Electronics,68,100,B+,Pass,89,7.58,0
+1SI24EC0146,Tejas Deshmukh,B.E. Electronics & Comm.,2,HS201,Environmental Studies,70,100,A,Pass,89,7.58,0
+1SI24IS0147,Swathi Hegde,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,60,100,B+,Pass,83,5.66,0
+1SI24IS0147,Swathi Hegde,B.E. Information Science,3,CS302,Computer Organization,50,100,B,Pass,83,5.66,0
+1SI24IS0147,Swathi Hegde,B.E. Information Science,3,CS303,Database Management Systems,53,100,B,Pass,83,5.66,0
+1SI24IS0147,Swathi Hegde,B.E. Information Science,3,MA301,Discrete Mathematics,57,100,B,Pass,83,5.66,0
+1SI24IS0147,Swathi Hegde,B.E. Information Science,3,CS304,Object Oriented Programming,43,100,C,Pass,83,5.66,0
+1SI24ME0148,Aarav Rao,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,29,100,F,Fail,75,3.88,4
+1SI24ME0148,Aarav Rao,B.E. Mechanical Engg.,1,PH101,Engineering Physics,49,100,C,Pass,75,3.88,4
+1SI24ME0148,Aarav Rao,B.E. Mechanical Engg.,1,CS101,Programming in C,27,100,F,Fail,75,3.88,4
+1SI24ME0148,Aarav Rao,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,35,100,F,Fail,75,3.88,4
+1SI24ME0148,Aarav Rao,B.E. Mechanical Engg.,1,HS101,Technical Communication,34,100,F,Fail,75,3.88,4
+1SI24CS0149,Asha Reddy,B.E. Computer Science,2,MA201,Engineering Mathematics II,71,100,A,Pass,74,8.4,0
+1SI24CS0149,Asha Reddy,B.E. Computer Science,2,CH201,Engineering Chemistry,87,100,A+,Pass,74,8.4,0
+1SI24CS0149,Asha Reddy,B.E. Computer Science,2,CS201,Data Structures,85,100,A+,Pass,74,8.4,0
+1SI24CS0149,Asha Reddy,B.E. Computer Science,2,EC201,Digital Electronics,74,100,A,Pass,74,8.4,0
+1SI24CS0149,Asha Reddy,B.E. Computer Science,2,HS201,Environmental Studies,83,100,A+,Pass,74,8.4,0
+1SI24EC0150,Vikram Gupta,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,70,100,A,Pass,94,7.12,0
+1SI24EC0150,Vikram Gupta,B.E. Electronics & Comm.,3,CS302,Computer Organization,78,100,A,Pass,94,7.12,0
+1SI24EC0150,Vikram Gupta,B.E. Electronics & Comm.,3,CS303,Database Management Systems,65,100,B+,Pass,94,7.12,0
+1SI24EC0150,Vikram Gupta,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,57,100,B,Pass,94,7.12,0
+1SI24EC0150,Vikram Gupta,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,66,100,B+,Pass,94,7.12,0
+1SI24IS0151,Meera Menon,B.E. Information Science,1,MA101,Engineering Mathematics I,50,100,B,Pass,79,5.94,0
+1SI24IS0151,Meera Menon,B.E. Information Science,1,PH101,Engineering Physics,59,100,B,Pass,79,5.94,0
+1SI24IS0151,Meera Menon,B.E. Information Science,1,CS101,Programming in C,64,100,B+,Pass,79,5.94,0
+1SI24IS0151,Meera Menon,B.E. Information Science,1,EE101,Basic Electrical Engineering,59,100,B,Pass,79,5.94,0
+1SI24IS0151,Meera Menon,B.E. Information Science,1,HS101,Technical Communication,45,100,C,Pass,79,5.94,0
+1SI24ME0152,Karthik Patel,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,43,100,C,Pass,86,3.44,4
+1SI24ME0152,Karthik Patel,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,29,100,F,Fail,86,3.44,4
+1SI24ME0152,Karthik Patel,B.E. Mechanical Engg.,2,CS201,Data Structures,26,100,F,Fail,86,3.44,4
+1SI24ME0152,Karthik Patel,B.E. Mechanical Engg.,2,EC201,Digital Electronics,28,100,F,Fail,86,3.44,4
+1SI24ME0152,Karthik Patel,B.E. Mechanical Engg.,2,HS201,Environmental Studies,26,100,F,Fail,86,3.44,4
+1SI24CS0153,Ananya Pillai,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,81,100,A+,Pass,91,8.62,0
+1SI24CS0153,Ananya Pillai,B.E. Computer Science,3,CS302,Computer Organization,79,100,A,Pass,91,8.62,0
+1SI24CS0153,Ananya Pillai,B.E. Computer Science,3,CS303,Database Management Systems,85,100,A+,Pass,91,8.62,0
+1SI24CS0153,Ananya Pillai,B.E. Computer Science,3,MA301,Discrete Mathematics,79,100,A,Pass,91,8.62,0
+1SI24CS0153,Ananya Pillai,B.E. Computer Science,3,CS304,Object Oriented Programming,87,100,A+,Pass,91,8.62,0
+1SI24EC0154,Rohan Iyer,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,54,100,B,Pass,92,6.46,0
+1SI24EC0154,Rohan Iyer,B.E. Electronics & Comm.,1,PH101,Engineering Physics,60,100,B+,Pass,92,6.46,0
+1SI24EC0154,Rohan Iyer,B.E. Electronics & Comm.,1,CS101,Programming in C,55,100,B,Pass,92,6.46,0
+1SI24EC0154,Rohan Iyer,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,75,100,A,Pass,92,6.46,0
+1SI24EC0154,Rohan Iyer,B.E. Electronics & Comm.,1,HS101,Technical Communication,59,100,B,Pass,92,6.46,0
+1SI24IS0155,Divya Verma,B.E. Information Science,2,MA201,Engineering Mathematics II,51,100,B,Pass,90,5.38,0
+1SI24IS0155,Divya Verma,B.E. Information Science,2,CH201,Engineering Chemistry,54,100,B,Pass,90,5.38,0
+1SI24IS0155,Divya Verma,B.E. Information Science,2,CS201,Data Structures,47,100,C,Pass,90,5.38,0
+1SI24IS0155,Divya Verma,B.E. Information Science,2,EC201,Digital Electronics,44,100,C,Pass,90,5.38,0
+1SI24IS0155,Divya Verma,B.E. Information Science,2,HS201,Environmental Studies,53,100,B,Pass,90,5.38,0
+1SI24ME0156,Siddharth Kamble,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,42,100,C,Pass,72,4.02,3
+1SI24ME0156,Siddharth Kamble,B.E. Mechanical Engg.,3,CS302,Computer Organization,30,100,F,Fail,72,4.02,3
+1SI24ME0156,Siddharth Kamble,B.E. Mechanical Engg.,3,CS303,Database Management Systems,34,100,F,Fail,72,4.02,3
+1SI24ME0156,Siddharth Kamble,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,29,100,F,Fail,72,4.02,3
+1SI24ME0156,Siddharth Kamble,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,46,100,C,Pass,72,4.02,3
+1SI24CS0157,Neha Sharma,B.E. Computer Science,1,MA101,Engineering Mathematics I,81,100,A+,Pass,75,8.32,0
+1SI24CS0157,Neha Sharma,B.E. Computer Science,1,PH101,Engineering Physics,79,100,A,Pass,75,8.32,0
+1SI24CS0157,Neha Sharma,B.E. Computer Science,1,CS101,Programming in C,91,100,O,Pass,75,8.32,0
+1SI24CS0157,Neha Sharma,B.E. Computer Science,1,EE101,Basic Electrical Engineering,72,100,A,Pass,75,8.32,0
+1SI24CS0157,Neha Sharma,B.E. Computer Science,1,HS101,Technical Communication,73,100,A,Pass,75,8.32,0
+1SI24EC0158,Aditya Hegde,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,61,100,B+,Pass,85,7.12,0
+1SI24EC0158,Aditya Hegde,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,73,100,A,Pass,85,7.12,0
+1SI24EC0158,Aditya Hegde,B.E. Electronics & Comm.,2,CS201,Data Structures,62,100,B+,Pass,85,7.12,0
+1SI24EC0158,Aditya Hegde,B.E. Electronics & Comm.,2,EC201,Digital Electronics,62,100,B+,Pass,85,7.12,0
+1SI24EC0158,Aditya Hegde,B.E. Electronics & Comm.,2,HS201,Environmental Studies,78,100,A,Pass,85,7.12,0
+1SI24IS0159,Priya Chatterjee,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,48,100,C,Pass,89,5.1,0
+1SI24IS0159,Priya Chatterjee,B.E. Information Science,3,CS302,Computer Organization,41,100,C,Pass,89,5.1,0
+1SI24IS0159,Priya Chatterjee,B.E. Information Science,3,CS303,Database Management Systems,52,100,B,Pass,89,5.1,0
+1SI24IS0159,Priya Chatterjee,B.E. Information Science,3,MA301,Discrete Mathematics,44,100,C,Pass,89,5.1,0
+1SI24IS0159,Priya Chatterjee,B.E. Information Science,3,CS304,Object Oriented Programming,50,100,B,Pass,89,5.1,0
+1SI24ME0160,Nikhil Kulkarni,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,30,100,F,Fail,91,4.46,2
+1SI24ME0160,Nikhil Kulkarni,B.E. Mechanical Engg.,1,PH101,Engineering Physics,48,100,C,Pass,91,4.46,2
+1SI24ME0160,Nikhil Kulkarni,B.E. Mechanical Engg.,1,CS101,Programming in C,44,100,C,Pass,91,4.46,2
+1SI24ME0160,Nikhil Kulkarni,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,44,100,C,Pass,91,4.46,2
+1SI24ME0160,Nikhil Kulkarni,B.E. Mechanical Engg.,1,HS101,Technical Communication,37,100,F,Fail,91,4.46,2
+1SI24CS0161,Sneha Shetty,B.E. Computer Science,2,MA201,Engineering Mathematics II,90,100,O,Pass,83,8.52,0
+1SI24CS0161,Sneha Shetty,B.E. Computer Science,2,CH201,Engineering Chemistry,89,100,A+,Pass,83,8.52,0
+1SI24CS0161,Sneha Shetty,B.E. Computer Science,2,CS201,Data Structures,76,100,A,Pass,83,8.52,0
+1SI24CS0161,Sneha Shetty,B.E. Computer Science,2,EC201,Digital Electronics,80,100,A+,Pass,83,8.52,0
+1SI24CS0161,Sneha Shetty,B.E. Computer Science,2,HS201,Environmental Studies,71,100,A,Pass,83,8.52,0
+1SI24EC0162,Rahul Rao,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,54,100,B,Pass,85,6.52,0
+1SI24EC0162,Rahul Rao,B.E. Electronics & Comm.,3,CS302,Computer Organization,55,100,B,Pass,85,6.52,0
+1SI24EC0162,Rahul Rao,B.E. Electronics & Comm.,3,CS303,Database Management Systems,57,100,B,Pass,85,6.52,0
+1SI24EC0162,Rahul Rao,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,63,100,B+,Pass,85,6.52,0
+1SI24EC0162,Rahul Rao,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,77,100,A,Pass,85,6.52,0
+1SI24IS0163,Kavya Patel,B.E. Information Science,1,MA101,Engineering Mathematics I,49,100,C,Pass,79,5.8,0
+1SI24IS0163,Kavya Patel,B.E. Information Science,1,PH101,Engineering Physics,47,100,C,Pass,79,5.8,0
+1SI24IS0163,Kavya Patel,B.E. Information Science,1,CS101,Programming in C,56,100,B,Pass,79,5.8,0
+1SI24IS0163,Kavya Patel,B.E. Information Science,1,EE101,Basic Electrical Engineering,62,100,B+,Pass,79,5.8,0
+1SI24IS0163,Kavya Patel,B.E. Information Science,1,HS101,Technical Communication,56,100,B,Pass,79,5.8,0
+1SI24ME0164,Arjun Das,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,37,100,F,Fail,95,4.32,3
+1SI24ME0164,Arjun Das,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,36,100,F,Fail,95,4.32,3
+1SI24ME0164,Arjun Das,B.E. Mechanical Engg.,2,CS201,Data Structures,29,100,F,Fail,95,4.32,3
+1SI24ME0164,Arjun Das,B.E. Mechanical Engg.,2,EC201,Digital Electronics,46,100,C,Pass,95,4.32,3
+1SI24ME0164,Arjun Das,B.E. Mechanical Engg.,2,HS201,Environmental Studies,48,100,C,Pass,95,4.32,3
+1SI24CS0165,Pooja Nair,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,84,100,A+,Pass,96,8.4,0
+1SI24CS0165,Pooja Nair,B.E. Computer Science,3,CS302,Computer Organization,84,100,A+,Pass,96,8.4,0
+1SI24CS0165,Pooja Nair,B.E. Computer Science,3,CS303,Database Management Systems,74,100,A,Pass,96,8.4,0
+1SI24CS0165,Pooja Nair,B.E. Computer Science,3,MA301,Discrete Mathematics,77,100,A,Pass,96,8.4,0
+1SI24CS0165,Pooja Nair,B.E. Computer Science,3,CS304,Object Oriented Programming,81,100,A+,Pass,96,8.4,0
+1SI24EC0166,Varun Joshi,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,57,100,B,Pass,81,7.0,0
+1SI24EC0166,Varun Joshi,B.E. Electronics & Comm.,1,PH101,Engineering Physics,69,100,B+,Pass,81,7.0,0
+1SI24EC0166,Varun Joshi,B.E. Electronics & Comm.,1,CS101,Programming in C,63,100,B+,Pass,81,7.0,0
+1SI24EC0166,Varun Joshi,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,66,100,B+,Pass,81,7.0,0
+1SI24EC0166,Varun Joshi,B.E. Electronics & Comm.,1,HS101,Technical Communication,75,100,A,Pass,81,7.0,0
+1SI24IS0167,Shreya Pillai,B.E. Information Science,2,MA201,Engineering Mathematics II,57,100,B,Pass,81,5.78,0
+1SI24IS0167,Shreya Pillai,B.E. Information Science,2,CH201,Engineering Chemistry,58,100,B,Pass,81,5.78,0
+1SI24IS0167,Shreya Pillai,B.E. Information Science,2,CS201,Data Structures,45,100,C,Pass,81,5.78,0
+1SI24IS0167,Shreya Pillai,B.E. Information Science,2,EC201,Digital Electronics,47,100,C,Pass,81,5.78,0
+1SI24IS0167,Shreya Pillai,B.E. Information Science,2,HS201,Environmental Studies,62,100,B+,Pass,81,5.78,0
+1SI24ME0168,Harsha Sharma,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,29,100,F,Fail,80,3.68,5
+1SI24ME0168,Harsha Sharma,B.E. Mechanical Engg.,3,CS302,Computer Organization,37,100,F,Fail,80,3.68,5
+1SI24ME0168,Harsha Sharma,B.E. Mechanical Engg.,3,CS303,Database Management Systems,31,100,F,Fail,80,3.68,5
+1SI24ME0168,Harsha Sharma,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,35,100,F,Fail,80,3.68,5
+1SI24ME0168,Harsha Sharma,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,32,100,F,Fail,80,3.68,5
+1SI24CS0169,Nandini Bhat,B.E. Computer Science,1,MA101,Engineering Mathematics I,93,100,O,Pass,87,9.38,0
+1SI24CS0169,Nandini Bhat,B.E. Computer Science,1,PH101,Engineering Physics,90,100,O,Pass,87,9.38,0
+1SI24CS0169,Nandini Bhat,B.E. Computer Science,1,CS101,Programming in C,89,100,A+,Pass,87,9.38,0
+1SI24CS0169,Nandini Bhat,B.E. Computer Science,1,EE101,Basic Electrical Engineering,89,100,A+,Pass,87,9.38,0
+1SI24CS0169,Nandini Bhat,B.E. Computer Science,1,HS101,Technical Communication,88,100,A+,Pass,87,9.38,0
+1SI24EC0170,Pranav Agarwal,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,62,100,B+,Pass,92,7.14,0
+1SI24EC0170,Pranav Agarwal,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,58,100,B,Pass,92,7.14,0
+1SI24EC0170,Pranav Agarwal,B.E. Electronics & Comm.,2,CS201,Data Structures,73,100,A,Pass,92,7.14,0
+1SI24EC0170,Pranav Agarwal,B.E. Electronics & Comm.,2,EC201,Digital Electronics,69,100,B+,Pass,92,7.14,0
+1SI24EC0170,Pranav Agarwal,B.E. Electronics & Comm.,2,HS201,Environmental Studies,75,100,A,Pass,92,7.14,0
+1SI24IS0171,Tanvi Deshmukh,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,48,100,C,Pass,96,5.66,0
+1SI24IS0171,Tanvi Deshmukh,B.E. Information Science,3,CS302,Computer Organization,54,100,B,Pass,96,5.66,0
+1SI24IS0171,Tanvi Deshmukh,B.E. Information Science,3,CS303,Database Management Systems,46,100,C,Pass,96,5.66,0
+1SI24IS0171,Tanvi Deshmukh,B.E. Information Science,3,MA301,Discrete Mathematics,54,100,B,Pass,96,5.66,0
+1SI24IS0171,Tanvi Deshmukh,B.E. Information Science,3,CS304,Object Oriented Programming,61,100,B+,Pass,96,5.66,0
+1SI24ME0172,Kiran Hegde,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,32,100,F,Fail,91,3.88,3
+1SI24ME0172,Kiran Hegde,B.E. Mechanical Engg.,1,PH101,Engineering Physics,26,100,F,Fail,91,3.88,3
+1SI24ME0172,Kiran Hegde,B.E. Mechanical Engg.,1,CS101,Programming in C,45,100,C,Pass,91,3.88,3
+1SI24ME0172,Kiran Hegde,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,26,100,F,Fail,91,3.88,3
+1SI24ME0172,Kiran Hegde,B.E. Mechanical Engg.,1,HS101,Technical Communication,45,100,C,Pass,91,3.88,3
+1SI24CS0173,Riya Rao,B.E. Computer Science,2,MA201,Engineering Mathematics II,79,100,A,Pass,96,9.04,0
+1SI24CS0173,Riya Rao,B.E. Computer Science,2,CH201,Engineering Chemistry,91,100,O,Pass,96,9.04,0
+1SI24CS0173,Riya Rao,B.E. Computer Science,2,CS201,Data Structures,92,100,O,Pass,96,9.04,0
+1SI24CS0173,Riya Rao,B.E. Computer Science,2,EC201,Digital Electronics,86,100,A+,Pass,96,9.04,0
+1SI24CS0173,Riya Rao,B.E. Computer Science,2,HS201,Environmental Studies,84,100,A+,Pass,96,9.04,0
+1SI24EC0174,Surya Reddy,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,64,100,B+,Pass,75,6.98,0
+1SI24EC0174,Surya Reddy,B.E. Electronics & Comm.,3,CS302,Computer Organization,72,100,A,Pass,75,6.98,0
+1SI24EC0174,Surya Reddy,B.E. Electronics & Comm.,3,CS303,Database Management Systems,62,100,B+,Pass,75,6.98,0
+1SI24EC0174,Surya Reddy,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,76,100,A,Pass,75,6.98,0
+1SI24EC0174,Surya Reddy,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,55,100,B,Pass,75,6.98,0
+1SI24IS0175,Lakshmi Gupta,B.E. Information Science,1,MA101,Engineering Mathematics I,46,100,C,Pass,96,5.52,0
+1SI24IS0175,Lakshmi Gupta,B.E. Information Science,1,PH101,Engineering Physics,62,100,B+,Pass,96,5.52,0
+1SI24IS0175,Lakshmi Gupta,B.E. Information Science,1,CS101,Programming in C,49,100,C,Pass,96,5.52,0
+1SI24IS0175,Lakshmi Gupta,B.E. Information Science,1,EE101,Basic Electrical Engineering,52,100,B,Pass,96,5.52,0
+1SI24IS0175,Lakshmi Gupta,B.E. Information Science,1,HS101,Technical Communication,47,100,C,Pass,96,5.52,0
+1SI24ME0176,Tejas Menon,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,34,100,F,Fail,81,3.88,4
+1SI24ME0176,Tejas Menon,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,28,100,F,Fail,81,3.88,4
+1SI24ME0176,Tejas Menon,B.E. Mechanical Engg.,2,CS201,Data Structures,45,100,C,Pass,81,3.88,4
+1SI24ME0176,Tejas Menon,B.E. Mechanical Engg.,2,EC201,Digital Electronics,30,100,F,Fail,81,3.88,4
+1SI24ME0176,Tejas Menon,B.E. Mechanical Engg.,2,HS201,Environmental Studies,37,100,F,Fail,81,3.88,4
+1SI24CS0177,Swathi Patel,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,86,100,A+,Pass,93,8.86,0
+1SI24CS0177,Swathi Patel,B.E. Computer Science,3,CS302,Computer Organization,92,100,O,Pass,93,8.86,0
+1SI24CS0177,Swathi Patel,B.E. Computer Science,3,CS303,Database Management Systems,80,100,A+,Pass,93,8.86,0
+1SI24CS0177,Swathi Patel,B.E. Computer Science,3,MA301,Discrete Mathematics,75,100,A,Pass,93,8.86,0
+1SI24CS0177,Swathi Patel,B.E. Computer Science,3,CS304,Object Oriented Programming,90,100,O,Pass,93,8.86,0
+1SI24EC0178,Aarav Pillai,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,76,100,A,Pass,92,7.5,0
+1SI24EC0178,Aarav Pillai,B.E. Electronics & Comm.,1,PH101,Engineering Physics,75,100,A,Pass,92,7.5,0
+1SI24EC0178,Aarav Pillai,B.E. Electronics & Comm.,1,CS101,Programming in C,78,100,A,Pass,92,7.5,0
+1SI24EC0178,Aarav Pillai,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,68,100,B+,Pass,92,7.5,0
+1SI24EC0178,Aarav Pillai,B.E. Electronics & Comm.,1,HS101,Technical Communication,58,100,B,Pass,92,7.5,0
+1SI24IS0179,Asha Iyer,B.E. Information Science,2,MA201,Engineering Mathematics II,56,100,B,Pass,74,5.14,0
+1SI24IS0179,Asha Iyer,B.E. Information Science,2,CH201,Engineering Chemistry,47,100,C,Pass,74,5.14,0
+1SI24IS0179,Asha Iyer,B.E. Information Science,2,CS201,Data Structures,43,100,C,Pass,74,5.14,0
+1SI24IS0179,Asha Iyer,B.E. Information Science,2,EC201,Digital Electronics,47,100,C,Pass,74,5.14,0
+1SI24IS0179,Asha Iyer,B.E. Information Science,2,HS201,Environmental Studies,44,100,C,Pass,74,5.14,0
+1SI24ME0180,Vikram Verma,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,26,100,F,Fail,86,4.3,2
+1SI24ME0180,Vikram Verma,B.E. Mechanical Engg.,3,CS302,Computer Organization,41,100,C,Pass,86,4.3,2
+1SI24ME0180,Vikram Verma,B.E. Mechanical Engg.,3,CS303,Database Management Systems,48,100,C,Pass,86,4.3,2
+1SI24ME0180,Vikram Verma,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,49,100,C,Pass,86,4.3,2
+1SI24ME0180,Vikram Verma,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,31,100,F,Fail,86,4.3,2
+1SI24CS0181,Meera Kamble,B.E. Computer Science,1,MA101,Engineering Mathematics I,93,100,O,Pass,74,8.86,0
+1SI24CS0181,Meera Kamble,B.E. Computer Science,1,PH101,Engineering Physics,87,100,A+,Pass,74,8.86,0
+1SI24CS0181,Meera Kamble,B.E. Computer Science,1,CS101,Programming in C,85,100,A+,Pass,74,8.86,0
+1SI24CS0181,Meera Kamble,B.E. Computer Science,1,EE101,Basic Electrical Engineering,74,100,A,Pass,74,8.86,0
+1SI24CS0181,Meera Kamble,B.E. Computer Science,1,HS101,Technical Communication,84,100,A+,Pass,74,8.86,0
+1SI24EC0182,Karthik Sharma,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,76,100,A,Pass,89,7.28,0
+1SI24EC0182,Karthik Sharma,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,75,100,A,Pass,89,7.28,0
+1SI24EC0182,Karthik Sharma,B.E. Electronics & Comm.,2,CS201,Data Structures,70,100,A,Pass,89,7.28,0
+1SI24EC0182,Karthik Sharma,B.E. Electronics & Comm.,2,EC201,Digital Electronics,67,100,B+,Pass,89,7.28,0
+1SI24EC0182,Karthik Sharma,B.E. Electronics & Comm.,2,HS201,Environmental Studies,56,100,B,Pass,89,7.28,0
+1SI24IS0183,Ananya Hegde,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,56,100,B,Pass,86,5.5,0
+1SI24IS0183,Ananya Hegde,B.E. Information Science,3,CS302,Computer Organization,44,100,C,Pass,86,5.5,0
+1SI24IS0183,Ananya Hegde,B.E. Information Science,3,CS303,Database Management Systems,51,100,B,Pass,86,5.5,0
+1SI24IS0183,Ananya Hegde,B.E. Information Science,3,MA301,Discrete Mathematics,54,100,B,Pass,86,5.5,0
+1SI24IS0183,Ananya Hegde,B.E. Information Science,3,CS304,Object Oriented Programming,50,100,B,Pass,86,5.5,0
+1SI24ME0184,Rohan Chatterjee,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,38,100,F,Fail,78,3.76,4
+1SI24ME0184,Rohan Chatterjee,B.E. Mechanical Engg.,1,PH101,Engineering Physics,40,100,C,Pass,78,3.76,4
+1SI24ME0184,Rohan Chatterjee,B.E. Mechanical Engg.,1,CS101,Programming in C,25,100,F,Fail,78,3.76,4
+1SI24ME0184,Rohan Chatterjee,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,32,100,F,Fail,78,3.76,4
+1SI24ME0184,Rohan Chatterjee,B.E. Mechanical Engg.,1,HS101,Technical Communication,33,100,F,Fail,78,3.76,4
+1SI24CS0185,Divya Kulkarni,B.E. Computer Science,2,MA201,Engineering Mathematics II,74,100,A,Pass,91,8.42,0
+1SI24CS0185,Divya Kulkarni,B.E. Computer Science,2,CH201,Engineering Chemistry,82,100,A+,Pass,91,8.42,0
+1SI24CS0185,Divya Kulkarni,B.E. Computer Science,2,CS201,Data Structures,86,100,A+,Pass,91,8.42,0
+1SI24CS0185,Divya Kulkarni,B.E. Computer Science,2,EC201,Digital Electronics,72,100,A,Pass,91,8.42,0
+1SI24CS0185,Divya Kulkarni,B.E. Computer Science,2,HS201,Environmental Studies,87,100,A+,Pass,91,8.42,0
+1SI24EC0186,Siddharth Shetty,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,57,100,B,Pass,79,6.84,0
+1SI24EC0186,Siddharth Shetty,B.E. Electronics & Comm.,3,CS302,Computer Organization,71,100,A,Pass,79,6.84,0
+1SI24EC0186,Siddharth Shetty,B.E. Electronics & Comm.,3,CS303,Database Management Systems,68,100,B+,Pass,79,6.84,0
+1SI24EC0186,Siddharth Shetty,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,63,100,B+,Pass,79,6.84,0
+1SI24EC0186,Siddharth Shetty,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,63,100,B+,Pass,79,6.84,0
+1SI24IS0187,Neha Rao,B.E. Information Science,1,MA101,Engineering Mathematics I,61,100,B+,Pass,96,6.04,0
+1SI24IS0187,Neha Rao,B.E. Information Science,1,PH101,Engineering Physics,48,100,C,Pass,96,6.04,0
+1SI24IS0187,Neha Rao,B.E. Information Science,1,CS101,Programming in C,60,100,B+,Pass,96,6.04,0
+1SI24IS0187,Neha Rao,B.E. Information Science,1,EE101,Basic Electrical Engineering,60,100,B+,Pass,96,6.04,0
+1SI24IS0187,Neha Rao,B.E. Information Science,1,HS101,Technical Communication,53,100,B,Pass,96,6.04,0
+1SI24ME0188,Aditya Patel,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,37,100,F,Fail,72,4.44,2
+1SI24ME0188,Aditya Patel,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,46,100,C,Pass,72,4.44,2
+1SI24ME0188,Aditya Patel,B.E. Mechanical Engg.,2,CS201,Data Structures,27,100,F,Fail,72,4.44,2
+1SI24ME0188,Aditya Patel,B.E. Mechanical Engg.,2,EC201,Digital Electronics,48,100,C,Pass,72,4.44,2
+1SI24ME0188,Aditya Patel,B.E. Mechanical Engg.,2,HS201,Environmental Studies,44,100,C,Pass,72,4.44,2
+1SI24CS0189,Priya Das,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,92,100,O,Pass,88,8.98,0
+1SI24CS0189,Priya Das,B.E. Computer Science,3,CS302,Computer Organization,91,100,O,Pass,88,8.98,0
+1SI24CS0189,Priya Das,B.E. Computer Science,3,CS303,Database Management Systems,93,100,O,Pass,88,8.98,0
+1SI24CS0189,Priya Das,B.E. Computer Science,3,MA301,Discrete Mathematics,79,100,A,Pass,88,8.98,0
+1SI24CS0189,Priya Das,B.E. Computer Science,3,CS304,Object Oriented Programming,74,100,A,Pass,88,8.98,0
+1SI24EC0190,Nikhil Nair,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,58,100,B,Pass,95,7.3,0
+1SI24EC0190,Nikhil Nair,B.E. Electronics & Comm.,1,PH101,Engineering Physics,62,100,B+,Pass,95,7.3,0
+1SI24EC0190,Nikhil Nair,B.E. Electronics & Comm.,1,CS101,Programming in C,74,100,A,Pass,95,7.3,0
+1SI24EC0190,Nikhil Nair,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,75,100,A,Pass,95,7.3,0
+1SI24EC0190,Nikhil Nair,B.E. Electronics & Comm.,1,HS101,Technical Communication,76,100,A,Pass,95,7.3,0
+1SI24IS0191,Sneha Joshi,B.E. Information Science,2,MA201,Engineering Mathematics II,46,100,C,Pass,80,5.42,0
+1SI24IS0191,Sneha Joshi,B.E. Information Science,2,CH201,Engineering Chemistry,60,100,B+,Pass,80,5.42,0
+1SI24IS0191,Sneha Joshi,B.E. Information Science,2,CS201,Data Structures,49,100,C,Pass,80,5.42,0
+1SI24IS0191,Sneha Joshi,B.E. Information Science,2,EC201,Digital Electronics,54,100,B,Pass,80,5.42,0
+1SI24IS0191,Sneha Joshi,B.E. Information Science,2,HS201,Environmental Studies,42,100,C,Pass,80,5.42,0
+1SI24ME0192,Rahul Pillai,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,26,100,F,Fail,65,3.94,3
+1SI24ME0192,Rahul Pillai,B.E. Mechanical Engg.,3,CS302,Computer Organization,26,100,F,Fail,65,3.94,3
+1SI24ME0192,Rahul Pillai,B.E. Mechanical Engg.,3,CS303,Database Management Systems,48,100,C,Pass,65,3.94,3
+1SI24ME0192,Rahul Pillai,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,46,100,C,Pass,65,3.94,3
+1SI24ME0192,Rahul Pillai,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,31,100,F,Fail,65,3.94,3
+1SI24CS0193,Kavya Sharma,B.E. Computer Science,1,MA101,Engineering Mathematics I,76,100,A,Pass,89,8.48,0
+1SI24CS0193,Kavya Sharma,B.E. Computer Science,1,PH101,Engineering Physics,91,100,O,Pass,89,8.48,0
+1SI24CS0193,Kavya Sharma,B.E. Computer Science,1,CS101,Programming in C,78,100,A,Pass,89,8.48,0
+1SI24CS0193,Kavya Sharma,B.E. Computer Science,1,EE101,Basic Electrical Engineering,73,100,A,Pass,89,8.48,0
+1SI24CS0193,Kavya Sharma,B.E. Computer Science,1,HS101,Technical Communication,86,100,A+,Pass,89,8.48,0
+1SI24EC0194,Arjun Bhat,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,56,100,B,Pass,86,7.14,0
+1SI24EC0194,Arjun Bhat,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,71,100,A,Pass,86,7.14,0
+1SI24EC0194,Arjun Bhat,B.E. Electronics & Comm.,2,CS201,Data Structures,78,100,A,Pass,86,7.14,0
+1SI24EC0194,Arjun Bhat,B.E. Electronics & Comm.,2,EC201,Digital Electronics,61,100,B+,Pass,86,7.14,0
+1SI24EC0194,Arjun Bhat,B.E. Electronics & Comm.,2,HS201,Environmental Studies,71,100,A,Pass,86,7.14,0
+1SI24IS0195,Pooja Agarwal,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,61,100,B+,Pass,74,5.46,0
+1SI24IS0195,Pooja Agarwal,B.E. Information Science,3,CS302,Computer Organization,52,100,B,Pass,74,5.46,0
+1SI24IS0195,Pooja Agarwal,B.E. Information Science,3,CS303,Database Management Systems,46,100,C,Pass,74,5.46,0
+1SI24IS0195,Pooja Agarwal,B.E. Information Science,3,MA301,Discrete Mathematics,51,100,B,Pass,74,5.46,0
+1SI24IS0195,Pooja Agarwal,B.E. Information Science,3,CS304,Object Oriented Programming,43,100,C,Pass,74,5.46,0
+1SI24ME0196,Varun Deshmukh,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,47,100,C,Pass,93,4.36,3
+1SI24ME0196,Varun Deshmukh,B.E. Mechanical Engg.,1,PH101,Engineering Physics,29,100,F,Fail,93,4.36,3
+1SI24ME0196,Varun Deshmukh,B.E. Mechanical Engg.,1,CS101,Programming in C,37,100,F,Fail,93,4.36,3
+1SI24ME0196,Varun Deshmukh,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,48,100,C,Pass,93,4.36,3
+1SI24ME0196,Varun Deshmukh,B.E. Mechanical Engg.,1,HS101,Technical Communication,37,100,F,Fail,93,4.36,3
+1SI24CS0197,Shreya Hegde,B.E. Computer Science,2,MA201,Engineering Mathematics II,75,100,A,Pass,83,8.76,0
+1SI24CS0197,Shreya Hegde,B.E. Computer Science,2,CH201,Engineering Chemistry,81,100,A+,Pass,83,8.76,0
+1SI24CS0197,Shreya Hegde,B.E. Computer Science,2,CS201,Data Structures,86,100,A+,Pass,83,8.76,0
+1SI24CS0197,Shreya Hegde,B.E. Computer Science,2,EC201,Digital Electronics,83,100,A+,Pass,83,8.76,0
+1SI24CS0197,Shreya Hegde,B.E. Computer Science,2,HS201,Environmental Studies,93,100,O,Pass,83,8.76,0
+1SI24EC0198,Harsha Rao,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,64,100,B+,Pass,94,6.96,0
+1SI24EC0198,Harsha Rao,B.E. Electronics & Comm.,3,CS302,Computer Organization,78,100,A,Pass,94,6.96,0
+1SI24EC0198,Harsha Rao,B.E. Electronics & Comm.,3,CS303,Database Management Systems,63,100,B+,Pass,94,6.96,0
+1SI24EC0198,Harsha Rao,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,63,100,B+,Pass,94,6.96,0
+1SI24EC0198,Harsha Rao,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,60,100,B+,Pass,94,6.96,0
+1SI24IS0199,Nandini Reddy,B.E. Information Science,1,MA101,Engineering Mathematics I,58,100,B,Pass,80,5.66,0
+1SI24IS0199,Nandini Reddy,B.E. Information Science,1,PH101,Engineering Physics,51,100,B,Pass,80,5.66,0
+1SI24IS0199,Nandini Reddy,B.E. Information Science,1,CS101,Programming in C,51,100,B,Pass,80,5.66,0
+1SI24IS0199,Nandini Reddy,B.E. Information Science,1,EE101,Basic Electrical Engineering,48,100,C,Pass,80,5.66,0
+1SI24IS0199,Nandini Reddy,B.E. Information Science,1,HS101,Technical Communication,55,100,B,Pass,80,5.66,0
+1SI24ME0200,Pranav Gupta,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,34,100,F,Fail,90,3.56,5
+1SI24ME0200,Pranav Gupta,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,29,100,F,Fail,90,3.56,5
+1SI24ME0200,Pranav Gupta,B.E. Mechanical Engg.,2,CS201,Data Structures,33,100,F,Fail,90,3.56,5
+1SI24ME0200,Pranav Gupta,B.E. Mechanical Engg.,2,EC201,Digital Electronics,33,100,F,Fail,90,3.56,5
+1SI24ME0200,Pranav Gupta,B.E. Mechanical Engg.,2,HS201,Environmental Studies,29,100,F,Fail,90,3.56,5
+1SI24CS0201,Tanvi Menon,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,88,100,A+,Pass,93,8.38,0
+1SI24CS0201,Tanvi Menon,B.E. Computer Science,3,CS302,Computer Organization,86,100,A+,Pass,93,8.38,0
+1SI24CS0201,Tanvi Menon,B.E. Computer Science,3,CS303,Database Management Systems,72,100,A,Pass,93,8.38,0
+1SI24CS0201,Tanvi Menon,B.E. Computer Science,3,MA301,Discrete Mathematics,75,100,A,Pass,93,8.38,0
+1SI24CS0201,Tanvi Menon,B.E. Computer Science,3,CS304,Object Oriented Programming,78,100,A,Pass,93,8.38,0
+1SI24EC0202,Kiran Patel,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,61,100,B+,Pass,92,6.82,0
+1SI24EC0202,Kiran Patel,B.E. Electronics & Comm.,1,PH101,Engineering Physics,60,100,B+,Pass,92,6.82,0
+1SI24EC0202,Kiran Patel,B.E. Electronics & Comm.,1,CS101,Programming in C,64,100,B+,Pass,92,6.82,0
+1SI24EC0202,Kiran Patel,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,58,100,B,Pass,92,6.82,0
+1SI24EC0202,Kiran Patel,B.E. Electronics & Comm.,1,HS101,Technical Communication,78,100,A,Pass,92,6.82,0
+1SI24IS0203,Riya Pillai,B.E. Information Science,2,MA201,Engineering Mathematics II,45,100,C,Pass,76,6.16,0
+1SI24IS0203,Riya Pillai,B.E. Information Science,2,CH201,Engineering Chemistry,62,100,B+,Pass,76,6.16,0
+1SI24IS0203,Riya Pillai,B.E. Information Science,2,CS201,Data Structures,59,100,B,Pass,76,6.16,0
+1SI24IS0203,Riya Pillai,B.E. Information Science,2,EC201,Digital Electronics,58,100,B,Pass,76,6.16,0
+1SI24IS0203,Riya Pillai,B.E. Information Science,2,HS201,Environmental Studies,64,100,B+,Pass,76,6.16,0
+1SI24ME0204,Surya Iyer,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,42,100,C,Pass,81,3.64,4
+1SI24ME0204,Surya Iyer,B.E. Mechanical Engg.,3,CS302,Computer Organization,28,100,F,Fail,81,3.64,4
+1SI24ME0204,Surya Iyer,B.E. Mechanical Engg.,3,CS303,Database Management Systems,36,100,F,Fail,81,3.64,4
+1SI24ME0204,Surya Iyer,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,26,100,F,Fail,81,3.64,4
+1SI24ME0204,Surya Iyer,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,30,100,F,Fail,81,3.64,4
+1SI24CS0205,Lakshmi Verma,B.E. Computer Science,1,MA101,Engineering Mathematics I,84,100,A+,Pass,89,9.0,0
+1SI24CS0205,Lakshmi Verma,B.E. Computer Science,1,PH101,Engineering Physics,80,100,A+,Pass,89,9.0,0
+1SI24CS0205,Lakshmi Verma,B.E. Computer Science,1,CS101,Programming in C,88,100,A+,Pass,89,9.0,0
+1SI24CS0205,Lakshmi Verma,B.E. Computer Science,1,EE101,Basic Electrical Engineering,92,100,O,Pass,89,9.0,0
+1SI24CS0205,Lakshmi Verma,B.E. Computer Science,1,HS101,Technical Communication,86,100,A+,Pass,89,9.0,0
+1SI24EC0206,Tejas Kamble,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,54,100,B,Pass,88,6.64,0
+1SI24EC0206,Tejas Kamble,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,63,100,B+,Pass,88,6.64,0
+1SI24EC0206,Tejas Kamble,B.E. Electronics & Comm.,2,CS201,Data Structures,77,100,A,Pass,88,6.64,0
+1SI24EC0206,Tejas Kamble,B.E. Electronics & Comm.,2,EC201,Digital Electronics,56,100,B,Pass,88,6.64,0
+1SI24EC0206,Tejas Kamble,B.E. Electronics & Comm.,2,HS201,Environmental Studies,62,100,B+,Pass,88,6.64,0
+1SI24IS0207,Swathi Sharma,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,53,100,B,Pass,91,6.1,0
+1SI24IS0207,Swathi Sharma,B.E. Information Science,3,CS302,Computer Organization,50,100,B,Pass,91,6.1,0
+1SI24IS0207,Swathi Sharma,B.E. Information Science,3,CS303,Database Management Systems,60,100,B+,Pass,91,6.1,0
+1SI24IS0207,Swathi Sharma,B.E. Information Science,3,MA301,Discrete Mathematics,58,100,B,Pass,91,6.1,0
+1SI24IS0207,Swathi Sharma,B.E. Information Science,3,CS304,Object Oriented Programming,64,100,B+,Pass,91,6.1,0
+1SI24ME0208,Aarav Hegde,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,38,100,F,Fail,66,3.94,4
+1SI24ME0208,Aarav Hegde,B.E. Mechanical Engg.,1,PH101,Engineering Physics,34,100,F,Fail,66,3.94,4
+1SI24ME0208,Aarav Hegde,B.E. Mechanical Engg.,1,CS101,Programming in C,25,100,F,Fail,66,3.94,4
+1SI24ME0208,Aarav Hegde,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,33,100,F,Fail,66,3.94,4
+1SI24ME0208,Aarav Hegde,B.E. Mechanical Engg.,1,HS101,Technical Communication,47,100,C,Pass,66,3.94,4
+1SI24CS0209,Asha Chatterjee,B.E. Computer Science,2,MA201,Engineering Mathematics II,92,100,O,Pass,77,9.14,0
+1SI24CS0209,Asha Chatterjee,B.E. Computer Science,2,CH201,Engineering Chemistry,88,100,A+,Pass,77,9.14,0
+1SI24CS0209,Asha Chatterjee,B.E. Computer Science,2,CS201,Data Structures,87,100,A+,Pass,77,9.14,0
+1SI24CS0209,Asha Chatterjee,B.E. Computer Science,2,EC201,Digital Electronics,87,100,A+,Pass,77,9.14,0
+1SI24CS0209,Asha Chatterjee,B.E. Computer Science,2,HS201,Environmental Studies,83,100,A+,Pass,77,9.14,0
+1SI24EC0210,Vikram Kulkarni,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,75,100,A,Pass,87,6.92,0
+1SI24EC0210,Vikram Kulkarni,B.E. Electronics & Comm.,3,CS302,Computer Organization,70,100,A,Pass,87,6.92,0
+1SI24EC0210,Vikram Kulkarni,B.E. Electronics & Comm.,3,CS303,Database Management Systems,65,100,B+,Pass,87,6.92,0
+1SI24EC0210,Vikram Kulkarni,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,58,100,B,Pass,87,6.92,0
+1SI24EC0210,Vikram Kulkarni,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,58,100,B,Pass,87,6.92,0
+1SI24IS0211,Meera Shetty,B.E. Information Science,1,MA101,Engineering Mathematics I,46,100,C,Pass,89,5.8,0
+1SI24IS0211,Meera Shetty,B.E. Information Science,1,PH101,Engineering Physics,44,100,C,Pass,89,5.8,0
+1SI24IS0211,Meera Shetty,B.E. Information Science,1,CS101,Programming in C,63,100,B+,Pass,89,5.8,0
+1SI24IS0211,Meera Shetty,B.E. Information Science,1,EE101,Basic Electrical Engineering,62,100,B+,Pass,89,5.8,0
+1SI24IS0211,Meera Shetty,B.E. Information Science,1,HS101,Technical Communication,55,100,B,Pass,89,5.8,0
+1SI24ME0212,Karthik Rao,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,28,100,F,Fail,63,3.86,3
+1SI24ME0212,Karthik Rao,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,47,100,C,Pass,63,3.86,3
+1SI24ME0212,Karthik Rao,B.E. Mechanical Engg.,2,CS201,Data Structures,27,100,F,Fail,63,3.86,3
+1SI24ME0212,Karthik Rao,B.E. Mechanical Engg.,2,EC201,Digital Electronics,45,100,C,Pass,63,3.86,3
+1SI24ME0212,Karthik Rao,B.E. Mechanical Engg.,2,HS201,Environmental Studies,26,100,F,Fail,63,3.86,3
+1SI24CS0213,Ananya Patel,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,85,100,A+,Pass,81,8.54,0
+1SI24CS0213,Ananya Patel,B.E. Computer Science,3,CS302,Computer Organization,75,100,A,Pass,81,8.54,0
+1SI24CS0213,Ananya Patel,B.E. Computer Science,3,CS303,Database Management Systems,74,100,A,Pass,81,8.54,0
+1SI24CS0213,Ananya Patel,B.E. Computer Science,3,MA301,Discrete Mathematics,93,100,O,Pass,81,8.54,0
+1SI24CS0213,Ananya Patel,B.E. Computer Science,3,CS304,Object Oriented Programming,80,100,A+,Pass,81,8.54,0
+1SI24EC0214,Rohan Das,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,75,100,A,Pass,88,7.2,0
+1SI24EC0214,Rohan Das,B.E. Electronics & Comm.,1,PH101,Engineering Physics,62,100,B+,Pass,88,7.2,0
+1SI24EC0214,Rohan Das,B.E. Electronics & Comm.,1,CS101,Programming in C,57,100,B,Pass,88,7.2,0
+1SI24EC0214,Rohan Das,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,69,100,B+,Pass,88,7.2,0
+1SI24EC0214,Rohan Das,B.E. Electronics & Comm.,1,HS101,Technical Communication,77,100,A,Pass,88,7.2,0
+1SI24IS0215,Divya Nair,B.E. Information Science,2,MA201,Engineering Mathematics II,53,100,B,Pass,92,5.3,0
+1SI24IS0215,Divya Nair,B.E. Information Science,2,CH201,Engineering Chemistry,56,100,B,Pass,92,5.3,0
+1SI24IS0215,Divya Nair,B.E. Information Science,2,CS201,Data Structures,40,100,C,Pass,92,5.3,0
+1SI24IS0215,Divya Nair,B.E. Information Science,2,EC201,Digital Electronics,47,100,C,Pass,92,5.3,0
+1SI24IS0215,Divya Nair,B.E. Information Science,2,HS201,Environmental Studies,49,100,C,Pass,92,5.3,0
+1SI24ME0216,Siddharth Joshi,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,29,100,F,Fail,89,3.98,3
+1SI24ME0216,Siddharth Joshi,B.E. Mechanical Engg.,3,CS302,Computer Organization,32,100,F,Fail,89,3.98,3
+1SI24ME0216,Siddharth Joshi,B.E. Mechanical Engg.,3,CS303,Database Management Systems,28,100,F,Fail,89,3.98,3
+1SI24ME0216,Siddharth Joshi,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,46,100,C,Pass,89,3.98,3
+1SI24ME0216,Siddharth Joshi,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,44,100,C,Pass,89,3.98,3
+1SI24CS0217,Neha Pillai,B.E. Computer Science,1,MA101,Engineering Mathematics I,80,100,A+,Pass,85,8.78,0
+1SI24CS0217,Neha Pillai,B.E. Computer Science,1,PH101,Engineering Physics,94,100,O,Pass,85,8.78,0
+1SI24CS0217,Neha Pillai,B.E. Computer Science,1,CS101,Programming in C,75,100,A,Pass,85,8.78,0
+1SI24CS0217,Neha Pillai,B.E. Computer Science,1,EE101,Basic Electrical Engineering,92,100,O,Pass,85,8.78,0
+1SI24CS0217,Neha Pillai,B.E. Computer Science,1,HS101,Technical Communication,78,100,A,Pass,85,8.78,0
+1SI24EC0218,Aditya Sharma,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,62,100,B+,Pass,74,7.06,0
+1SI24EC0218,Aditya Sharma,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,66,100,B+,Pass,74,7.06,0
+1SI24EC0218,Aditya Sharma,B.E. Electronics & Comm.,2,CS201,Data Structures,76,100,A,Pass,74,7.06,0
+1SI24EC0218,Aditya Sharma,B.E. Electronics & Comm.,2,EC201,Digital Electronics,57,100,B,Pass,74,7.06,0
+1SI24EC0218,Aditya Sharma,B.E. Electronics & Comm.,2,HS201,Environmental Studies,72,100,A,Pass,74,7.06,0
+1SI24IS0219,Priya Bhat,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,45,100,C,Pass,88,5.44,0
+1SI24IS0219,Priya Bhat,B.E. Information Science,3,CS302,Computer Organization,64,100,B+,Pass,88,5.44,0
+1SI24IS0219,Priya Bhat,B.E. Information Science,3,CS303,Database Management Systems,52,100,B,Pass,88,5.44,0
+1SI24IS0219,Priya Bhat,B.E. Information Science,3,MA301,Discrete Mathematics,45,100,C,Pass,88,5.44,0
+1SI24IS0219,Priya Bhat,B.E. Information Science,3,CS304,Object Oriented Programming,46,100,C,Pass,88,5.44,0
+1SI24ME0220,Nikhil Agarwal,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,33,100,F,Fail,58,3.76,4
+1SI24ME0220,Nikhil Agarwal,B.E. Mechanical Engg.,1,PH101,Engineering Physics,42,100,C,Pass,58,3.76,4
+1SI24ME0220,Nikhil Agarwal,B.E. Mechanical Engg.,1,CS101,Programming in C,36,100,F,Fail,58,3.76,4
+1SI24ME0220,Nikhil Agarwal,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,27,100,F,Fail,58,3.76,4
+1SI24ME0220,Nikhil Agarwal,B.E. Mechanical Engg.,1,HS101,Technical Communication,30,100,F,Fail,58,3.76,4
+1SI24CS0221,Sneha Deshmukh,B.E. Computer Science,2,MA201,Engineering Mathematics II,88,100,A+,Pass,89,8.26,0
+1SI24CS0221,Sneha Deshmukh,B.E. Computer Science,2,CH201,Engineering Chemistry,74,100,A,Pass,89,8.26,0
+1SI24CS0221,Sneha Deshmukh,B.E. Computer Science,2,CS201,Data Structures,70,100,A,Pass,89,8.26,0
+1SI24CS0221,Sneha Deshmukh,B.E. Computer Science,2,EC201,Digital Electronics,76,100,A,Pass,89,8.26,0
+1SI24CS0221,Sneha Deshmukh,B.E. Computer Science,2,HS201,Environmental Studies,85,100,A+,Pass,89,8.26,0
+1SI24EC0222,Rahul Hegde,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,54,100,B,Pass,95,6.86,0
+1SI24EC0222,Rahul Hegde,B.E. Electronics & Comm.,3,CS302,Computer Organization,70,100,A,Pass,95,6.86,0
+1SI24EC0222,Rahul Hegde,B.E. Electronics & Comm.,3,CS303,Database Management Systems,63,100,B+,Pass,95,6.86,0
+1SI24EC0222,Rahul Hegde,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,74,100,A,Pass,95,6.86,0
+1SI24EC0222,Rahul Hegde,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,62,100,B+,Pass,95,6.86,0
+1SI24IS0223,Kavya Rao,B.E. Information Science,1,MA101,Engineering Mathematics I,48,100,C,Pass,90,5.0,0
+1SI24IS0223,Kavya Rao,B.E. Information Science,1,PH101,Engineering Physics,47,100,C,Pass,90,5.0,0
+1SI24IS0223,Kavya Rao,B.E. Information Science,1,CS101,Programming in C,49,100,C,Pass,90,5.0,0
+1SI24IS0223,Kavya Rao,B.E. Information Science,1,EE101,Basic Electrical Engineering,41,100,C,Pass,90,5.0,0
+1SI24IS0223,Kavya Rao,B.E. Information Science,1,HS101,Technical Communication,45,100,C,Pass,90,5.0,0
+1SI24ME0224,Arjun Reddy,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,27,100,F,Fail,72,3.52,4
+1SI24ME0224,Arjun Reddy,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,28,100,F,Fail,72,3.52,4
+1SI24ME0224,Arjun Reddy,B.E. Mechanical Engg.,2,CS201,Data Structures,34,100,F,Fail,72,3.52,4
+1SI24ME0224,Arjun Reddy,B.E. Mechanical Engg.,2,EC201,Digital Electronics,41,100,C,Pass,72,3.52,4
+1SI24ME0224,Arjun Reddy,B.E. Mechanical Engg.,2,HS201,Environmental Studies,26,100,F,Fail,72,3.52,4
+1SI24CS0225,Pooja Gupta,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,71,100,A,Pass,80,8.22,0
+1SI24CS0225,Pooja Gupta,B.E. Computer Science,3,CS302,Computer Organization,79,100,A,Pass,80,8.22,0
+1SI24CS0225,Pooja Gupta,B.E. Computer Science,3,CS303,Database Management Systems,85,100,A+,Pass,80,8.22,0
+1SI24CS0225,Pooja Gupta,B.E. Computer Science,3,MA301,Discrete Mathematics,70,100,A,Pass,80,8.22,0
+1SI24CS0225,Pooja Gupta,B.E. Computer Science,3,CS304,Object Oriented Programming,86,100,A+,Pass,80,8.22,0
+1SI24EC0226,Varun Menon,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,77,100,A,Pass,77,7.3,0
+1SI24EC0226,Varun Menon,B.E. Electronics & Comm.,1,PH101,Engineering Physics,68,100,B+,Pass,77,7.3,0
+1SI24EC0226,Varun Menon,B.E. Electronics & Comm.,1,CS101,Programming in C,74,100,A,Pass,77,7.3,0
+1SI24EC0226,Varun Menon,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,63,100,B+,Pass,77,7.3,0
+1SI24EC0226,Varun Menon,B.E. Electronics & Comm.,1,HS101,Technical Communication,63,100,B+,Pass,77,7.3,0
+1SI24IS0227,Shreya Patel,B.E. Information Science,2,MA201,Engineering Mathematics II,40,100,C,Pass,94,5.54,0
+1SI24IS0227,Shreya Patel,B.E. Information Science,2,CH201,Engineering Chemistry,59,100,B,Pass,94,5.54,0
+1SI24IS0227,Shreya Patel,B.E. Information Science,2,CS201,Data Structures,47,100,C,Pass,94,5.54,0
+1SI24IS0227,Shreya Patel,B.E. Information Science,2,EC201,Digital Electronics,62,100,B+,Pass,94,5.54,0
+1SI24IS0227,Shreya Patel,B.E. Information Science,2,HS201,Environmental Studies,49,100,C,Pass,94,5.54,0
+1SI24ME0228,Harsha Pillai,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,31,100,F,Fail,90,4.02,3
+1SI24ME0228,Harsha Pillai,B.E. Mechanical Engg.,3,CS302,Computer Organization,48,100,C,Pass,90,4.02,3
+1SI24ME0228,Harsha Pillai,B.E. Mechanical Engg.,3,CS303,Database Management Systems,27,100,F,Fail,90,4.02,3
+1SI24ME0228,Harsha Pillai,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,40,100,C,Pass,90,4.02,3
+1SI24ME0228,Harsha Pillai,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,35,100,F,Fail,90,4.02,3
+1SI24CS0229,Nandini Iyer,B.E. Computer Science,1,MA101,Engineering Mathematics I,84,100,A+,Pass,92,8.58,0
+1SI24CS0229,Nandini Iyer,B.E. Computer Science,1,PH101,Engineering Physics,75,100,A,Pass,92,8.58,0
+1SI24CS0229,Nandini Iyer,B.E. Computer Science,1,CS101,Programming in C,84,100,A+,Pass,92,8.58,0
+1SI24CS0229,Nandini Iyer,B.E. Computer Science,1,EE101,Basic Electrical Engineering,90,100,O,Pass,92,8.58,0
+1SI24CS0229,Nandini Iyer,B.E. Computer Science,1,HS101,Technical Communication,76,100,A,Pass,92,8.58,0
+1SI24EC0230,Pranav Verma,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,57,100,B,Pass,85,6.88,0
+1SI24EC0230,Pranav Verma,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,62,100,B+,Pass,85,6.88,0
+1SI24EC0230,Pranav Verma,B.E. Electronics & Comm.,2,CS201,Data Structures,68,100,B+,Pass,85,6.88,0
+1SI24EC0230,Pranav Verma,B.E. Electronics & Comm.,2,EC201,Digital Electronics,64,100,B+,Pass,85,6.88,0
+1SI24EC0230,Pranav Verma,B.E. Electronics & Comm.,2,HS201,Environmental Studies,73,100,A,Pass,85,6.88,0
+1SI24IS0231,Tanvi Kamble,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,41,100,C,Pass,90,5.2,0
+1SI24IS0231,Tanvi Kamble,B.E. Information Science,3,CS302,Computer Organization,52,100,B,Pass,90,5.2,0
+1SI24IS0231,Tanvi Kamble,B.E. Information Science,3,CS303,Database Management Systems,45,100,C,Pass,90,5.2,0
+1SI24IS0231,Tanvi Kamble,B.E. Information Science,3,MA301,Discrete Mathematics,52,100,B,Pass,90,5.2,0
+1SI24IS0231,Tanvi Kamble,B.E. Information Science,3,CS304,Object Oriented Programming,50,100,B,Pass,90,5.2,0
+1SI24ME0232,Kiran Sharma,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,38,100,F,Fail,88,4.18,4
+1SI24ME0232,Kiran Sharma,B.E. Mechanical Engg.,1,PH101,Engineering Physics,45,100,C,Pass,88,4.18,4
+1SI24ME0232,Kiran Sharma,B.E. Mechanical Engg.,1,CS101,Programming in C,38,100,F,Fail,88,4.18,4
+1SI24ME0232,Kiran Sharma,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,32,100,F,Fail,88,4.18,4
+1SI24ME0232,Kiran Sharma,B.E. Mechanical Engg.,1,HS101,Technical Communication,36,100,F,Fail,88,4.18,4
+1SI24CS0233,Riya Hegde,B.E. Computer Science,2,MA201,Engineering Mathematics II,83,100,A+,Pass,82,8.8,0
+1SI24CS0233,Riya Hegde,B.E. Computer Science,2,CH201,Engineering Chemistry,77,100,A,Pass,82,8.8,0
+1SI24CS0233,Riya Hegde,B.E. Computer Science,2,CS201,Data Structures,90,100,O,Pass,82,8.8,0
+1SI24CS0233,Riya Hegde,B.E. Computer Science,2,EC201,Digital Electronics,81,100,A+,Pass,82,8.8,0
+1SI24CS0233,Riya Hegde,B.E. Computer Science,2,HS201,Environmental Studies,89,100,A+,Pass,82,8.8,0
+1SI24EC0234,Surya Chatterjee,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,59,100,B,Pass,95,6.88,0
+1SI24EC0234,Surya Chatterjee,B.E. Electronics & Comm.,3,CS302,Computer Organization,71,100,A,Pass,95,6.88,0
+1SI24EC0234,Surya Chatterjee,B.E. Electronics & Comm.,3,CS303,Database Management Systems,63,100,B+,Pass,95,6.88,0
+1SI24EC0234,Surya Chatterjee,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,77,100,A,Pass,95,6.88,0
+1SI24EC0234,Surya Chatterjee,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,54,100,B,Pass,95,6.88,0
+1SI24IS0235,Lakshmi Kulkarni,B.E. Information Science,1,MA101,Engineering Mathematics I,42,100,C,Pass,90,4.54,0
+1SI24IS0235,Lakshmi Kulkarni,B.E. Information Science,1,PH101,Engineering Physics,42,100,C,Pass,90,4.54,0
+1SI24IS0235,Lakshmi Kulkarni,B.E. Information Science,1,CS101,Programming in C,41,100,C,Pass,90,4.54,0
+1SI24IS0235,Lakshmi Kulkarni,B.E. Information Science,1,EE101,Basic Electrical Engineering,41,100,C,Pass,90,4.54,0
+1SI24IS0235,Lakshmi Kulkarni,B.E. Information Science,1,HS101,Technical Communication,41,100,C,Pass,90,4.54,0
+1SI24ME0236,Tejas Shetty,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,41,100,C,Pass,80,4.26,2
+1SI24ME0236,Tejas Shetty,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,41,100,C,Pass,80,4.26,2
+1SI24ME0236,Tejas Shetty,B.E. Mechanical Engg.,2,CS201,Data Structures,40,100,C,Pass,80,4.26,2
+1SI24ME0236,Tejas Shetty,B.E. Mechanical Engg.,2,EC201,Digital Electronics,33,100,F,Fail,80,4.26,2
+1SI24ME0236,Tejas Shetty,B.E. Mechanical Engg.,2,HS201,Environmental Studies,38,100,F,Fail,80,4.26,2
+1SI24CS0237,Swathi Rao,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,85,100,A+,Pass,75,8.58,0
+1SI24CS0237,Swathi Rao,B.E. Computer Science,3,CS302,Computer Organization,84,100,A+,Pass,75,8.58,0
+1SI24CS0237,Swathi Rao,B.E. Computer Science,3,CS303,Database Management Systems,80,100,A+,Pass,75,8.58,0
+1SI24CS0237,Swathi Rao,B.E. Computer Science,3,MA301,Discrete Mathematics,89,100,A+,Pass,75,8.58,0
+1SI24CS0237,Swathi Rao,B.E. Computer Science,3,CS304,Object Oriented Programming,71,100,A,Pass,75,8.58,0
+1SI24EC0238,Aarav Patel,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,67,100,B+,Pass,75,7.26,0
+1SI24EC0238,Aarav Patel,B.E. Electronics & Comm.,1,PH101,Engineering Physics,78,100,A,Pass,75,7.26,0
+1SI24EC0238,Aarav Patel,B.E. Electronics & Comm.,1,CS101,Programming in C,55,100,B,Pass,75,7.26,0
+1SI24EC0238,Aarav Patel,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,74,100,A,Pass,75,7.26,0
+1SI24EC0238,Aarav Patel,B.E. Electronics & Comm.,1,HS101,Technical Communication,69,100,B+,Pass,75,7.26,0
+1SI24IS0239,Asha Das,B.E. Information Science,2,MA201,Engineering Mathematics II,58,100,B,Pass,91,5.74,0
+1SI24IS0239,Asha Das,B.E. Information Science,2,CH201,Engineering Chemistry,54,100,B,Pass,91,5.74,0
+1SI24IS0239,Asha Das,B.E. Information Science,2,CS201,Data Structures,62,100,B+,Pass,91,5.74,0
+1SI24IS0239,Asha Das,B.E. Information Science,2,EC201,Digital Electronics,51,100,B,Pass,91,5.74,0
+1SI24IS0239,Asha Das,B.E. Information Science,2,HS201,Environmental Studies,42,100,C,Pass,91,5.74,0
+1SI24ME0240,Vikram Nair,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,36,100,F,Fail,95,4.34,3
+1SI24ME0240,Vikram Nair,B.E. Mechanical Engg.,3,CS302,Computer Organization,48,100,C,Pass,95,4.34,3
+1SI24ME0240,Vikram Nair,B.E. Mechanical Engg.,3,CS303,Database Management Systems,46,100,C,Pass,95,4.34,3
+1SI24ME0240,Vikram Nair,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,28,100,F,Fail,95,4.34,3
+1SI24ME0240,Vikram Nair,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,39,100,F,Fail,95,4.34,3
+1SI24CS0241,Meera Joshi,B.E. Computer Science,1,MA101,Engineering Mathematics I,84,100,A+,Pass,77,9.04,0
+1SI24CS0241,Meera Joshi,B.E. Computer Science,1,PH101,Engineering Physics,76,100,A,Pass,77,9.04,0
+1SI24CS0241,Meera Joshi,B.E. Computer Science,1,CS101,Programming in C,89,100,A+,Pass,77,9.04,0
+1SI24CS0241,Meera Joshi,B.E. Computer Science,1,EE101,Basic Electrical Engineering,92,100,O,Pass,77,9.04,0
+1SI24CS0241,Meera Joshi,B.E. Computer Science,1,HS101,Technical Communication,91,100,O,Pass,77,9.04,0
+1SI24EC0242,Karthik Pillai,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,54,100,B,Pass,91,6.54,0
+1SI24EC0242,Karthik Pillai,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,60,100,B+,Pass,91,6.54,0
+1SI24EC0242,Karthik Pillai,B.E. Electronics & Comm.,2,CS201,Data Structures,66,100,B+,Pass,91,6.54,0
+1SI24EC0242,Karthik Pillai,B.E. Electronics & Comm.,2,EC201,Digital Electronics,66,100,B+,Pass,91,6.54,0
+1SI24EC0242,Karthik Pillai,B.E. Electronics & Comm.,2,HS201,Environmental Studies,61,100,B+,Pass,91,6.54,0
+1SI24IS0243,Ananya Sharma,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,56,100,B,Pass,88,5.94,0
+1SI24IS0243,Ananya Sharma,B.E. Information Science,3,CS302,Computer Organization,60,100,B+,Pass,88,5.94,0
+1SI24IS0243,Ananya Sharma,B.E. Information Science,3,CS303,Database Management Systems,58,100,B,Pass,88,5.94,0
+1SI24IS0243,Ananya Sharma,B.E. Information Science,3,MA301,Discrete Mathematics,57,100,B,Pass,88,5.94,0
+1SI24IS0243,Ananya Sharma,B.E. Information Science,3,CS304,Object Oriented Programming,46,100,C,Pass,88,5.94,0
+1SI24ME0244,Rohan Bhat,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,29,100,F,Fail,66,3.78,4
+1SI24ME0244,Rohan Bhat,B.E. Mechanical Engg.,1,PH101,Engineering Physics,28,100,F,Fail,66,3.78,4
+1SI24ME0244,Rohan Bhat,B.E. Mechanical Engg.,1,CS101,Programming in C,34,100,F,Fail,66,3.78,4
+1SI24ME0244,Rohan Bhat,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,32,100,F,Fail,66,3.78,4
+1SI24ME0244,Rohan Bhat,B.E. Mechanical Engg.,1,HS101,Technical Communication,46,100,C,Pass,66,3.78,4
+1SI24CS0245,Divya Agarwal,B.E. Computer Science,2,MA201,Engineering Mathematics II,94,100,O,Pass,82,8.54,0
+1SI24CS0245,Divya Agarwal,B.E. Computer Science,2,CH201,Engineering Chemistry,86,100,A+,Pass,82,8.54,0
+1SI24CS0245,Divya Agarwal,B.E. Computer Science,2,CS201,Data Structures,72,100,A,Pass,82,8.54,0
+1SI24CS0245,Divya Agarwal,B.E. Computer Science,2,EC201,Digital Electronics,80,100,A+,Pass,82,8.54,0
+1SI24CS0245,Divya Agarwal,B.E. Computer Science,2,HS201,Environmental Studies,75,100,A,Pass,82,8.54,0
+1SI24EC0246,Siddharth Deshmukh,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,64,100,B+,Pass,79,6.62,0
+1SI24EC0246,Siddharth Deshmukh,B.E. Electronics & Comm.,3,CS302,Computer Organization,64,100,B+,Pass,79,6.62,0
+1SI24EC0246,Siddharth Deshmukh,B.E. Electronics & Comm.,3,CS303,Database Management Systems,60,100,B+,Pass,79,6.62,0
+1SI24EC0246,Siddharth Deshmukh,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,60,100,B+,Pass,79,6.62,0
+1SI24EC0246,Siddharth Deshmukh,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,63,100,B+,Pass,79,6.62,0
+1SI24IS0247,Neha Hegde,B.E. Information Science,1,MA101,Engineering Mathematics I,50,100,B,Pass,87,5.8,0
+1SI24IS0247,Neha Hegde,B.E. Information Science,1,PH101,Engineering Physics,63,100,B+,Pass,87,5.8,0
+1SI24IS0247,Neha Hegde,B.E. Information Science,1,CS101,Programming in C,40,100,C,Pass,87,5.8,0
+1SI24IS0247,Neha Hegde,B.E. Information Science,1,EE101,Basic Electrical Engineering,59,100,B,Pass,87,5.8,0
+1SI24IS0247,Neha Hegde,B.E. Information Science,1,HS101,Technical Communication,58,100,B,Pass,87,5.8,0
+1SI24ME0248,Aditya Rao,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,37,100,F,Fail,97,4.16,3
+1SI24ME0248,Aditya Rao,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,41,100,C,Pass,97,4.16,3
+1SI24ME0248,Aditya Rao,B.E. Mechanical Engg.,2,CS201,Data Structures,44,100,C,Pass,97,4.16,3
+1SI24ME0248,Aditya Rao,B.E. Mechanical Engg.,2,EC201,Digital Electronics,34,100,F,Fail,97,4.16,3
+1SI24ME0248,Aditya Rao,B.E. Mechanical Engg.,2,HS201,Environmental Studies,32,100,F,Fail,97,4.16,3
+1SI24CS0249,Priya Reddy,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,86,100,A+,Pass,82,9.16,0
+1SI24CS0249,Priya Reddy,B.E. Computer Science,3,CS302,Computer Organization,89,100,A+,Pass,82,9.16,0
+1SI24CS0249,Priya Reddy,B.E. Computer Science,3,CS303,Database Management Systems,93,100,O,Pass,82,9.16,0
+1SI24CS0249,Priya Reddy,B.E. Computer Science,3,MA301,Discrete Mathematics,83,100,A+,Pass,82,9.16,0
+1SI24CS0249,Priya Reddy,B.E. Computer Science,3,CS304,Object Oriented Programming,87,100,A+,Pass,82,9.16,0
+1SI24EC0250,Nikhil Gupta,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,56,100,B,Pass,75,6.62,0
+1SI24EC0250,Nikhil Gupta,B.E. Electronics & Comm.,1,PH101,Engineering Physics,77,100,A,Pass,75,6.62,0
+1SI24EC0250,Nikhil Gupta,B.E. Electronics & Comm.,1,CS101,Programming in C,67,100,B+,Pass,75,6.62,0
+1SI24EC0250,Nikhil Gupta,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,57,100,B,Pass,75,6.62,0
+1SI24EC0250,Nikhil Gupta,B.E. Electronics & Comm.,1,HS101,Technical Communication,54,100,B,Pass,75,6.62,0
+1SI24IS0251,Sneha Menon,B.E. Information Science,2,MA201,Engineering Mathematics II,42,100,C,Pass,95,5.12,0
+1SI24IS0251,Sneha Menon,B.E. Information Science,2,CH201,Engineering Chemistry,50,100,B,Pass,95,5.12,0
+1SI24IS0251,Sneha Menon,B.E. Information Science,2,CS201,Data Structures,43,100,C,Pass,95,5.12,0
+1SI24IS0251,Sneha Menon,B.E. Information Science,2,EC201,Digital Electronics,46,100,C,Pass,95,5.12,0
+1SI24IS0251,Sneha Menon,B.E. Information Science,2,HS201,Environmental Studies,55,100,B,Pass,95,5.12,0
+1SI24ME0252,Rahul Patel,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,47,100,C,Pass,62,4.62,1
+1SI24ME0252,Rahul Patel,B.E. Mechanical Engg.,3,CS302,Computer Organization,25,100,F,Fail,62,4.62,1
+1SI24ME0252,Rahul Patel,B.E. Mechanical Engg.,3,CS303,Database Management Systems,42,100,C,Pass,62,4.62,1
+1SI24ME0252,Rahul Patel,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,49,100,C,Pass,62,4.62,1
+1SI24ME0252,Rahul Patel,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,48,100,C,Pass,62,4.62,1
+1SI24CS0253,Kavya Pillai,B.E. Computer Science,1,MA101,Engineering Mathematics I,86,100,A+,Pass,78,8.64,0
+1SI24CS0253,Kavya Pillai,B.E. Computer Science,1,PH101,Engineering Physics,78,100,A,Pass,78,8.64,0
+1SI24CS0253,Kavya Pillai,B.E. Computer Science,1,CS101,Programming in C,77,100,A,Pass,78,8.64,0
+1SI24CS0253,Kavya Pillai,B.E. Computer Science,1,EE101,Basic Electrical Engineering,90,100,O,Pass,78,8.64,0
+1SI24CS0253,Kavya Pillai,B.E. Computer Science,1,HS101,Technical Communication,81,100,A+,Pass,78,8.64,0
+1SI24EC0254,Arjun Iyer,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,78,100,A,Pass,83,7.66,0
+1SI24EC0254,Arjun Iyer,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,66,100,B+,Pass,83,7.66,0
+1SI24EC0254,Arjun Iyer,B.E. Electronics & Comm.,2,CS201,Data Structures,78,100,A,Pass,83,7.66,0
+1SI24EC0254,Arjun Iyer,B.E. Electronics & Comm.,2,EC201,Digital Electronics,73,100,A,Pass,83,7.66,0
+1SI24EC0254,Arjun Iyer,B.E. Electronics & Comm.,2,HS201,Environmental Studies,68,100,B+,Pass,83,7.66,0
+1SI24IS0255,Pooja Verma,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,46,100,C,Pass,77,5.52,0
+1SI24IS0255,Pooja Verma,B.E. Information Science,3,CS302,Computer Organization,45,100,C,Pass,77,5.52,0
+1SI24IS0255,Pooja Verma,B.E. Information Science,3,CS303,Database Management Systems,63,100,B+,Pass,77,5.52,0
+1SI24IS0255,Pooja Verma,B.E. Information Science,3,MA301,Discrete Mathematics,46,100,C,Pass,77,5.52,0
+1SI24IS0255,Pooja Verma,B.E. Information Science,3,CS304,Object Oriented Programming,56,100,B,Pass,77,5.52,0
+1SI24ME0256,Varun Kamble,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,31,100,F,Fail,69,4.38,2
+1SI24ME0256,Varun Kamble,B.E. Mechanical Engg.,1,PH101,Engineering Physics,40,100,C,Pass,69,4.38,2
+1SI24ME0256,Varun Kamble,B.E. Mechanical Engg.,1,CS101,Programming in C,44,100,C,Pass,69,4.38,2
+1SI24ME0256,Varun Kamble,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,37,100,F,Fail,69,4.38,2
+1SI24ME0256,Varun Kamble,B.E. Mechanical Engg.,1,HS101,Technical Communication,47,100,C,Pass,69,4.38,2
+1SI24CS0257,Shreya Sharma,B.E. Computer Science,2,MA201,Engineering Mathematics II,71,100,A,Pass,78,8.2,0
+1SI24CS0257,Shreya Sharma,B.E. Computer Science,2,CH201,Engineering Chemistry,86,100,A+,Pass,78,8.2,0
+1SI24CS0257,Shreya Sharma,B.E. Computer Science,2,CS201,Data Structures,82,100,A+,Pass,78,8.2,0
+1SI24CS0257,Shreya Sharma,B.E. Computer Science,2,EC201,Digital Electronics,76,100,A,Pass,78,8.2,0
+1SI24CS0257,Shreya Sharma,B.E. Computer Science,2,HS201,Environmental Studies,75,100,A,Pass,78,8.2,0
+1SI24EC0258,Harsha Hegde,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,54,100,B,Pass,96,7.32,0
+1SI24EC0258,Harsha Hegde,B.E. Electronics & Comm.,3,CS302,Computer Organization,70,100,A,Pass,96,7.32,0
+1SI24EC0258,Harsha Hegde,B.E. Electronics & Comm.,3,CS303,Database Management Systems,75,100,A,Pass,96,7.32,0
+1SI24EC0258,Harsha Hegde,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,77,100,A,Pass,96,7.32,0
+1SI24EC0258,Harsha Hegde,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,70,100,A,Pass,96,7.32,0
+1SI24IS0259,Nandini Chatterjee,B.E. Information Science,1,MA101,Engineering Mathematics I,53,100,B,Pass,90,5.68,0
+1SI24IS0259,Nandini Chatterjee,B.E. Information Science,1,PH101,Engineering Physics,59,100,B,Pass,90,5.68,0
+1SI24IS0259,Nandini Chatterjee,B.E. Information Science,1,CS101,Programming in C,49,100,C,Pass,90,5.68,0
+1SI24IS0259,Nandini Chatterjee,B.E. Information Science,1,EE101,Basic Electrical Engineering,60,100,B+,Pass,90,5.68,0
+1SI24IS0259,Nandini Chatterjee,B.E. Information Science,1,HS101,Technical Communication,43,100,C,Pass,90,5.68,0
+1SI24ME0260,Pranav Kulkarni,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,34,100,F,Fail,65,3.92,4
+1SI24ME0260,Pranav Kulkarni,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,39,100,F,Fail,65,3.92,4
+1SI24ME0260,Pranav Kulkarni,B.E. Mechanical Engg.,2,CS201,Data Structures,34,100,F,Fail,65,3.92,4
+1SI24ME0260,Pranav Kulkarni,B.E. Mechanical Engg.,2,EC201,Digital Electronics,27,100,F,Fail,65,3.92,4
+1SI24ME0260,Pranav Kulkarni,B.E. Mechanical Engg.,2,HS201,Environmental Studies,42,100,C,Pass,65,3.92,4
+1SI24CS0261,Tanvi Shetty,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,83,100,A+,Pass,83,8.84,0
+1SI24CS0261,Tanvi Shetty,B.E. Computer Science,3,CS302,Computer Organization,87,100,A+,Pass,83,8.84,0
+1SI24CS0261,Tanvi Shetty,B.E. Computer Science,3,CS303,Database Management Systems,80,100,A+,Pass,83,8.84,0
+1SI24CS0261,Tanvi Shetty,B.E. Computer Science,3,MA301,Discrete Mathematics,83,100,A+,Pass,83,8.84,0
+1SI24CS0261,Tanvi Shetty,B.E. Computer Science,3,CS304,Object Oriented Programming,89,100,A+,Pass,83,8.84,0
+1SI24EC0262,Kiran Rao,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,76,100,A,Pass,91,7.2,0
+1SI24EC0262,Kiran Rao,B.E. Electronics & Comm.,1,PH101,Engineering Physics,59,100,B,Pass,91,7.2,0
+1SI24EC0262,Kiran Rao,B.E. Electronics & Comm.,1,CS101,Programming in C,69,100,B+,Pass,91,7.2,0
+1SI24EC0262,Kiran Rao,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,61,100,B+,Pass,91,7.2,0
+1SI24EC0262,Kiran Rao,B.E. Electronics & Comm.,1,HS101,Technical Communication,75,100,A,Pass,91,7.2,0
+1SI24IS0263,Riya Patel,B.E. Information Science,2,MA201,Engineering Mathematics II,61,100,B+,Pass,93,6.06,0
+1SI24IS0263,Riya Patel,B.E. Information Science,2,CH201,Engineering Chemistry,55,100,B,Pass,93,6.06,0
+1SI24IS0263,Riya Patel,B.E. Information Science,2,CS201,Data Structures,61,100,B+,Pass,93,6.06,0
+1SI24IS0263,Riya Patel,B.E. Information Science,2,EC201,Digital Electronics,43,100,C,Pass,93,6.06,0
+1SI24IS0263,Riya Patel,B.E. Information Science,2,HS201,Environmental Studies,63,100,B+,Pass,93,6.06,0
+1SI24ME0264,Surya Das,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,25,100,F,Fail,94,3.9,4
+1SI24ME0264,Surya Das,B.E. Mechanical Engg.,3,CS302,Computer Organization,36,100,F,Fail,94,3.9,4
+1SI24ME0264,Surya Das,B.E. Mechanical Engg.,3,CS303,Database Management Systems,40,100,C,Pass,94,3.9,4
+1SI24ME0264,Surya Das,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,36,100,F,Fail,94,3.9,4
+1SI24ME0264,Surya Das,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,38,100,F,Fail,94,3.9,4
+1SI24CS0265,Lakshmi Nair,B.E. Computer Science,1,MA101,Engineering Mathematics I,84,100,A+,Pass,88,9.02,0
+1SI24CS0265,Lakshmi Nair,B.E. Computer Science,1,PH101,Engineering Physics,86,100,A+,Pass,88,9.02,0
+1SI24CS0265,Lakshmi Nair,B.E. Computer Science,1,CS101,Programming in C,81,100,A+,Pass,88,9.02,0
+1SI24CS0265,Lakshmi Nair,B.E. Computer Science,1,EE101,Basic Electrical Engineering,91,100,O,Pass,88,9.02,0
+1SI24CS0265,Lakshmi Nair,B.E. Computer Science,1,HS101,Technical Communication,89,100,A+,Pass,88,9.02,0
+1SI24EC0266,Tejas Joshi,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,54,100,B,Pass,88,7.08,0
+1SI24EC0266,Tejas Joshi,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,74,100,A,Pass,88,7.08,0
+1SI24EC0266,Tejas Joshi,B.E. Electronics & Comm.,2,CS201,Data Structures,78,100,A,Pass,88,7.08,0
+1SI24EC0266,Tejas Joshi,B.E. Electronics & Comm.,2,EC201,Digital Electronics,72,100,A,Pass,88,7.08,0
+1SI24EC0266,Tejas Joshi,B.E. Electronics & Comm.,2,HS201,Environmental Studies,56,100,B,Pass,88,7.08,0
+1SI24IS0267,Swathi Pillai,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,50,100,B,Pass,94,5.54,0
+1SI24IS0267,Swathi Pillai,B.E. Information Science,3,CS302,Computer Organization,50,100,B,Pass,94,5.54,0
+1SI24IS0267,Swathi Pillai,B.E. Information Science,3,CS303,Database Management Systems,59,100,B,Pass,94,5.54,0
+1SI24IS0267,Swathi Pillai,B.E. Information Science,3,MA301,Discrete Mathematics,53,100,B,Pass,94,5.54,0
+1SI24IS0267,Swathi Pillai,B.E. Information Science,3,CS304,Object Oriented Programming,45,100,C,Pass,94,5.54,0
+1SI24ME0268,Aarav Sharma,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,45,100,C,Pass,93,4.5,1
+1SI24ME0268,Aarav Sharma,B.E. Mechanical Engg.,1,PH101,Engineering Physics,26,100,F,Fail,93,4.5,1
+1SI24ME0268,Aarav Sharma,B.E. Mechanical Engg.,1,CS101,Programming in C,40,100,C,Pass,93,4.5,1
+1SI24ME0268,Aarav Sharma,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,46,100,C,Pass,93,4.5,1
+1SI24ME0268,Aarav Sharma,B.E. Mechanical Engg.,1,HS101,Technical Communication,48,100,C,Pass,93,4.5,1
+1SI24CS0269,Asha Bhat,B.E. Computer Science,2,MA201,Engineering Mathematics II,82,100,A+,Pass,91,8.5,0
+1SI24CS0269,Asha Bhat,B.E. Computer Science,2,CH201,Engineering Chemistry,88,100,A+,Pass,91,8.5,0
+1SI24CS0269,Asha Bhat,B.E. Computer Science,2,CS201,Data Structures,72,100,A,Pass,91,8.5,0
+1SI24CS0269,Asha Bhat,B.E. Computer Science,2,EC201,Digital Electronics,79,100,A,Pass,91,8.5,0
+1SI24CS0269,Asha Bhat,B.E. Computer Science,2,HS201,Environmental Studies,84,100,A+,Pass,91,8.5,0
+1SI24EC0270,Vikram Agarwal,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,66,100,B+,Pass,77,6.9,0
+1SI24EC0270,Vikram Agarwal,B.E. Electronics & Comm.,3,CS302,Computer Organization,57,100,B,Pass,77,6.9,0
+1SI24EC0270,Vikram Agarwal,B.E. Electronics & Comm.,3,CS303,Database Management Systems,68,100,B+,Pass,77,6.9,0
+1SI24EC0270,Vikram Agarwal,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,60,100,B+,Pass,77,6.9,0
+1SI24EC0270,Vikram Agarwal,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,74,100,A,Pass,77,6.9,0
+1SI24IS0271,Meera Deshmukh,B.E. Information Science,1,MA101,Engineering Mathematics I,60,100,B+,Pass,74,5.62,0
+1SI24IS0271,Meera Deshmukh,B.E. Information Science,1,PH101,Engineering Physics,61,100,B+,Pass,74,5.62,0
+1SI24IS0271,Meera Deshmukh,B.E. Information Science,1,CS101,Programming in C,40,100,C,Pass,74,5.62,0
+1SI24IS0271,Meera Deshmukh,B.E. Information Science,1,EE101,Basic Electrical Engineering,57,100,B,Pass,74,5.62,0
+1SI24IS0271,Meera Deshmukh,B.E. Information Science,1,HS101,Technical Communication,43,100,C,Pass,74,5.62,0
+1SI24ME0272,Karthik Hegde,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,44,100,C,Pass,96,3.72,4
+1SI24ME0272,Karthik Hegde,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,34,100,F,Fail,96,3.72,4
+1SI24ME0272,Karthik Hegde,B.E. Mechanical Engg.,2,CS201,Data Structures,34,100,F,Fail,96,3.72,4
+1SI24ME0272,Karthik Hegde,B.E. Mechanical Engg.,2,EC201,Digital Electronics,25,100,F,Fail,96,3.72,4
+1SI24ME0272,Karthik Hegde,B.E. Mechanical Engg.,2,HS201,Environmental Studies,29,100,F,Fail,96,3.72,4
+1SI24CS0273,Ananya Rao,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,93,100,O,Pass,93,8.96,0
+1SI24CS0273,Ananya Rao,B.E. Computer Science,3,CS302,Computer Organization,92,100,O,Pass,93,8.96,0
+1SI24CS0273,Ananya Rao,B.E. Computer Science,3,CS303,Database Management Systems,77,100,A,Pass,93,8.96,0
+1SI24CS0273,Ananya Rao,B.E. Computer Science,3,MA301,Discrete Mathematics,86,100,A+,Pass,93,8.96,0
+1SI24CS0273,Ananya Rao,B.E. Computer Science,3,CS304,Object Oriented Programming,80,100,A+,Pass,93,8.96,0
+1SI24EC0274,Rohan Reddy,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,57,100,B,Pass,96,6.76,0
+1SI24EC0274,Rohan Reddy,B.E. Electronics & Comm.,1,PH101,Engineering Physics,67,100,B+,Pass,96,6.76,0
+1SI24EC0274,Rohan Reddy,B.E. Electronics & Comm.,1,CS101,Programming in C,61,100,B+,Pass,96,6.76,0
+1SI24EC0274,Rohan Reddy,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,72,100,A,Pass,96,6.76,0
+1SI24EC0274,Rohan Reddy,B.E. Electronics & Comm.,1,HS101,Technical Communication,61,100,B+,Pass,96,6.76,0
+1SI24IS0275,Divya Gupta,B.E. Information Science,2,MA201,Engineering Mathematics II,48,100,C,Pass,77,5.58,0
+1SI24IS0275,Divya Gupta,B.E. Information Science,2,CH201,Engineering Chemistry,64,100,B+,Pass,77,5.58,0
+1SI24IS0275,Divya Gupta,B.E. Information Science,2,CS201,Data Structures,61,100,B+,Pass,77,5.58,0
+1SI24IS0275,Divya Gupta,B.E. Information Science,2,EC201,Digital Electronics,43,100,C,Pass,77,5.58,0
+1SI24IS0275,Divya Gupta,B.E. Information Science,2,HS201,Environmental Studies,43,100,C,Pass,77,5.58,0
+1SI24ME0276,Siddharth Menon,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,47,100,C,Pass,78,4.52,2
+1SI24ME0276,Siddharth Menon,B.E. Mechanical Engg.,3,CS302,Computer Organization,38,100,F,Fail,78,4.52,2
+1SI24ME0276,Siddharth Menon,B.E. Mechanical Engg.,3,CS303,Database Management Systems,45,100,C,Pass,78,4.52,2
+1SI24ME0276,Siddharth Menon,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,35,100,F,Fail,78,4.52,2
+1SI24ME0276,Siddharth Menon,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,41,100,C,Pass,78,4.52,2
+1SI24CS0277,Neha Patel,B.E. Computer Science,1,MA101,Engineering Mathematics I,93,100,O,Pass,74,8.44,0
+1SI24CS0277,Neha Patel,B.E. Computer Science,1,PH101,Engineering Physics,71,100,A,Pass,74,8.44,0
+1SI24CS0277,Neha Patel,B.E. Computer Science,1,CS101,Programming in C,77,100,A,Pass,74,8.44,0
+1SI24CS0277,Neha Patel,B.E. Computer Science,1,EE101,Basic Electrical Engineering,84,100,A+,Pass,74,8.44,0
+1SI24CS0277,Neha Patel,B.E. Computer Science,1,HS101,Technical Communication,77,100,A,Pass,74,8.44,0
+1SI24EC0278,Aditya Pillai,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,60,100,B+,Pass,84,6.7,0
+1SI24EC0278,Aditya Pillai,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,57,100,B,Pass,84,6.7,0
+1SI24EC0278,Aditya Pillai,B.E. Electronics & Comm.,2,CS201,Data Structures,77,100,A,Pass,84,6.7,0
+1SI24EC0278,Aditya Pillai,B.E. Electronics & Comm.,2,EC201,Digital Electronics,62,100,B+,Pass,84,6.7,0
+1SI24EC0278,Aditya Pillai,B.E. Electronics & Comm.,2,HS201,Environmental Studies,59,100,B,Pass,84,6.7,0
+1SI24IS0279,Priya Iyer,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,53,100,B,Pass,81,6.08,0
+1SI24IS0279,Priya Iyer,B.E. Information Science,3,CS302,Computer Organization,64,100,B+,Pass,81,6.08,0
+1SI24IS0279,Priya Iyer,B.E. Information Science,3,CS303,Database Management Systems,60,100,B+,Pass,81,6.08,0
+1SI24IS0279,Priya Iyer,B.E. Information Science,3,MA301,Discrete Mathematics,60,100,B+,Pass,81,6.08,0
+1SI24IS0279,Priya Iyer,B.E. Information Science,3,CS304,Object Oriented Programming,47,100,C,Pass,81,6.08,0
+1SI24ME0280,Nikhil Verma,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,33,100,F,Fail,67,4.2,3
+1SI24ME0280,Nikhil Verma,B.E. Mechanical Engg.,1,PH101,Engineering Physics,40,100,C,Pass,67,4.2,3
+1SI24ME0280,Nikhil Verma,B.E. Mechanical Engg.,1,CS101,Programming in C,31,100,F,Fail,67,4.2,3
+1SI24ME0280,Nikhil Verma,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,39,100,F,Fail,67,4.2,3
+1SI24ME0280,Nikhil Verma,B.E. Mechanical Engg.,1,HS101,Technical Communication,47,100,C,Pass,67,4.2,3
+1SI24CS0281,Sneha Kamble,B.E. Computer Science,2,MA201,Engineering Mathematics II,79,100,A,Pass,90,8.32,0
+1SI24CS0281,Sneha Kamble,B.E. Computer Science,2,CH201,Engineering Chemistry,70,100,A,Pass,90,8.32,0
+1SI24CS0281,Sneha Kamble,B.E. Computer Science,2,CS201,Data Structures,89,100,A+,Pass,90,8.32,0
+1SI24CS0281,Sneha Kamble,B.E. Computer Science,2,EC201,Digital Electronics,73,100,A,Pass,90,8.32,0
+1SI24CS0281,Sneha Kamble,B.E. Computer Science,2,HS201,Environmental Studies,85,100,A+,Pass,90,8.32,0
+1SI24EC0282,Rahul Sharma,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,72,100,A,Pass,90,7.4,0
+1SI24EC0282,Rahul Sharma,B.E. Electronics & Comm.,3,CS302,Computer Organization,64,100,B+,Pass,90,7.4,0
+1SI24EC0282,Rahul Sharma,B.E. Electronics & Comm.,3,CS303,Database Management Systems,64,100,B+,Pass,90,7.4,0
+1SI24EC0282,Rahul Sharma,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,73,100,A,Pass,90,7.4,0
+1SI24EC0282,Rahul Sharma,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,77,100,A,Pass,90,7.4,0
+1SI24IS0283,Kavya Hegde,B.E. Information Science,1,MA101,Engineering Mathematics I,53,100,B,Pass,81,5.46,0
+1SI24IS0283,Kavya Hegde,B.E. Information Science,1,PH101,Engineering Physics,44,100,C,Pass,81,5.46,0
+1SI24IS0283,Kavya Hegde,B.E. Information Science,1,CS101,Programming in C,44,100,C,Pass,81,5.46,0
+1SI24IS0283,Kavya Hegde,B.E. Information Science,1,EE101,Basic Electrical Engineering,56,100,B,Pass,81,5.46,0
+1SI24IS0283,Kavya Hegde,B.E. Information Science,1,HS101,Technical Communication,56,100,B,Pass,81,5.46,0
+1SI24ME0284,Arjun Chatterjee,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,26,100,F,Fail,82,3.34,5
+1SI24ME0284,Arjun Chatterjee,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,34,100,F,Fail,82,3.34,5
+1SI24ME0284,Arjun Chatterjee,B.E. Mechanical Engg.,2,CS201,Data Structures,27,100,F,Fail,82,3.34,5
+1SI24ME0284,Arjun Chatterjee,B.E. Mechanical Engg.,2,EC201,Digital Electronics,25,100,F,Fail,82,3.34,5
+1SI24ME0284,Arjun Chatterjee,B.E. Mechanical Engg.,2,HS201,Environmental Studies,35,100,F,Fail,82,3.34,5
+1SI24CS0285,Pooja Kulkarni,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,80,100,A+,Pass,93,8.52,0
+1SI24CS0285,Pooja Kulkarni,B.E. Computer Science,3,CS302,Computer Organization,91,100,O,Pass,93,8.52,0
+1SI24CS0285,Pooja Kulkarni,B.E. Computer Science,3,CS303,Database Management Systems,79,100,A,Pass,93,8.52,0
+1SI24CS0285,Pooja Kulkarni,B.E. Computer Science,3,MA301,Discrete Mathematics,78,100,A,Pass,93,8.52,0
+1SI24CS0285,Pooja Kulkarni,B.E. Computer Science,3,CS304,Object Oriented Programming,78,100,A,Pass,93,8.52,0
+1SI24EC0286,Varun Shetty,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,58,100,B,Pass,90,7.56,0
+1SI24EC0286,Varun Shetty,B.E. Electronics & Comm.,1,PH101,Engineering Physics,78,100,A,Pass,90,7.56,0
+1SI24EC0286,Varun Shetty,B.E. Electronics & Comm.,1,CS101,Programming in C,75,100,A,Pass,90,7.56,0
+1SI24EC0286,Varun Shetty,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,76,100,A,Pass,90,7.56,0
+1SI24EC0286,Varun Shetty,B.E. Electronics & Comm.,1,HS101,Technical Communication,71,100,A,Pass,90,7.56,0
+1SI24IS0287,Shreya Rao,B.E. Information Science,2,MA201,Engineering Mathematics II,48,100,C,Pass,88,5.5,0
+1SI24IS0287,Shreya Rao,B.E. Information Science,2,CH201,Engineering Chemistry,57,100,B,Pass,88,5.5,0
+1SI24IS0287,Shreya Rao,B.E. Information Science,2,CS201,Data Structures,40,100,C,Pass,88,5.5,0
+1SI24IS0287,Shreya Rao,B.E. Information Science,2,EC201,Digital Electronics,53,100,B,Pass,88,5.5,0
+1SI24IS0287,Shreya Rao,B.E. Information Science,2,HS201,Environmental Studies,57,100,B,Pass,88,5.5,0
+1SI24ME0288,Harsha Patel,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,31,100,F,Fail,61,3.56,4
+1SI24ME0288,Harsha Patel,B.E. Mechanical Engg.,3,CS302,Computer Organization,29,100,F,Fail,61,3.56,4
+1SI24ME0288,Harsha Patel,B.E. Mechanical Engg.,3,CS303,Database Management Systems,25,100,F,Fail,61,3.56,4
+1SI24ME0288,Harsha Patel,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,41,100,C,Pass,61,3.56,4
+1SI24ME0288,Harsha Patel,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,32,100,F,Fail,61,3.56,4
+1SI24CS0289,Nandini Das,B.E. Computer Science,1,MA101,Engineering Mathematics I,88,100,A+,Pass,79,8.64,0
+1SI24CS0289,Nandini Das,B.E. Computer Science,1,PH101,Engineering Physics,80,100,A+,Pass,79,8.64,0
+1SI24CS0289,Nandini Das,B.E. Computer Science,1,CS101,Programming in C,87,100,A+,Pass,79,8.64,0
+1SI24CS0289,Nandini Das,B.E. Computer Science,1,EE101,Basic Electrical Engineering,81,100,A+,Pass,79,8.64,0
+1SI24CS0289,Nandini Das,B.E. Computer Science,1,HS101,Technical Communication,76,100,A,Pass,79,8.64,0
+1SI24EC0290,Pranav Nair,B.E. Electronics & Comm.,2,MA201,Engineering Mathematics II,65,100,B+,Pass,95,6.62,0
+1SI24EC0290,Pranav Nair,B.E. Electronics & Comm.,2,CH201,Engineering Chemistry,62,100,B+,Pass,95,6.62,0
+1SI24EC0290,Pranav Nair,B.E. Electronics & Comm.,2,CS201,Data Structures,71,100,A,Pass,95,6.62,0
+1SI24EC0290,Pranav Nair,B.E. Electronics & Comm.,2,EC201,Digital Electronics,58,100,B,Pass,95,6.62,0
+1SI24EC0290,Pranav Nair,B.E. Electronics & Comm.,2,HS201,Environmental Studies,55,100,B,Pass,95,6.62,0
+1SI24IS0291,Tanvi Joshi,B.E. Information Science,3,CS301,Design & Analysis of Algorithms,64,100,B+,Pass,79,6.48,0
+1SI24IS0291,Tanvi Joshi,B.E. Information Science,3,CS302,Computer Organization,63,100,B+,Pass,79,6.48,0
+1SI24IS0291,Tanvi Joshi,B.E. Information Science,3,CS303,Database Management Systems,56,100,B,Pass,79,6.48,0
+1SI24IS0291,Tanvi Joshi,B.E. Information Science,3,MA301,Discrete Mathematics,62,100,B+,Pass,79,6.48,0
+1SI24IS0291,Tanvi Joshi,B.E. Information Science,3,CS304,Object Oriented Programming,59,100,B,Pass,79,6.48,0
+1SI24ME0292,Kiran Pillai,B.E. Mechanical Engg.,1,MA101,Engineering Mathematics I,27,100,F,Fail,70,3.94,4
+1SI24ME0292,Kiran Pillai,B.E. Mechanical Engg.,1,PH101,Engineering Physics,35,100,F,Fail,70,3.94,4
+1SI24ME0292,Kiran Pillai,B.E. Mechanical Engg.,1,CS101,Programming in C,42,100,C,Pass,70,3.94,4
+1SI24ME0292,Kiran Pillai,B.E. Mechanical Engg.,1,EE101,Basic Electrical Engineering,39,100,F,Fail,70,3.94,4
+1SI24ME0292,Kiran Pillai,B.E. Mechanical Engg.,1,HS101,Technical Communication,34,100,F,Fail,70,3.94,4
+1SI24CS0293,Riya Sharma,B.E. Computer Science,2,MA201,Engineering Mathematics II,88,100,A+,Pass,85,8.7,0
+1SI24CS0293,Riya Sharma,B.E. Computer Science,2,CH201,Engineering Chemistry,76,100,A,Pass,85,8.7,0
+1SI24CS0293,Riya Sharma,B.E. Computer Science,2,CS201,Data Structures,86,100,A+,Pass,85,8.7,0
+1SI24CS0293,Riya Sharma,B.E. Computer Science,2,EC201,Digital Electronics,79,100,A,Pass,85,8.7,0
+1SI24CS0293,Riya Sharma,B.E. Computer Science,2,HS201,Environmental Studies,86,100,A+,Pass,85,8.7,0
+1SI24EC0294,Surya Bhat,B.E. Electronics & Comm.,3,CS301,Design & Analysis of Algorithms,76,100,A,Pass,86,7.38,0
+1SI24EC0294,Surya Bhat,B.E. Electronics & Comm.,3,CS302,Computer Organization,67,100,B+,Pass,86,7.38,0
+1SI24EC0294,Surya Bhat,B.E. Electronics & Comm.,3,CS303,Database Management Systems,76,100,A,Pass,86,7.38,0
+1SI24EC0294,Surya Bhat,B.E. Electronics & Comm.,3,MA301,Discrete Mathematics,59,100,B,Pass,86,7.38,0
+1SI24EC0294,Surya Bhat,B.E. Electronics & Comm.,3,CS304,Object Oriented Programming,71,100,A,Pass,86,7.38,0
+1SI24IS0295,Lakshmi Agarwal,B.E. Information Science,1,MA101,Engineering Mathematics I,42,100,C,Pass,79,5.22,0
+1SI24IS0295,Lakshmi Agarwal,B.E. Information Science,1,PH101,Engineering Physics,41,100,C,Pass,79,5.22,0
+1SI24IS0295,Lakshmi Agarwal,B.E. Information Science,1,CS101,Programming in C,54,100,B,Pass,79,5.22,0
+1SI24IS0295,Lakshmi Agarwal,B.E. Information Science,1,EE101,Basic Electrical Engineering,40,100,C,Pass,79,5.22,0
+1SI24IS0295,Lakshmi Agarwal,B.E. Information Science,1,HS101,Technical Communication,64,100,B+,Pass,79,5.22,0
+1SI24ME0296,Tejas Deshmukh,B.E. Mechanical Engg.,2,MA201,Engineering Mathematics II,29,100,F,Fail,66,3.98,4
+1SI24ME0296,Tejas Deshmukh,B.E. Mechanical Engg.,2,CH201,Engineering Chemistry,38,100,F,Fail,66,3.98,4
+1SI24ME0296,Tejas Deshmukh,B.E. Mechanical Engg.,2,CS201,Data Structures,37,100,F,Fail,66,3.98,4
+1SI24ME0296,Tejas Deshmukh,B.E. Mechanical Engg.,2,EC201,Digital Electronics,31,100,F,Fail,66,3.98,4
+1SI24ME0296,Tejas Deshmukh,B.E. Mechanical Engg.,2,HS201,Environmental Studies,44,100,C,Pass,66,3.98,4
+1SI24CS0297,Swathi Hegde,B.E. Computer Science,3,CS301,Design & Analysis of Algorithms,80,100,A+,Pass,87,8.34,0
+1SI24CS0297,Swathi Hegde,B.E. Computer Science,3,CS302,Computer Organization,79,100,A,Pass,87,8.34,0
+1SI24CS0297,Swathi Hegde,B.E. Computer Science,3,CS303,Database Management Systems,88,100,A+,Pass,87,8.34,0
+1SI24CS0297,Swathi Hegde,B.E. Computer Science,3,MA301,Discrete Mathematics,70,100,A,Pass,87,8.34,0
+1SI24CS0297,Swathi Hegde,B.E. Computer Science,3,CS304,Object Oriented Programming,80,100,A+,Pass,87,8.34,0
+1SI24EC0298,Aarav Rao,B.E. Electronics & Comm.,1,MA101,Engineering Mathematics I,54,100,B,Pass,94,6.8,0
+1SI24EC0298,Aarav Rao,B.E. Electronics & Comm.,1,PH101,Engineering Physics,70,100,A,Pass,94,6.8,0
+1SI24EC0298,Aarav Rao,B.E. Electronics & Comm.,1,CS101,Programming in C,61,100,B+,Pass,94,6.8,0
+1SI24EC0298,Aarav Rao,B.E. Electronics & Comm.,1,EE101,Basic Electrical Engineering,68,100,B+,Pass,94,6.8,0
+1SI24EC0298,Aarav Rao,B.E. Electronics & Comm.,1,HS101,Technical Communication,67,100,B+,Pass,94,6.8,0
+1SI24IS0299,Asha Reddy,B.E. Information Science,2,MA201,Engineering Mathematics II,45,100,C,Pass,77,5.78,0
+1SI24IS0299,Asha Reddy,B.E. Information Science,2,CH201,Engineering Chemistry,62,100,B+,Pass,77,5.78,0
+1SI24IS0299,Asha Reddy,B.E. Information Science,2,CS201,Data Structures,52,100,B,Pass,77,5.78,0
+1SI24IS0299,Asha Reddy,B.E. Information Science,2,EC201,Digital Electronics,64,100,B+,Pass,77,5.78,0
+1SI24IS0299,Asha Reddy,B.E. Information Science,2,HS201,Environmental Studies,46,100,C,Pass,77,5.78,0
+1SI24ME0300,Vikram Gupta,B.E. Mechanical Engg.,3,CS301,Design & Analysis of Algorithms,48,100,C,Pass,86,4.98,0
+1SI24ME0300,Vikram Gupta,B.E. Mechanical Engg.,3,CS302,Computer Organization,43,100,C,Pass,86,4.98,0
+1SI24ME0300,Vikram Gupta,B.E. Mechanical Engg.,3,CS303,Database Management Systems,48,100,C,Pass,86,4.98,0
+1SI24ME0300,Vikram Gupta,B.E. Mechanical Engg.,3,MA301,Discrete Mathematics,43,100,C,Pass,86,4.98,0
+1SI24ME0300,Vikram Gupta,B.E. Mechanical Engg.,3,CS304,Object Oriented Programming,47,100,C,Pass,86,4.98,0

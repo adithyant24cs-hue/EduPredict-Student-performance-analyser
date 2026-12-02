@@ -303,6 +303,18 @@ describe("EduPredict Desktop App", () => {
 
     fireEvent.click(screen.getByRole("button", { name: /Add Student/i }));
     expect(screen.getByRole("dialog", { name: "Register New Student" })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Close dialog" }));
+
+    fireEvent.click(screen.getByRole("button", { name: "Delete All" }));
+    const delDialog = screen.getByRole("dialog", { name: "Delete All Students" });
+    expect(delDialog).toBeInTheDocument();
+    fireEvent.click(within(delDialog).getByRole("button", { name: "Delete All Students" }));
+    await waitFor(() => {
+      expect(mockFetch).toHaveBeenCalledWith(
+        expect.stringContaining("/students"),
+        expect.objectContaining({ method: "DELETE" })
+      );
+    });
   });
 
   it("renders Install EduPredict card with real installer download and opens installation modal", async () => {

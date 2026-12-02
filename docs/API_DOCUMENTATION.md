@@ -15,6 +15,7 @@ All endpoints are served under `/api` by FastAPI (`backend/main.py`). Interactiv
 - `GET /api/students/{student_id}` — Detailed student profile, academic records, and prediction history.
 - `PUT /api/students/{student_id}` — Update student metadata.
 - `DELETE /api/students/{student_id}` — Delete student and cascaded records.
+- `DELETE /api/students` — Delete all registered students (cascading academic records, predictions, and recommendations).
 - `GET /api/students/export` — Formula-safe CSV export of filtered students.
 
 ## PDF Intelligence

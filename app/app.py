@@ -26,6 +26,7 @@ st.set_page_config(page_title="EduPredict", page_icon="🎓", layout="wide",
                    initial_sidebar_state="expanded")
 
 import predictor                                    # noqa: E402
+import theme                                        # noqa: E402
 import recommendations as rec                       # noqa: E402
 import utils                                        # noqa: E402
 from performance_analyzer import (analyze_performance, performance_distribution_chart,  # noqa: E402
@@ -49,16 +50,7 @@ PAGES = [
     "Model Performance and Evaluation",
 ]
 
-st.markdown(
-    """
-    <style>
-    div[data-testid="stMetric"] {background:#F4F7FB; border:1px solid #D9E2EE;
-        padding:12px 16px; border-radius:10px;}
-    h1, h2, h3 {color:#1F3A5F;}
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
+theme.inject_css()          # the look of the app lives in theme.py
 
 
 # ----------------------------------------------------------------------
@@ -75,6 +67,7 @@ def show_figure(fig):
     """Draws a Plotly chart at full width on any Streamlit version. Ignores None."""
     if fig is None:
         return
+    theme.style_figure(fig)
     if _PLOTLY_HAS_WIDTH:
         st.plotly_chart(fig, width="stretch")
     else:
@@ -128,41 +121,70 @@ def percent(value):
 # Page 1: Home Dashboard
 # ----------------------------------------------------------------------
 def page_home(meta):
-    st.title("🎓 EduPredict")
-    st.markdown("**Student dropout prediction and academic performance analysis**, with "
-                "automatic reading of PDF student reports.")
-
     summary = utils.metadata_summary(meta)
-    st.subheader("The prediction model")
-    cols = st.columns(4)
-    cols[0].metric("Model", summary["model_name"])
-    cols[1].metric("ROC-AUC (test)", "n/a" if summary["roc_auc"] is None else f"{summary['roc_auc']:.3f}")
-    cols[2].metric(f"Dropouts found (alert at {summary['alert_threshold'] * 100:.0f}%)",
-                   percent(summary["recall"]), help="Recall on held-out test students.")
-    cols[3].metric("Flagged who did drop out", percent(summary["precision"]),
-                   help="Precision on held-out test students.")
+    auc = summary["roc_auc"]
+    theme.hero(
+        "EduPredict",
+        "Spot students who may need support early, understand their academic performance, and "
+        "turn a PDF marksheet into clear insights and a personal action plan.",
+        badges=["Dropout risk model" + ("" if auc is None else f" · ROC-AUC {auc:.2f}"),
+                "Reads PDF marksheets (OCR for scans)", "Rule-based recommendations",
+                "Downloadable PDF report", "Privacy first: nothing is stored"],
+        kicker="Student dropout prediction + academic performance analysis")
 
-    st.subheader("Your current session")
+    theme.section("The prediction model")
+    theme.stat_cards([
+        {"label": "Model", "value": summary["model_name"], "note": "Saved scikit-learn pipeline", "tone": "blue"},
+        {"label": "ROC-AUC (test)", "value": "n/a" if auc is None else f"{auc:.3f}",
+         "note": "How well it ranks students by risk", "tone": "teal"},
+        {"label": f"Dropouts found (alert at {summary['alert_threshold'] * 100:.0f}%)",
+         "value": percent(summary["recall"]), "note": "Recall on held-out test students", "tone": "green"},
+        {"label": "Flagged who did drop out", "value": percent(summary["precision"]),
+         "note": "Precision on held-out test students", "tone": "amber"},
+    ])
+
+    theme.section("Your current session")
     marks = st.session_state["marks_df"]
     info = st.session_state["student_info"] or {}
     prediction = st.session_state["prediction"]
-    cols = st.columns(3)
-    cols[0].metric("Student", info.get("student_name") or "Not set")
-    cols[1].metric("Subjects loaded", 0 if marks is None else len(marks))
-    if prediction and prediction.get("ok"):
-        cols[2].metric("Dropout risk", prediction["risk_level"])
-    else:
-        cols[2].metric("Dropout risk", "Not predicted")
+    risk_ok = bool(prediction) and prediction.get("ok")
+    risk_tone = {"Low": "green", "Medium": "amber", "High": "red"}.get(
+        prediction["risk_level"] if risk_ok else "", "navy")
+    theme.stat_cards([
+        {"label": "Student", "value": info.get("student_name") or "Not set",
+         "note": "From the PDF or typed in", "tone": "blue"},
+        {"label": "Subjects loaded", "value": 0 if marks is None else len(marks),
+         "note": "Saved on the PDF analyzer page", "tone": "teal"},
+        {"label": "Dropout risk", "value": prediction["risk_level"] if risk_ok else "Not predicted",
+         "note": "From the prediction page", "tone": risk_tone},
+    ])
 
-    st.subheader("How to use EduPredict")
-    st.markdown(
-        "1. **PDF Student Report Analyzer** - upload a PDF marksheet, or type the marks in. "
-        "Check and correct the data, then save it.\n"
-        "2. **Academic Performance Analysis** - averages, weak and failed subjects, trends, charts.\n"
-        "3. **Student Dropout Prediction** - fill in the student's details to get a risk estimate.\n"
-        "4. **Recommendations** - personalised advice, and the downloadable PDF report.\n"
-        "5. **Model Performance and Evaluation** - how well the model works, and its limits."
-    )
+    theme.section("How it works")
+    theme.info_cards([
+        {"title": "Add the marks", "text": "Upload a PDF marksheet or type the marks in. Check and correct "
+                                           "everything the reader found, then save."},
+        {"title": "Analyse performance", "text": "Averages, weak and failed subjects, semester trends and "
+                                                  "charts, using the pass mark you choose."},
+        {"title": "Estimate dropout risk", "text": "Enter the 20 details the model needs. It never runs on "
+                                                   "missing or guessed values."},
+        {"title": "Get recommendations", "text": "Personal advice with the exact reason for each point, and a "
+                                                  "weekly study plan."},
+        {"title": "Download the report", "text": "A shareable PDF with the analysis, prediction and plan."},
+    ], numbered=True)
+
+    theme.section("What makes it trustworthy")
+    theme.info_cards([
+        {"icon": "🔍", "title": "Review before use", "text": "Every value read from a PDF is shown in an "
+                                                              "editable table. Nothing is silently assumed."},
+        {"icon": "🧮", "title": "Honest model results", "text": "All figures come from the saved test "
+                                                               "evaluation, not typed in by hand."},
+        {"icon": "🔒", "title": "Private by design", "text": "Data stays in your browser session and is "
+                                                             "not saved by the app."},
+        {"icon": "🤝", "title": "A screening aid", "text": "Built to help a teacher or counsellor decide "
+                                                            "whom to talk to, never to decide for them."},
+    ])
+
+    st.write("")
     with st.expander("Important limits"):
         st.markdown(
             "- Marks read from a PDF can contain mistakes. **Always check the extracted table.**\n"
@@ -208,11 +230,7 @@ def show_prediction(result):
         return
 
     level, probability = result["risk_level"], result["dropout_probability"]
-    cols = st.columns(3)
-    cols[0].metric("Risk level", level)
-    cols[1].metric("Model dropout score", f"{probability * 100:.0f}%")
-    cols[2].metric("Alert threshold", f"{result['alert_threshold'] * 100:.0f}%")
-    st.progress(min(max(float(probability), 0.0), 1.0))
+    theme.risk_meter(probability, result["alert_threshold"], predictor.LOW_RISK_BELOW, level)
     banner = {"High": st.error, "Medium": st.warning, "Low": st.success}[level]
     banner(f"{level} risk. This is an estimate from a statistical model, not a certain outcome.")
     for line in result["explanation"]:
@@ -223,7 +241,8 @@ def show_prediction(result):
 
 
 def page_prediction(pipe, meta):
-    st.title("Student Dropout Prediction")
+    theme.page_header("Student Dropout Prediction",
+                      "Estimate dropout risk from admission details, finances and first-semester results.", "🎯")
     st.info(
         "This model uses the student's **admission details, finances and first-semester record** "
         "(20 details). A marksheet does not contain most of them, so they are entered here. "
@@ -261,9 +280,9 @@ def load_draft(info, marks, source, notes):
 
 
 def page_pdf():
-    st.title("PDF Student Report Analyzer")
-    st.caption("Upload a PDF marksheet or type the marks in. Extraction is never perfect, so you "
-               "review and correct everything before it is used.")
+    theme.page_header("PDF Student Report Analyzer",
+                      "Upload a PDF marksheet or type the marks in. Extraction is never perfect, so you "
+                      "review and correct everything before it is used.", "📄")
 
     if st.session_state["marks_df"] is not None:
         saved_info = st.session_state["student_info"] or {}
@@ -377,7 +396,8 @@ def settings_input(label, setting, minimum=0.0, maximum=100.0):
 
 
 def page_analysis():
-    st.title("Academic Performance Analysis")
+    theme.page_header("Academic Performance Analysis",
+                      "Averages, weak subjects, trends and charts for the saved marks.", "📈")
     if st.session_state["marks_df"] is None or len(st.session_state["marks_df"]) == 0:
         st.info("No marks saved yet. Go to **PDF Student Report Analyzer**, add the marks and press "
                 "**Check and save**.")
@@ -469,7 +489,8 @@ def report_section(analysis, prediction, recs, plan):
 
 
 def page_recommendations():
-    st.title("Recommendations")
+    theme.page_header("Recommendations",
+                      "Personal advice, a weekly study plan and the downloadable PDF report.", "💡")
     analysis = current_analysis()
     prediction = st.session_state["prediction"]
     has_analysis = bool(analysis) and analysis["ok"]
@@ -487,12 +508,8 @@ def page_recommendations():
     st.subheader(recs["summary"])
     for note in recs["notes"]:
         st.info(note)
-    colors = {"High": "red", "Medium": "orange", "Low": "blue"}
     for number, item in enumerate(recs["items"], start=1):
-        st.markdown(f"**{number}.** :{colors[item['priority']]}[**{item['priority']}**] "
-                    f"**{item['title']}**")
-        st.write(item["action"])
-        st.caption("Why: " + item["reason"])
+        theme.recommendation_card(number, item["priority"], item["title"], item["action"], item["reason"])
 
     plan = pd.DataFrame()
     if has_analysis:
@@ -516,7 +533,8 @@ def page_recommendations():
 # Page 6: Model Performance and Evaluation
 # ----------------------------------------------------------------------
 def page_model(pipe, meta):
-    st.title("Model Performance and Evaluation")
+    theme.page_header("Model Performance and Evaluation",
+                      "How well the model works on students it has never seen, and where it falls short.", "🧪")
     summary = utils.metadata_summary(meta)
     st.markdown(f"**Chosen model:** {summary['model_name']} using the "
                 f"**{utils.FEATURE_SET_NAMES.get(summary['feature_set'], summary['feature_set'])}** "
@@ -594,7 +612,7 @@ def main():
         st.error(f"The prediction model could not be loaded: {error}")
         st.stop()
 
-    st.sidebar.title("🎓 EduPredict")
+    theme.sidebar_brand()
     page = st.sidebar.radio("Navigation", PAGES, label_visibility="collapsed")
     st.sidebar.divider()
     st.sidebar.caption("Your data stays in this browser session and is not saved by the app.")
@@ -614,6 +632,7 @@ def main():
         page_recommendations()
     else:
         page_model(pipe, meta)
+    theme.footer()
 
 
 main()
