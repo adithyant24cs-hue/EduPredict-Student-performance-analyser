@@ -162,16 +162,31 @@ def generate_institutional_report(fmt: str = "pdf") -> tuple[str, bytes, str]:
         students = connection.execute(
             """
             SELECT s.student_id, s.student_name, s.department, s.semester,
-                   lp.risk_level, lp.risk_score
+                   dp.risk_level AS dropout_risk_level,
+                   dp.risk_score AS dropout_risk_score,
+                   ap.risk_level AS academic_status,
+                   ap.risk_score AS academic_score
             FROM students s
             LEFT JOIN (
                 SELECT p.student_id, p.risk_score, p.risk_level
                 FROM predictions p
                 INNER JOIN (
                     SELECT student_id, MAX(id) AS latest_id
-                    FROM predictions GROUP BY student_id
+                    FROM predictions
+                    WHERE COALESCE(prediction_type, 'dropout') = 'dropout'
+                    GROUP BY student_id
                 ) latest ON p.id = latest.latest_id
-            ) lp ON lp.student_id = s.id
+            ) dp ON dp.student_id = s.id
+            LEFT JOIN (
+                SELECT p.student_id, p.risk_score, p.risk_level
+                FROM predictions p
+                INNER JOIN (
+                    SELECT student_id, MAX(id) AS latest_id
+                    FROM predictions
+                    WHERE prediction_type = 'academic'
+                    GROUP BY student_id
+                ) latest_ac ON p.id = latest_ac.latest_id
+            ) ap ON ap.student_id = s.id
             ORDER BY s.id DESC
             """
         ).fetchall()
@@ -179,43 +194,75 @@ def generate_institutional_report(fmt: str = "pdf") -> tuple[str, bytes, str]:
     if fmt == "csv":
         buf = io.StringIO()
         w = csv.writer(buf)
-        w.writerow(["Student ID", "Name", "Department", "Semester", "Latest Risk Level", "Dropout Probability %"])
+        w.writerow(
+            [
+                "Student ID",
+                "Name",
+                "Department",
+                "Semester",
+                "Latest Dropout Risk Level",
+                "Dropout Probability %",
+                "Latest Academic Status",
+                "Academic Score %",
+            ]
+        )
         for s in students:
-            prob = f"{s['risk_score'] * 100:.2f}%" if s["risk_score"] is not None else ""
+            prob = f"{s['dropout_risk_score'] * 100:.2f}%" if s["dropout_risk_score"] is not None else ""
+            acad_pct = f"{s['academic_score'] * 100:.2f}%" if s["academic_score"] is not None else ""
             w.writerow(
                 [
                     _csv_safe(s["student_id"]),
                     _csv_safe(s["student_name"]),
                     _csv_safe(s["department"]),
                     s["semester"] or "",
-                    _csv_safe(s["risk_level"] or "Not assessed"),
+                    _csv_safe(s["dropout_risk_level"] or "Not assessed"),
                     prob,
+                    _csv_safe(s["academic_status"] or "Not assessed"),
+                    acad_pct,
                 ]
             )
         _log_report(None, "institutional", "Institutional Summary Report", "csv")
         return "edupredict_institutional_report.csv", buf.getvalue().encode("utf-8"), "text/csv; charset=utf-8"
 
-    high = sum(1 for s in students if s["risk_level"] == "High")
-    med = sum(1 for s in students if s["risk_level"] == "Medium")
-    low = sum(1 for s in students if s["risk_level"] == "Low")
+    high = sum(1 for s in students if s["dropout_risk_level"] == "High")
+    med = sum(1 for s in students if s["dropout_risk_level"] == "Medium")
+    low = sum(1 for s in students if s["dropout_risk_level"] == "Low")
+    acad_assessed = sum(1 for s in students if s["academic_status"] is not None)
+    acad_at_risk = sum(1 for s in students if s["academic_status"] == "At Risk")
+    acad_on_track = sum(1 for s in students if s["academic_status"] and s["academic_status"] != "At Risk")
+
     summary_rows = [
         ["Metric", "Value"],
         ["Total Registered Students", str(len(students))],
-        ["Students Assessed (Latest Prediction)", str(high + med + low)],
+        ["Students Assessed (Latest Dropout Prediction)", str(high + med + low)],
         ["High Risk Students (>=40%)", str(high)],
         ["Medium Risk Students (20-39%)", str(med)],
         ["Low Risk Students (<20%)", str(low)],
     ]
-    roster_rows = [["Student ID", "Name", "Department", "Sem", "Risk", "Score"]]
+    if acad_assessed > 0:
+        summary_rows.extend(
+            [
+                ["Academic Assessments (Latest)", str(acad_assessed)],
+                ["Academic At Risk", str(acad_at_risk)],
+                ["Academic On Track", str(acad_on_track)],
+            ]
+        )
+
+    roster_rows = [["Student ID", "Name", "Department", "Sem", "Dropout Risk", "Dropout %", "Academic Status"]]
     for s in students[:60]:
+        acad_label = "—"
+        if s["academic_status"] is not None:
+            acad_pct = f" ({s['academic_score'] * 100:.1f}%)" if s["academic_score"] is not None else ""
+            acad_label = f"{s['academic_status']}{acad_pct}"
         roster_rows.append(
             [
                 str(s["student_id"]),
                 str(s["student_name"]),
                 str(s["department"] or "—"),
                 str(s["semester"] or "—"),
-                str(s["risk_level"] or "Not assessed"),
-                f"{s['risk_score'] * 100:.1f}%" if s["risk_score"] is not None else "—",
+                str(s["dropout_risk_level"] or "Not assessed"),
+                f"{s['dropout_risk_score'] * 100:.1f}%" if s["dropout_risk_score"] is not None else "—",
+                acad_label,
             ]
         )
 
@@ -224,11 +271,11 @@ def generate_institutional_report(fmt: str = "pdf") -> tuple[str, bytes, str]:
         subtitle="Cohort risk breakdown and student coverage summary",
         sections=[
             ("Institutional Summary", summary_rows, [260, 210]),
-            ("Student Roster & Latest Risk", roster_rows, [75, 130, 95, 35, 70, 65]),
+            ("Student Roster & Latest Risk", roster_rows, [65, 100, 82, 28, 60, 48, 87]),
         ],
         notes=[
             "Model version: sem1-logistic-regression (trained on UCI Dataset 697).",
-            "Risk counts use each student's latest saved prediction.",
+            "Dropout risk counts strictly use each student's latest saved dropout prediction (separate from academic predictions).",
         ],
     )
     _log_report(None, "institutional", "Institutional Summary Report", "pdf")
@@ -273,6 +320,7 @@ def generate_dropout_risk_report(fmt: str = "pdf") -> tuple[str, bytes, str]:
                    p.risk_score, p.risk_level, p.model_version, p.created_at
             FROM predictions p
             JOIN students s ON s.id = p.student_id
+            WHERE COALESCE(p.prediction_type, 'dropout') = 'dropout'
             ORDER BY p.risk_score DESC, p.id DESC
             """
         ).fetchall()

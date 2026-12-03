@@ -23,6 +23,7 @@ def get_insights_overview():
             INNER JOIN (
                 SELECT student_id, MAX(id) AS latest_id
                 FROM predictions
+                WHERE COALESCE(prediction_type, 'dropout') = 'dropout'
                 GROUP BY student_id
             ) latest ON p.id = latest.latest_id
             JOIN students s ON s.id = p.student_id

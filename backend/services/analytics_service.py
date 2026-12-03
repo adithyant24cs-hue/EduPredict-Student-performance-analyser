@@ -72,6 +72,7 @@ def get_academic_summary(student_id: int) -> dict[str, Any]:
             SELECT id, risk_score, risk_level, model_version, created_at
             FROM predictions
             WHERE student_id = ?
+              AND COALESCE(prediction_type, 'dropout') = 'dropout'
             ORDER BY created_at ASC, id ASC
             """,
             (student_id,),

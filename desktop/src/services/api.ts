@@ -70,6 +70,9 @@ export interface DashboardSummary {
   high_risk_students: number;
   medium_risk_students: number;
   low_risk_students: number;
+  academic_assessed?: number;
+  academic_at_risk?: number;
+  academic_on_track?: number;
   average_dropout_probability: number | null;
   days_filter?: number | null;
   activity_over_time?: ActivityPoint[];

@@ -18,11 +18,16 @@ def dashboard_summary(
     (filtered by `days` when a date window is supplied).
     """
     try:
-        date_filter_sql = ""
+        where_clauses = ["COALESCE(prediction_type, 'dropout') = 'dropout'"]
+        p_where_clauses = ["COALESCE(p.prediction_type, 'dropout') = 'dropout'"]
         params: list = []
         if days is not None:
-            date_filter_sql = "WHERE created_at >= datetime('now', ?)"
+            where_clauses.append("created_at >= datetime('now', ?)")
+            p_where_clauses.append("p.created_at >= datetime('now', ?)")
             params.append(f"-{days} days")
+
+        pred_where_sql = "WHERE " + " AND ".join(where_clauses)
+        p_pred_where_sql = "WHERE " + " AND ".join(p_where_clauses)
 
         with get_connection() as connection:
             total_students = connection.execute(
@@ -30,12 +35,12 @@ def dashboard_summary(
             ).fetchone()[0]
 
             total_predictions = connection.execute(
-                f"SELECT COUNT(*) FROM predictions {date_filter_sql}",
+                f"SELECT COUNT(*) FROM predictions {pred_where_sql}",
                 params,
             ).fetchone()[0]
 
             all_time_predictions = connection.execute(
-                "SELECT COUNT(*) FROM predictions"
+                "SELECT COUNT(*) FROM predictions WHERE COALESCE(prediction_type, 'dropout') = 'dropout'"
             ).fetchone()[0]
 
             latest_predictions = connection.execute(
@@ -45,6 +50,7 @@ def dashboard_summary(
                 INNER JOIN (
                     SELECT student_id, MAX(id) AS latest_id
                     FROM predictions
+                    WHERE COALESCE(prediction_type, 'dropout') = 'dropout'
                     GROUP BY student_id
                 ) latest ON p.id = latest.latest_id
                 """
@@ -64,7 +70,7 @@ def dashboard_summary(
                     low_risk += 1
 
             average_probability = connection.execute(
-                f"SELECT AVG(risk_score) FROM predictions {date_filter_sql}",
+                f"SELECT AVG(risk_score) FROM predictions {pred_where_sql}",
                 params,
             ).fetchone()[0]
 
@@ -75,7 +81,7 @@ def dashboard_summary(
                        SUM(CASE WHEN risk_level = 'High' THEN 1 ELSE 0 END) AS high_risk,
                        AVG(risk_score) AS avg_probability
                 FROM predictions
-                {date_filter_sql}
+                {pred_where_sql}
                 GROUP BY DATE(created_at)
                 ORDER BY DATE(created_at) ASC
                 LIMIT 30
@@ -90,7 +96,7 @@ def dashboard_summary(
                        p.model_version, p.created_at
                 FROM predictions p
                 JOIN students s ON s.id = p.student_id
-                {date_filter_sql.replace('created_at', 'p.created_at') if date_filter_sql else ''}
+                {p_pred_where_sql}
                 ORDER BY p.created_at DESC, p.id DESC
                 LIMIT 6
                 """,
@@ -116,6 +122,23 @@ def dashboard_summary(
                 LIMIT 8
                 """
             ).fetchall()
+
+            latest_academic = connection.execute(
+                """
+                SELECT p.student_id, p.risk_level
+                FROM predictions p
+                INNER JOIN (
+                    SELECT student_id, MAX(id) AS latest_id
+                    FROM predictions
+                    WHERE prediction_type = 'academic'
+                    GROUP BY student_id
+                ) latest_ac ON p.id = latest_ac.latest_id
+                """
+            ).fetchall()
+
+        acad_assessed = len(latest_academic)
+        acad_at_risk = sum(1 for row in latest_academic if row["risk_level"] == "At Risk")
+        acad_on_track = sum(1 for row in latest_academic if row["risk_level"] and row["risk_level"] != "At Risk")
 
         metadata = load_metadata()
         test_metrics = metadata.get("test_metrics", {})
@@ -145,6 +168,9 @@ def dashboard_summary(
             "high_risk_students": high_risk,
             "medium_risk_students": medium_risk,
             "low_risk_students": low_risk,
+            "academic_assessed": acad_assessed,
+            "academic_at_risk": acad_at_risk,
+            "academic_on_track": acad_on_track,
             "average_dropout_probability": (
                 round(float(average_probability), 4)
                 if average_probability is not None

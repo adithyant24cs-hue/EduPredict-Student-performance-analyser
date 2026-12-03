@@ -173,6 +173,54 @@ def test_pdf_and_dataset_and_reports(client):
     # Reports & Model Evaluation
     assert client.get("/api/reports/institutional?format=pdf").content.startswith(b"%PDF")
     assert client.get("/api/reports/model?format=csv").status_code == 200
+
+
+def test_academic_predictions_do_not_zero_out_dropout_reports_or_dashboard(client):
+    smoke = client.get("/api/predictions/schema").json()["smoke_test_sample"]
+    s1 = client.post("/api/students", json={"student_id": "RPT_H1", "student_name": "Risk High"}).json()["student"]["id"]
+    s2 = client.post("/api/students", json={"student_id": "RPT_L1", "student_name": "Risk Low"}).json()["student"]["id"]
+
+    high = dict(smoke)
+    high.update({"Debtor": 1, "Tuition fees up to date": 0, "Curricular units 1st sem (approved)": 0, "Curricular units 1st sem (grade)": 0})
+    assert client.post(f"/api/predictions/dropout?student_id={s1}", json=high).json()["risk_level"] == "High"
+    assert client.post(f"/api/predictions/dropout?student_id={s2}", json=smoke).json()["risk_level"] == "Low"
+
+    # Insert subsequent academic predictions directly into SQLite (mimicking Academic Bulk batch save)
+    from backend.database.connection import get_connection
+    with get_connection() as conn:
+        conn.execute(
+            "INSERT INTO predictions (student_id, risk_score, risk_level, model_version, prediction_type) VALUES (?, ?, ?, ?, 'academic')",
+            (s1, 0.35, "At Risk", "marksheet-cohort-evaluator-1.0"),
+        )
+        conn.execute(
+            "INSERT INTO predictions (student_id, risk_score, risk_level, model_version, prediction_type) VALUES (?, ?, ?, ?, 'academic')",
+            (s2, 0.72, "On Track", "marksheet-cohort-evaluator-1.0"),
+        )
+
+    dash = client.get("/api/dashboard/summary").json()
+    assert dash["students_with_predictions"] == 2
+    assert dash["high_risk_students"] == 1
+    assert dash["low_risk_students"] == 1
+    assert dash["academic_assessed"] == 2
+
+    students = client.get("/api/students").json()["items"]
+    risks_by_code = {row["student_id"]: row["latest_risk_level"] for row in students}
+    assert risks_by_code["RPT_H1"] == "High"
+    assert risks_by_code["RPT_L1"] == "Low"
+
+    inst_csv = client.get("/api/reports/institutional?format=csv")
+    assert inst_csv.status_code == 200
+    assert "High" in inst_csv.text and "Low" in inst_csv.text
+    assert "At Risk" in inst_csv.text and "On Track" in inst_csv.text
+
+    inst_pdf = client.get("/api/reports/institutional?format=pdf").content
+    assert inst_pdf.startswith(b"%PDF")
+    import pymupdf
+    with pymupdf.open(stream=inst_pdf, filetype="pdf") as doc:
+        full_text = "\n".join(page.get_text("text") for page in doc)
+    assert "Students Assessed (Latest Dropout Prediction) 2" in " ".join(full_text.split())
+    assert "High Risk Students (>=40%) 1" in " ".join(full_text.split())
+    assert "Low Risk Students (<20%) 1" in " ".join(full_text.split())
     assert client.get("/api/models/evaluation").json()["dropout_model"]["evaluation"]["n_test_verified"] == 885
 
 

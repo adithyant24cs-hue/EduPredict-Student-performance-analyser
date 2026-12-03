@@ -80,6 +80,7 @@ def get_students(
             INNER JOIN (
                 SELECT student_id, MAX(id) AS latest_id
                 FROM predictions
+                WHERE COALESCE(prediction_type, 'dropout') = 'dropout'
                 GROUP BY student_id
             ) latest ON p.id = latest.latest_id
         ) lp ON lp.student_id = s.id
@@ -156,6 +157,7 @@ def export_students_csv(
                 INNER JOIN (
                     SELECT student_id, MAX(id) AS latest_id
                     FROM predictions
+                    WHERE COALESCE(prediction_type, 'dropout') = 'dropout'
                     GROUP BY student_id
                 ) latest ON p.id = latest.latest_id
             ) lp ON lp.student_id = s.id

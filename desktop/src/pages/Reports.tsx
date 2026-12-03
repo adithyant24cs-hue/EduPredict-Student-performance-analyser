@@ -6,10 +6,12 @@ import Card from "../components/ui/Card";
 import Select from "../components/ui/Select";
 import { useToast } from "../context/ToastContext";
 import {
+  getDashboardSummary,
   getReportsHistory,
   getStudentReportUrl,
   getStudents,
   getSystemReportUrl,
+  type DashboardSummary,
   type ReportHistoryItem,
   type Student,
 } from "../services/api";
@@ -20,18 +22,21 @@ export default function Reports() {
   const [students, setStudents] = useState<Student[]>([]);
   const [selectedStudentId, setSelectedStudentId] = useState("");
   const [history, setHistory] = useState<ReportHistoryItem[]>([]);
+  const [summary, setSummary] = useState<DashboardSummary | null>(null);
 
   const loadData = useCallback(async () => {
     try {
-      const [stRes, repRes] = await Promise.all([
+      const [stRes, repRes, sumRes] = await Promise.all([
         getStudents({ limit: 200 }),
         getReportsHistory(),
+        getDashboardSummary(),
       ]);
       setStudents(stRes.items);
       if (!selectedStudentId && stRes.items.length > 0) {
         setSelectedStudentId(String(stRes.items[0].id));
       }
       setHistory(repRes.items);
+      setSummary(sumRes);
     } catch (err) {
       notify(err instanceof Error ? err.message : "Failed to load reports.", "error");
     }
@@ -90,6 +95,40 @@ export default function Reports() {
           Refresh History
         </Button>
       </header>
+
+      {/* Live Institutional Summary Preview */}
+      {summary && (
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <Card>
+            <p className="text-[11px] text-[var(--text-muted)]">Registered Students</p>
+            <p className="tabular-nums mt-1 text-xl font-bold">{summary.total_students}</p>
+          </Card>
+          <Card>
+            <p className="text-[11px] text-[var(--text-muted)]">Dropout Assessed</p>
+            <p className="tabular-nums mt-1 text-xl font-bold">
+              {summary.students_with_predictions}
+            </p>
+          </Card>
+          <Card>
+            <p className="text-[11px] text-[var(--text-muted)]">High Risk (&gt;=40%)</p>
+            <p className="tabular-nums mt-1 text-xl font-bold text-[var(--danger)]">
+              {summary.high_risk_students}
+            </p>
+          </Card>
+          <Card>
+            <p className="text-[11px] text-[var(--text-muted)]">Medium Risk (20–39%)</p>
+            <p className="tabular-nums mt-1 text-xl font-bold text-[var(--warning)]">
+              {summary.medium_risk_students}
+            </p>
+          </Card>
+          <Card>
+            <p className="text-[11px] text-[var(--text-muted)]">Low Risk (&lt;20%)</p>
+            <p className="tabular-nums mt-1 text-xl font-bold text-[var(--success)]">
+              {summary.low_risk_students}
+            </p>
+          </Card>
+        </div>
+      )}
 
       {/* Individual Student Report */}
       <Card>

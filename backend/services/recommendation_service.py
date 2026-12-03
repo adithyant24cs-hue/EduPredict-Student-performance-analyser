@@ -18,6 +18,7 @@ def _latest_prediction_for_engine(student_id: int) -> dict | None:
             SELECT risk_score, risk_level, model_version, details_json, created_at
             FROM predictions
             WHERE student_id = ?
+              AND COALESCE(prediction_type, 'dropout') = 'dropout'
             ORDER BY id DESC
             LIMIT 1
             """,
